@@ -6,14 +6,14 @@ Abyssidian,abyssidian,Faunera,16,Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-2
 Acon Tazga,acon tazga,Faunera,1106,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Acquileo,acquileo,Faunera,129,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Acru Baus,acru baus,Faunera,26,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Adams Smasher,adams smasher,Faunera,77,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T12:56:27Z,,pending
+Adams Smasher,adams smasher,Faunera,78,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Ade Lin,ade lin,Faunera,284,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-25T21:38:49Z,,pending
 Adii Mas Res,adii mas res,Faunera,331,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Adin Dalindurlo,adin dalindurlo,Faunera,122,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-21T09:43:17Z,,pending
 Adr Hardstyle,adr hardstyle,Faunera,547,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
 Adr Lee,adr lee,Faunera,1055,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-27T19:27:11Z,,pending
 Adrim Yagrale,adrim yagrale,Faunera,8,Sorcerer,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
-Afirme,afirme,Faunera,58,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
+Afirme,afirme,Faunera,90,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-29T13:17:49Z,,pending
 Agilex,agilex,Faunera,67,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
 Ahredel,ahredel,Faunera,385,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-24T02:53:54Z,,pending
 Aika Dela,aika dela,Faunera,410,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-28T21:42:46Z,,pending
@@ -32,7 +32,7 @@ Alchemilla Morganite,alchemilla morganite,Faunera,42,Sorcerer,,,,,,,,,,2026-11-2
 Aldarigo One,aldarigo one,Faunera,658,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T04:08:20Z,,pending
 Aldrath,aldrath,Faunera,98,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Aldryian,aldryian,Faunera,42,Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
-Ale dorminhoca,ale dorminhoca,Faunera,137,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
+Ale dorminhoca,ale dorminhoca,Faunera,137,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Alenk Curandero,alenk curandero,Faunera,115,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Alenk Harde,alenk harde,Faunera,171,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-21T23:10:05Z,,pending
 Alenk Mago,alenk mago,Faunera,133,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-27T19:27:11Z,,pending
@@ -46,7 +46,7 @@ Alomy Abyaa,alomy abyaa,Faunera,1142,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z
 Alos Pewynda,alos pewynda,Faunera,8,Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-25T11:13:45Z,,pending
 Alucard Arrow,alucard arrow,Faunera,332,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T13:51:10Z,,pending
 Amemiya Amane,amemiya amane,Faunera,699,Exalted Monk,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-23T02:43:04Z,,pending
-Amen Elias,amen elias,Faunera,101,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-21T23:10:05Z,,pending
+Amen Elias,amen elias,Faunera,107,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-29T13:17:49Z,,pending
 Amenable,amenable,Faunera,362,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T16:14:16Z,,pending
 Amora Maga,amora maga,Faunera,181,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
 Amork Freak,amork freak,Faunera,82,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
@@ -81,22 +81,23 @@ Arma Irae,arma irae,Faunera,175,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-
 Arnakara on Esmera,arnakara on esmera,Faunera,182,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-20T01:45:50Z,,pending
 Arquero Critical,arquero critical,Faunera,695,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T16:14:16Z,,pending
 Arrxws,arrxws,Faunera,320,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-26T13:51:10Z,,pending
-Arteider Cericus,arteider cericus,Faunera,71,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-27T19:27:11Z,,pending
+Arteider Cericus,arteider cericus,Faunera,71,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
 Artemisave,artemisave,Faunera,87,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-24T02:53:54Z,,pending
 Artex Akrya,artex akrya,Faunera,2,Monk,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Arthaz Light,arthaz light,Faunera,295,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-22T16:14:16Z,,pending
 Arti Shooter,arti shooter,Faunera,436,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Artoria Castigo Divino,artoria castigo divino,Faunera,46,Royal Paladin,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
+Aruany,aruany,Faunera,189,Elite Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Arvayis,arvayis,Faunera,564,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
 Asanas,asanas,Faunera,197,Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-25T21:38:49Z,,pending
 Asassing yo,asassing yo,Faunera,729,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
-Asekha,asekha,Faunera,481,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
+Asekha,asekha,Faunera,481,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Asekinao,asekinao,Faunera,1041,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-26T13:51:10Z,,pending
 Asicota,asicota,Faunera,280,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-22T06:40:07Z,,pending
 Aslath,aslath,Faunera,1325,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
 Aspyr Weak,aspyr weak,Faunera,160,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T04:08:20Z,,pending
 Asta on Dia,asta on dia,Faunera,8,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-22T06:40:07Z,,pending
-Astiele,astiele,Faunera,153,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
+Astiele,astiele,Faunera,159,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-29T13:17:49Z,,pending
 Atarock Kitus,atarock kitus,Faunera,135,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T01:28:19Z,,pending
 Atebox,atebox,Faunera,827,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-26T04:08:20Z,,pending
 Atlus,atlus,Faunera,618,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-22T21:45:01Z,,pending
@@ -107,7 +108,7 @@ Aulzer,aulzer,Faunera,107,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-24T
 Aurous Kov,aurous kov,Faunera,480,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Awa de Uwu,awa de uwu,Faunera,266,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-27T19:27:11Z,,pending
 Awod Vados,awod vados,Faunera,720,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
-Axed And Answered,axed and answered,Faunera,270,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
+Axed And Answered,axed and answered,Faunera,272,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-29T13:17:49Z,,pending
 Axel Hit,axel hit,Faunera,342,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-26T22:57:57Z,,pending
 Axeulater,axeulater,Faunera,678,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T13:51:10Z,,pending
 Axioma Divergente,axioma divergente,Faunera,45,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-18T17:13:21Z,,pending
@@ -119,8 +120,8 @@ Azteecks,azteecks,Faunera,65,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-11
 Baal eremita,baal eremita,Faunera,95,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Baby Encamino,baby encamino,Faunera,93,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Bag Milk,bag milk,Faunera,100,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-17T15:55:55Z,,pending
-Bag of Punches,bag of punches,Faunera,561,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
-Bahb Riley,bahb riley,Faunera,180,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T12:56:27Z,,pending
+Bag of Punches,bag of punches,Faunera,562,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
+Bahb Riley,bahb riley,Faunera,180,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
 Baladino Pokas Ideia,baladino pokas ideia,Faunera,1014,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-27T19:27:11Z,,pending
 Balefire Warrior,balefire warrior,Faunera,26,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Banditzs,banditzs,Faunera,57,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
@@ -174,7 +175,7 @@ Boikahh,boikahh,Faunera,321,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-2
 Bold Gendroa,bold gendroa,Faunera,288,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T16:14:16Z,,pending
 Boloff,boloff,Faunera,895,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-27T19:27:11Z,,pending
 Boopies,boopies,Faunera,614,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T04:08:20Z,,pending
-Bowde,bowde,Faunera,776,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-24T02:53:54Z,,pending
+Bowde,bowde,Faunera,777,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-29T13:17:49Z,,pending
 Bownsamdi,bownsamdi,Faunera,67,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-25T21:38:49Z,,pending
 Boxnchop,boxnchop,Faunera,735,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Bratva Arrow,bratva arrow,Faunera,119,Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T12:56:27Z,,pending
@@ -208,7 +209,7 @@ Caki Denone,caki denone,Faunera,8,Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-2
 Calkerf,calkerf,Faunera,402,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-28T21:42:46Z,,pending
 Calla Virios,calla virios,Faunera,451,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-20T18:35:38Z,,pending
 Callistus,callistus,Faunera,50,Exalted Monk,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
-Calux Ikaion,calux ikaion,Faunera,451,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-28T12:56:27Z,,pending
+Calux Ikaion,calux ikaion,Faunera,451,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-29T13:17:49Z,,pending
 Camaron Sushi,camaron sushi,Faunera,588,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-24T02:53:54Z,,pending
 Camburpodrio,camburpodrio,Faunera,50,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-25T00:39:13Z,,pending
 Camilina,camilina,Faunera,552,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-22T16:14:16Z,,pending
@@ -238,7 +239,7 @@ Chico linguiisa,chico linguiisa,Faunera,297,Royal Paladin,,,,,,,,,,2026-11-17T23
 Chill Econ Carne,chill econ carne,Faunera,47,Monk,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-22T21:45:01Z,,pending
 Chiniak,chiniak,Faunera,660,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-26T13:51:10Z,,pending
 Chokko Bite,chokko bite,Faunera,727,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-22T06:40:07Z,,pending
-Chris Ek,chris ek,Faunera,310,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
+Chris Ek,chris ek,Faunera,310,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Chu Ysz,chu ysz,Faunera,457,Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Chuky The Beast,chuky the beast,Faunera,100,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Chunado,chunado,Faunera,206,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
@@ -248,7 +249,7 @@ Clepto Bahia,clepto bahia,Faunera,749,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z
 Clochard,clochard,Faunera,567,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Clown Kina,clown kina,Faunera,140,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-20T18:35:38Z,,pending
 Clu Bis Taa,clu bis taa,Faunera,502,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
-Club Relic,club relic,Faunera,673,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T12:56:27Z,,pending
+Club Relic,club relic,Faunera,674,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T13:17:49Z,,pending
 Cobra Druid,cobra druid,Faunera,87,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T16:14:16Z,,pending
 Codana Gin Roda,codana gin roda,Faunera,1419,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
 Comandante Hamiltu,comandante hamiltu,Faunera,1022,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
@@ -323,13 +324,13 @@ Demon Specter,demon specter,Faunera,487,Royal Paladin,,,,,,,,,,2026-11-12T18:21:
 Demusku Plinkarius Marius,demusku plinkarius marius,Faunera,156,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Demusku San Marius,demusku san marius,Faunera,1117,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
 Demusku Xoth Marius,demusku xoth marius,Faunera,171,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T17:27:32Z,,pending
-Derag Julocker,derag julocker,Faunera,78,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T13:51:10Z,,pending
+Derag Julocker,derag julocker,Faunera,80,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Derk Reyes,derk reyes,Faunera,259,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-21T01:28:19Z,,pending
 Destruktis,destruktis,Faunera,734,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-28T12:56:27Z,,pending
 Deviant Shield,deviant shield,Faunera,354,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-25T00:39:13Z,,pending
 Dharmarox,dharmarox,Faunera,516,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Dhuy Berserker,dhuy berserker,Faunera,261,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-27T19:27:11Z,,pending
-Dhuy Knight,dhuy knight,Faunera,546,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
+Dhuy Knight,dhuy knight,Faunera,548,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Dhuy Warmace,dhuy warmace,Faunera,254,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Di Xebec,di xebec,Faunera,187,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-25T11:13:45Z,,pending
 Diarson,diarson,Faunera,765,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-27T19:27:11Z,,pending
@@ -358,14 +359,14 @@ Doktor Stranje,doktor stranje,Faunera,427,Exalted Monk,,,,,,,,,,2026-11-14T17:58
 Domys,domys,Faunera,1014,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-28T12:56:27Z,,pending
 Don Aleksey,don aleksey,Faunera,214,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-27T19:27:11Z,,pending
 Don Barakell,don barakell,Faunera,645,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-24T14:49:26Z,,pending
-Don Chalant,don chalant,Faunera,410,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-27T19:27:11Z,,pending
+Don Chalant,don chalant,Faunera,414,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-29T13:17:49Z,,pending
 Don Come,don come,Faunera,578,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
 Don Jaack,don jaack,Faunera,689,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T12:56:27Z,,pending
 Don Panfi,don panfi,Faunera,839,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Don Red Nose,don red nose,Faunera,69,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T21:42:46Z,,pending
 Don Vuldor,don vuldor,Faunera,235,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-21T09:43:17Z,,pending
 Donkei Monk,donkei monk,Faunera,17,Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Doom Time,doom time,Faunera,438,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T09:43:17Z,,pending
+Doom Time,doom time,Faunera,444,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Dorena Zath,dorena zath,Faunera,8,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Dorimas Karasuul,dorimas karasuul,Faunera,17,Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Doughboy Ek,doughboy ek,Faunera,601,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-28T12:56:27Z,,pending
@@ -389,7 +390,7 @@ Druid Sin Mochila,druid sin mochila,Faunera,82,Exalted Monk,,,,,,,,,,2026-11-14T
 Druilu,druilu,Faunera,196,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-13T16:16:56Z,,pending
 Drunair,drunair,Faunera,51,Elder Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Dueende Hell,dueende hell,Faunera,572,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
-Duke Munted,duke munted,Faunera,383,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
+Duke Munted,duke munted,Faunera,385,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Dukk selene,dukk selene,Faunera,49,Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-28T21:42:46Z,,pending
 Duque Semg,duque semg,Faunera,129,Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-25T21:38:49Z,,pending
 Duragus Dana,duragus dana,Faunera,25,Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
@@ -401,14 +402,14 @@ Edo Phoenyx,edo phoenyx,Faunera,25,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-
 Edowen Thus,edowen thus,Faunera,139,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-26T04:08:20Z,,pending
 Edruid Deluxe,edruid deluxe,Faunera,301,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Eduardob,eduardob,Faunera,140,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-16T01:59:32Z,,pending
-Einar Svartgren,einar svartgren,Faunera,394,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
+Einar Svartgren,einar svartgren,Faunera,395,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Eizm,eizm,Faunera,412,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T04:08:20Z,,pending
 Ekbk,ekbk,Faunera,320,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
 Ektadeusz,ektadeusz,Faunera,352,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T04:08:20Z,,pending
 Ekthormido,ekthormido,Faunera,21,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 El Aborado,el aborado,Faunera,8,Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 El Agua Loca,el agua loca,Faunera,415,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
-El Catsup,el catsup,Faunera,570,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T12:56:27Z,,pending
+El Catsup,el catsup,Faunera,571,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
 El Churrumino,el churrumino,Faunera,464,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-18T07:20:56Z,,pending
 El Curitaman,el curitaman,Faunera,233,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 El Despierto,el despierto,Faunera,335,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
@@ -466,7 +467,7 @@ Evem Kayan,evem kayan,Faunera,206,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,202
 Evil Charlie,evil charlie,Faunera,110,Master Sorcerer,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-28T21:42:46Z,,pending
 Evy Power,evy power,Faunera,25,Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Exiled Archangel,exiled archangel,Faunera,142,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-14T22:19:43Z,,pending
-Exileon,exileon,Faunera,1041,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T12:56:27Z,,pending
+Exileon,exileon,Faunera,1042,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Exsurge,exsurge,Faunera,597,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Faar Away,faar away,Faunera,587,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-23T02:43:04Z,,pending
 Fael Shus,fael shus,Faunera,531,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-21T17:27:32Z,,pending
@@ -482,7 +483,7 @@ Feveel,feveel,Faunera,612,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27
 Fideua,fideua,Faunera,62,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-24T02:53:54Z,,pending
 Financial Tradesman,financial tradesman,Faunera,619,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-22T16:14:16Z,,pending
 Firan Shatei,firan shatei,Faunera,817,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
-Fire hunter family,fire hunter family,Faunera,896,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
+Fire hunter family,fire hunter family,Faunera,896,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Fishtin,fishtin,Faunera,42,Exalted Monk,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-23T02:43:04Z,,pending
 Fisterion,fisterion,Faunera,201,Exalted Monk,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Fivela Fermorr,fivela fermorr,Faunera,9,Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
@@ -492,6 +493,7 @@ Flecha Andante,flecha andante,Faunera,278,Royal Paladin,,,,,,,,,,2026-11-19T00:1
 Flecha Asada,flecha asada,Faunera,59,Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-26T04:08:20Z,,pending
 Fletch Fletcher,fletch fletcher,Faunera,134,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Flia Levofis,flia levofis,Faunera,50,Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-28T21:42:46Z,,pending
+Flurrie,flurrie,Faunera,430,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Fox Mariane,fox mariane,Faunera,33,Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Frangao Paladino,frangao paladino,Faunera,539,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Frank el tanke,frank el tanke,Faunera,451,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-26T22:57:57Z,,pending
@@ -510,7 +512,7 @@ Fujitora Dhez,fujitora dhez,Faunera,502,Exalted Monk,,,,,,,,,,2026-11-22T06:40:0
 Full Smoke,full smoke,Faunera,576,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T04:08:20Z,,pending
 Furdoz,furdoz,Faunera,18,Monk,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Fvralfonso,fvralfonso,Faunera,14,Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
-Fyok Garu,fyok garu,Faunera,8,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-27T19:27:11Z,,pending
+Fyok Garu,fyok garu,Faunera,8,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-29T13:17:49Z,,pending
 Fyoulthir Panisefus,fyoulthir panisefus,Faunera,49,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Gaeus,gaeus,Faunera,397,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-16T01:59:32Z,,pending
 Gafareli Tyfearva,gafareli tyfearva,Faunera,15,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
@@ -541,7 +543,7 @@ Glas Paladona,glas paladona,Faunera,216,Royal Paladin,,,,,,,,,,2026-11-23T02:43:
 Glasspen,glasspen,Faunera,68,Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-28T21:42:46Z,,pending
 Gliferd,gliferd,Faunera,107,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Gohn Shao,gohn shao,Faunera,185,Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
-Goku Ek,goku ek,Faunera,959,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T13:51:10Z,,pending
+Goku Ek,goku ek,Faunera,961,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Goladaro,goladaro,Faunera,793,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Gold Phoennix,gold phoennix,Faunera,127,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Golden Gus,golden gus,Faunera,87,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
@@ -551,7 +553,7 @@ Gothicka,gothicka,Faunera,543,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-
 Gozerix,gozerix,Faunera,51,Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-19T18:59:45Z,,pending
 Graco elite,graco elite,Faunera,634,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
 Gran Magni,gran magni,Faunera,285,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
-Grandpa skimo,grandpa skimo,Faunera,633,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
+Grandpa skimo,grandpa skimo,Faunera,633,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Green Thanos,green thanos,Faunera,245,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Greyfax,greyfax,Faunera,41,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Groove Shooter,groove shooter,Faunera,616,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-28T12:56:27Z,,pending
@@ -571,7 +573,7 @@ Happy Kudi,happy kudi,Faunera,1092,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,20
 Hara Zalyth,hara zalyth,Faunera,9,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Harald Tanke,harald tanke,Faunera,391,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Haramur,haramur,Faunera,452,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-22T21:45:01Z,,pending
-Hardly Dutch,hardly dutch,Faunera,554,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T16:14:16Z,,pending
+Hardly Dutch,hardly dutch,Faunera,557,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Harold ynz,harold ynz,Faunera,1105,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-28T21:42:46Z,,pending
 Hatingme Nonstop,hatingme nonstop,Faunera,449,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-24T02:53:54Z,,pending
 Havokkzin,havokkzin,Faunera,37,Elder Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
@@ -628,7 +630,7 @@ Iria Seran,iria seran,Faunera,168,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026
 Irina Loricus,irina loricus,Faunera,37,Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-27T19:27:11Z,,pending
 Iron Justacab,iron justacab,Faunera,132,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Iron Vichenty,iron vichenty,Faunera,140,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
-Ironrise,ironrise,Faunera,663,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-20T09:58:14Z,,pending
+Ironrise,ironrise,Faunera,670,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
 Irzorm,irzorm,Faunera,8,Monk,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Isaed,isaed,Faunera,103,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-22T06:40:07Z,,pending
 Isela Rod,isela rod,Faunera,743,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
@@ -661,6 +663,7 @@ Jeff folkwiin,jeff folkwiin,Faunera,636,Elite Knight,,,,,,,,,,2026-11-11T18:41:3
 Jeigy,jeigy,Faunera,708,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-17T23:29:35Z,,pending
 Jeitzo Melendez es,jeitzo melendez es,Faunera,715,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Jekesitov,jekesitov,Faunera,347,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T21:45:01Z,,pending
+Jeria Envera,jeria envera,Faunera,43,Exalted Monk,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Jesseh Pinkman,jesseh pinkman,Faunera,58,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Jessiuwu,jessiuwu,Faunera,419,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-27T19:27:11Z,,pending
 Jestat Mon,jestat mon,Faunera,70,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-24T02:53:54Z,,pending
@@ -674,21 +677,21 @@ Jiny Oniag,jiny oniag,Faunera,454,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,202
 Jiren,jiren,Faunera,275,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
 Jix Novix,jix novix,Faunera,579,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
 Jo Seth,jo seth,Faunera,336,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-27T19:27:11Z,,pending
-Joao Vitor,joao vitor,Faunera,691,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-25T21:38:49Z,,pending
+Joao Vitor,joao vitor,Faunera,692,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-29T13:17:49Z,,pending
 Johan Aeviruvax,johan aeviruvax,Faunera,65,Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Johnny Eso,johnny eso,Faunera,444,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-27T19:27:11Z,,pending
 Joker Bojji,joker bojji,Faunera,380,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T04:08:20Z,,pending
 Jonapresto,jonapresto,Faunera,1169,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T12:56:27Z,,pending
-Jonteb,jonteb,Faunera,677,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-22T06:40:07Z,,pending
+Jonteb,jonteb,Faunera,677,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-29T13:17:49Z,,pending
 Jose Eme ese,jose eme ese,Faunera,848,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T06:40:07Z,,pending
 Jose Erre pe,jose erre pe,Faunera,520,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T16:14:16Z,,pending
 Joseg,joseg,Faunera,72,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Josemalaver,josemalaver,Faunera,72,Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-26T22:57:57Z,,pending
-Jota Jotas,jota jotas,Faunera,1121,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-28T12:56:27Z,,pending
+Jota Jotas,jota jotas,Faunera,1122,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-29T13:17:49Z,,pending
 Jota Thebeast,jota thebeast,Faunera,728,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
 Jovancito Dhez,jovancito dhez,Faunera,599,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-23T02:43:04Z,,pending
 Joven Knight Vitera,joven knight vitera,Faunera,103,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-25T11:13:45Z,,pending
-Joven Paladin,joven paladin,Faunera,332,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
+Joven Paladin,joven paladin,Faunera,332,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Jrickyy,jrickyy,Faunera,384,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Juanpedro,juanpedro,Faunera,73,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Juape,juape,Faunera,1289,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-23T02:43:04Z,,pending
@@ -751,7 +754,7 @@ Killav,killav,Faunera,183,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T2
 Killer Chema,killer chema,Faunera,362,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-19T00:19:21Z,,pending
 Killer Vivo,killer vivo,Faunera,160,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-22T06:40:07Z,,pending
 Kimus Natty,kimus natty,Faunera,8,Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
-Kina Cute,kina cute,Faunera,584,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
+Kina Cute,kina cute,Faunera,585,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-29T13:17:49Z,,pending
 Kina Pitero,kina pitero,Faunera,471,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
 King Dean,king dean,Faunera,57,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T13:51:10Z,,pending
 King Koga,king koga,Faunera,411,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
@@ -799,9 +802,10 @@ La Pipas,la pipas,Faunera,51,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-
 La ultima opcion,la ultima opcion,Faunera,111,Master Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Laatre,laatre,Faunera,431,Royal Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-22T21:45:01Z,,pending
 Labryga,labryga,Faunera,485,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-22T06:40:07Z,,pending
-Lade Zana,lade zana,Faunera,25,Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-24T14:49:26Z,,pending
+Lade Zana,lade zana,Faunera,25,Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-29T13:17:49Z,,pending
 Ladis Washerum,ladis washerum,Faunera,1138,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
 Lady Crracker,lady crracker,Faunera,142,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
+Lady Horned Fox,lady horned fox,Faunera,32,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Lady Ketily,lady ketily,Faunera,432,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Lady Liskarm,lady liskarm,Faunera,62,Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Lady Romannof,lady romannof,Faunera,230,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
@@ -815,7 +819,7 @@ Larad Durian,larad durian,Faunera,103,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z
 Larry el sucio,larry el sucio,Faunera,326,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-19T00:19:21Z,,pending
 Lartoxar,lartoxar,Faunera,62,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Last Reign,last reign,Faunera,303,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-26T13:51:10Z,,pending
-Lavnek,lavnek,Faunera,901,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T12:56:27Z,,pending
+Lavnek,lavnek,Faunera,901,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Le Noxe,le noxe,Faunera,614,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-23T02:43:04Z,,pending
 Leah Mox,leah mox,Faunera,118,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-24T14:49:26Z,,pending
 Leb Azin,leb azin,Faunera,405,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-25T00:39:13Z,,pending
@@ -823,21 +827,21 @@ Leevai,leevai,Faunera,600,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25
 Leha Ephris,leha ephris,Faunera,8,Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Leicyzczsin,leicyzczsin,Faunera,175,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Leih Caldus,leih caldus,Faunera,250,Master Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Lenion Akliter,lenion akliter,Faunera,1180,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
+Lenion Akliter,lenion akliter,Faunera,1180,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Leonhartha Lone,leonhartha lone,Faunera,88,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-17T15:55:55Z,,pending
 Leowan kenovish,leowan kenovish,Faunera,531,Royal Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Lerion Hara,lerion hara,Faunera,152,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Less Effort,less effort,Faunera,394,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-22T06:40:07Z,,pending
 Lestia Amiveria,lestia amiveria,Faunera,103,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
-Lethark,lethark,Faunera,1238,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
+Lethark,lethark,Faunera,1238,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Lethork,lethork,Faunera,1161,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
 Lethrack Zarta,lethrack zarta,Faunera,8,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-23T02:43:04Z,,pending
-Lexi Sheirud,lexi sheirud,Faunera,590,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T13:51:10Z,,pending
+Lexi Sheirud,lexi sheirud,Faunera,593,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Leyax Ederoux,leyax ederoux,Faunera,396,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-19T18:59:45Z,,pending
 Lezar Duovi,lezar duovi,Faunera,8,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Lidian,lidian,Faunera,224,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-21T17:27:32Z,,pending
 Ligolas,ligolas,Faunera,400,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-23T02:43:04Z,,pending
-Lil Niicky,lil niicky,Faunera,952,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
+Lil Niicky,lil niicky,Faunera,953,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-29T13:17:49Z,,pending
 Lil Rimuru,lil rimuru,Faunera,391,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-26T22:57:57Z,,pending
 Lilith Artemis,lilith artemis,Faunera,1873,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T06:40:07Z,,pending
 Lilith Demon Princess,lilith demon princess,Faunera,748,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-27T19:27:11Z,,pending
@@ -848,7 +852,7 @@ Lindeyvs,lindeyvs,Faunera,862,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11
 Lingua presaa,lingua presaa,Faunera,39,Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Linguaa presa,linguaa presa,Faunera,62,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-28T21:42:46Z,,pending
 Link Aum,link aum,Faunera,203,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-23T02:43:04Z,,pending
-Link George,link george,Faunera,25,Elite Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-28T12:56:27Z,,pending
+Link George,link george,Faunera,25,Elite Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-29T13:17:49Z,,pending
 Lira Lightbringer,lira lightbringer,Faunera,292,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Lisdexxa,lisdexxa,Faunera,8,Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Lisshaa in Faunera,lisshaa in faunera,Faunera,8,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
@@ -859,7 +863,7 @@ Livob Korthon,livob korthon,Faunera,8,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-
 Lizyar Sist,lizyar sist,Faunera,291,Exalted Monk,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Lizzy Mcalpine,lizzy mcalpine,Faunera,123,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-21T01:28:19Z,,pending
 Loba cazadora,loba cazadora,Faunera,36,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
-Loggins of Dangerzone,loggins of dangerzone,Faunera,622,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-23T02:43:04Z,,pending
+Loggins of Dangerzone,loggins of dangerzone,Faunera,622,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
 Loirinha kodak,loirinha kodak,Faunera,37,Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-17T15:55:55Z,,pending
 Loko Kalimera,loko kalimera,Faunera,19,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Lokong,lokong,Faunera,984,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T23:10:05Z,,pending
@@ -868,7 +872,7 @@ Lone Star,lone star,Faunera,60,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-1
 Longi Zarpao,longi zarpao,Faunera,474,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T04:08:20Z,,pending
 Longus jumpus,longus jumpus,Faunera,38,Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-25T00:39:13Z,,pending
 Lord Bhishma,lord bhishma,Faunera,184,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
-Lord Bud Burner,lord bud burner,Faunera,260,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-28T12:56:27Z,,pending
+Lord Bud Burner,lord bud burner,Faunera,263,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-29T13:17:49Z,,pending
 Lord dailong,lord dailong,Faunera,108,Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Lord Dust,lord dust,Faunera,58,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-25T21:38:49Z,,pending
 Lord Kalell,lord kalell,Faunera,1807,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-24T14:49:26Z,,pending
@@ -955,7 +959,7 @@ Massacro Azzurra,massacro azzurra,Faunera,770,Elder Druid,,,,,,,,,,2026-11-14T11
 Massrez,massrez,Faunera,266,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-26T04:08:20Z,,pending
 Mast Daran,mast daran,Faunera,537,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-16T01:59:32Z,,pending
 Mast Maracu,mast maracu,Faunera,964,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T12:56:27Z,,pending
-Mawr,mawr,Faunera,805,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
+Mawr,mawr,Faunera,805,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Maxie Abyss,maxie abyss,Faunera,309,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-24T14:49:26Z,,pending
 Maximus Decimusss,maximus decimusss,Faunera,86,Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-22T21:45:01Z,,pending
 Mayaxa,mayaxa,Faunera,272,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-26T22:57:57Z,,pending
@@ -964,7 +968,7 @@ Maz Monk,maz monk,Faunera,489,Exalted Monk,,,,,,,,,,2026-11-16T20:25:18Z,2026-11
 Mcclubbin,mcclubbin,Faunera,379,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T17:27:32Z,,pending
 Mechamel,mechamel,Faunera,319,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-27T19:27:11Z,,pending
 Medik,medik,Faunera,412,Elder Druid,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
-Mediveth,mediveth,Faunera,892,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
+Mediveth,mediveth,Faunera,893,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T13:17:49Z,,pending
 Meemim,meemim,Faunera,42,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Meicoomon,meicoomon,Faunera,368,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-24T14:49:26Z,,pending
 Meilor Depot,meilor depot,Faunera,37,Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-24T14:49:26Z,,pending
@@ -996,7 +1000,7 @@ Mithril Seeker,mithril seeker,Faunera,42,Master Sorcerer,,,,,,,,,,2026-11-18T07:
 Mizhune,mizhune,Faunera,921,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
 Moccaa,moccaa,Faunera,527,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T11:13:45Z,,pending
 Mochomera,mochomera,Faunera,327,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T21:42:46Z,,pending
-Mogly princesss,mogly princesss,Faunera,1153,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-27T19:27:11Z,,pending
+Mogly princesss,mogly princesss,Faunera,1154,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Momo Ayasse,momo ayasse,Faunera,46,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-26T04:08:20Z,,pending
 Monge Relaxado,monge relaxado,Faunera,702,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T00:39:13Z,,pending
 Monjeson,monjeson,Faunera,779,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-17T15:55:55Z,,pending
@@ -1016,7 +1020,7 @@ Mort Grago,mort grago,Faunera,31,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026
 Mortadela De Tapara,mortadela de tapara,Faunera,815,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
 Motoboy Lionheart,motoboy lionheart,Faunera,868,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T13:51:10Z,,pending
 Motorista Knight,motorista knight,Faunera,932,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T13:51:10Z,,pending
-Mrworldwyde,mrworldwyde,Faunera,868,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
+Mrworldwyde,mrworldwyde,Faunera,868,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Muadip,muadip,Faunera,272,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-22T16:14:16Z,,pending
 Munnki,munnki,Faunera,706,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Mystadros Gryn,mystadros gryn,Faunera,495,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
@@ -1045,10 +1049,11 @@ Nerfed Name,nerfed name,Faunera,1082,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:2
 Nero top,nero top,Faunera,86,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Neuvillette Star,neuvillette star,Faunera,107,Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Neveslendo,neveslendo,Faunera,307,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-13T16:16:56Z,,pending
-Nick Malashis,nick malashis,Faunera,267,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-25T00:39:13Z,,pending
+Nick Malashis,nick malashis,Faunera,269,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-29T13:17:49Z,,pending
 Nicky The Hunter,nicky the hunter,Faunera,24,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Nico Olvia,nico olvia,Faunera,763,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T13:51:10Z,,pending
 Nie Obrazaj,nie obrazaj,Faunera,636,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-27T19:27:11Z,,pending
+Nifyh,nifyh,Faunera,50,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Nightmare Zulex,nightmare zulex,Faunera,65,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-20T18:35:38Z,,pending
 Nigonaan Ardolifon,nigonaan ardolifon,Faunera,8,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-28T12:56:27Z,,pending
 Nina Skye,nina skye,Faunera,280,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-15T21:01:09Z,,pending
@@ -1062,7 +1067,7 @@ Noble Noob,noble noob,Faunera,94,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22
 Nobodyspecial,nobodyspecial,Faunera,1042,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Nocny von Eve,nocny von eve,Faunera,8,Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Nodory,nodory,Faunera,265,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-26T13:51:10Z,,pending
-Nogra Artilvedoe,nogra artilvedoe,Faunera,26,Exalted Monk,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
+Nogra Artilvedoe,nogra artilvedoe,Faunera,35,Exalted Monk,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-29T13:17:49Z,,pending
 Nomu Vi,nomu vi,Faunera,1391,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
 Norg,norg,Faunera,687,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-23T14:32:01Z,,pending
 Norgler,norgler,Faunera,68,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T01:28:19Z,,pending
@@ -1142,7 +1147,8 @@ Pasquinho,pasquinho,Faunera,1015,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,202
 Pax Tecum,pax tecum,Faunera,9,Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Payox,payox,Faunera,694,Exalted Monk,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-26T22:57:57Z,,pending
 Peacefinder,peacefinder,Faunera,387,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T01:28:19Z,,pending
-Peches tokes,peches tokes,Faunera,1473,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-28T12:56:27Z,,pending
+Peartul Migolan,peartul migolan,Faunera,19,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
+Peches tokes,peches tokes,Faunera,1474,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-29T13:17:49Z,,pending
 Pechis spartano,pechis spartano,Faunera,396,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
 Pegalootpranos,pegalootpranos,Faunera,8,Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Pellizcada de Chorizo,pellizcada de chorizo,Faunera,73,Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-24T02:53:54Z,,pending
@@ -1184,7 +1190,7 @@ Presences,presences,Faunera,181,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026
 Prime Potpot,prime potpot,Faunera,139,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-28T21:42:46Z,,pending
 Prime Potteroo,prime potteroo,Faunera,14,Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Princess Dean,princess dean,Faunera,55,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-25T00:39:13Z,,pending
-Profe Del Mal,profe del mal,Faunera,636,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-28T12:56:27Z,,pending
+Profe Del Mal,profe del mal,Faunera,636,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-29T13:17:49Z,,pending
 Profesor Byl,profesor byl,Faunera,143,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T21:38:49Z,,pending
 Projectzero,projectzero,Faunera,63,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T04:08:20Z,,pending
 Prooxyx,prooxyx,Faunera,704,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-25T00:39:13Z,,pending
@@ -1220,7 +1226,7 @@ Ramperplay,ramperplay,Faunera,144,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,202
 Rana Devil,rana devil,Faunera,77,Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-20T09:58:14Z,,pending
 Raoulfur,raoulfur,Faunera,2,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Raps Kamoya,raps kamoya,Faunera,21,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
-Raskte,raskte,Faunera,1087,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-28T12:56:27Z,,pending
+Raskte,raskte,Faunera,1089,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-29T13:17:49Z,,pending
 Raulzera Dofluxo,raulzera dofluxo,Faunera,310,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-28T12:56:27Z,,pending
 Rauranatia Jeon,rauranatia jeon,Faunera,8,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Ravanthous Laros,ravanthous laros,Faunera,8,Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
@@ -1228,6 +1234,7 @@ Raxaegon,raxaegon,Faunera,799,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-1
 Ray Bloodbath,ray bloodbath,Faunera,11,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Rayzen Golden Tiger,rayzen golden tiger,Faunera,36,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-16T01:59:32Z,,pending
 Razaurb Aletdor,razaurb aletdor,Faunera,19,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
+Razhards,razhards,Faunera,147,Elite Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Raziel Stark,raziel stark,Faunera,620,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Re Albi,re albi,Faunera,151,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Rebullosa,rebullosa,Faunera,381,Exalted Monk,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-22T16:14:16Z,,pending
@@ -1256,10 +1263,11 @@ Rigelclaw,rigelclaw,Faunera,837,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-
 Rigelstar,rigelstar,Faunera,17,Monk,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Riltt,riltt,Faunera,648,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Ringus Dingus,ringus dingus,Faunera,22,Exalted Monk,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
+Ringy Dingy,ringy dingy,Faunera,41,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Ritta Joohye,ritta joohye,Faunera,65,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Rjotaa,rjotaa,Faunera,482,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-25T21:38:49Z,,pending
 Robydruid,robydruid,Faunera,33,Druid,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-25T00:39:13Z,,pending
-Rock Girl,rock girl,Faunera,892,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
+Rock Girl,rock girl,Faunera,893,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T13:17:49Z,,pending
 Rockstar Amr,rockstar amr,Faunera,880,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T12:56:27Z,,pending
 Rodolfiinho,rodolfiinho,Faunera,27,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Rodzao Addams,rodzao addams,Faunera,733,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T22:57:57Z,,pending
@@ -1275,12 +1283,12 @@ Root Canals,root canals,Faunera,250,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,20
 Rovin Emisin,rovin emisin,Faunera,115,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Royal Ely,royal ely,Faunera,745,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-26T04:08:20Z,,pending
 Royal Jungler,royal jungler,Faunera,324,Royal Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
-Royal Kim Possible,royal kim possible,Faunera,31,Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
+Royal Kim Possible,royal kim possible,Faunera,34,Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-29T13:17:49Z,,pending
 Royal Stylee,royal stylee,Faunera,338,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T09:43:17Z,,pending
 Royal taquitos,royal taquitos,Faunera,414,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Rraiden,rraiden,Faunera,41,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Ruas Valm,ruas valm,Faunera,82,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
-Rubezal,rubezal,Faunera,1119,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-28T12:56:27Z,,pending
+Rubezal,rubezal,Faunera,1119,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-29T13:17:49Z,,pending
 Rubi Taura,rubi taura,Faunera,211,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-27T19:27:11Z,,pending
 Ruby Hud,ruby hud,Faunera,17,Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Rudolphus,rudolphus,Faunera,329,Exalted Monk,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
@@ -1289,7 +1297,7 @@ Ruthless Kidd,ruthless kidd,Faunera,324,Elder Druid,,,,,,,,,,2026-11-22T06:40:07
 Rykui,rykui,Faunera,372,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Rynce Opadajoo,rynce opadajoo,Faunera,1095,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-27T19:27:11Z,,pending
 Ryox Rohyr,ryox rohyr,Faunera,7,Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
-Rys ek,rys ek,Faunera,647,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
+Rys ek,rys ek,Faunera,647,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Ryujin Healer,ryujin healer,Faunera,8,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Ryzand,ryzand,Faunera,1340,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-25T00:39:13Z,,pending
 Saanvi San,saanvi san,Faunera,343,Exalted Monk,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
@@ -1306,6 +1314,7 @@ Saitama Frostwarden,saitama frostwarden,Faunera,904,Elder Druid,,,,,,,,,,2026-11
 Salan Tock,salan tock,Faunera,303,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-16T20:25:18Z,,pending
 Salisha Sakura,salisha sakura,Faunera,67,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Samus Geok,samus geok,Faunera,8,Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
+Sandeolamark,sandeolamark,Faunera,30,Elite Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Sanwin Miron,sanwin miron,Faunera,17,Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Sarion Zamith,sarion zamith,Faunera,527,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-25T00:39:13Z,,pending
 Sashimi Sushi,sashimi sushi,Faunera,45,Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
@@ -1357,14 +1366,14 @@ Shilkin Elan,shilkin elan,Faunera,28,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,
 Shin Ryuu,shin ryuu,Faunera,1065,Exalted Monk,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Shinguez,shinguez,Faunera,133,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Shiouna Demup,shiouna demup,Faunera,15,Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
-Shirag,shirag,Faunera,534,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
+Shirag,shirag,Faunera,536,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-29T13:17:49Z,,pending
 Shiroox Ascendant,shiroox ascendant,Faunera,620,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Shisuii Monk,shisuii monk,Faunera,282,Exalted Monk,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Shootsharp,shootsharp,Faunera,81,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-23T14:32:01Z,,pending
 Shootto,shootto,Faunera,813,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-26T04:08:20Z,,pending
 Shorto Ek,shorto ek,Faunera,375,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T13:51:10Z,,pending
 Shurrix,shurrix,Faunera,991,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
-Shushed,shushed,Faunera,593,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
+Shushed,shushed,Faunera,594,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Shuwi of Rivia,shuwi of rivia,Faunera,51,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Siahn khan,siahn khan,Faunera,142,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Siankan,siankan,Faunera,57,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-28T21:42:46Z,,pending
@@ -1377,14 +1386,14 @@ Sio Tanky Salami,sio tanky salami,Faunera,206,Elite Knight,,,,,,,,,,2026-11-14T0
 Siobiscuit,siobiscuit,Faunera,836,Elder Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Siofor Sale,siofor sale,Faunera,80,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T09:43:17Z,,pending
 Siolicious,siolicious,Faunera,255,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
-Siou Later,siou later,Faunera,478,Elder Druid,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-28T12:56:27Z,,pending
+Siou Later,siou later,Faunera,478,Elder Druid,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-29T13:17:49Z,,pending
 Sioyou Later,sioyou later,Faunera,2005,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
 Sir Alison,sir alison,Faunera,1005,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-25T00:39:13Z,,pending
 Sir Argonauta,sir argonauta,Faunera,217,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T13:51:10Z,,pending
 Sir Brujah,sir brujah,Faunera,431,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-18T07:20:56Z,,pending
 Sir Eddie Max,sir eddie max,Faunera,563,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T13:51:10Z,,pending
 Sir Josit,sir josit,Faunera,123,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-16T20:25:18Z,,pending
-Sir Knope,sir knope,Faunera,639,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T04:08:20Z,,pending
+Sir Knope,sir knope,Faunera,639,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Sir Nauly,sir nauly,Faunera,8,Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Sir Obex,sir obex,Faunera,25,Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Sir Rodless,sir rodless,Faunera,986,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
@@ -1396,7 +1405,7 @@ Sirdominic santiago,sirdominic santiago,Faunera,136,Exalted Monk,,,,,,,,,,2026-1
 Sirilon,sirilon,Faunera,209,Exalted Monk,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-26T04:08:20Z,,pending
 Siriuss Blaackk,siriuss blaackk,Faunera,122,Master Sorcerer,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Sirry,sirry,Faunera,972,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
-Sketchii,sketchii,Faunera,159,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T21:42:46Z,,pending
+Sketchii,sketchii,Faunera,161,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
 Skillzorek,skillzorek,Faunera,633,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-25T00:39:13Z,,pending
 Skimkyo,skimkyo,Faunera,73,Royal Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Skug Death,skug death,Faunera,334,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
@@ -1412,7 +1421,7 @@ So Sereno,so sereno,Faunera,357,Exalted Monk,,,,,,,,,,2026-11-19T18:59:45Z,2026-
 Soft Reset,soft reset,Faunera,776,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T01:28:19Z,,pending
 Solecito Ek,solecito ek,Faunera,124,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-19T10:15:49Z,,pending
 Solitary Shellseeker,solitary shellseeker,Faunera,122,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Sollun Jideeo Tah,sollun jideeo tah,Faunera,456,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T04:08:20Z,,pending
+Sollun Jideeo Tah,sollun jideeo tah,Faunera,458,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T13:17:49Z,,pending
 Solo Enjoyer,solo enjoyer,Faunera,112,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Solons Anytherayn,solons anytherayn,Faunera,172,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Solrak Soul,solrak soul,Faunera,700,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-23T02:43:04Z,,pending
@@ -1437,12 +1446,14 @@ Squibbets,squibbets,Faunera,924,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-1
 Stabick,stabick,Faunera,2043,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
 Stalker Face,stalker face,Faunera,67,Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-27T19:27:11Z,,pending
 Stefoh Ed,stefoh ed,Faunera,217,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
+Steinwave,steinwave,Faunera,94,Elder Druid,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Sthephi,sthephi,Faunera,88,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Stillmind,stillmind,Faunera,232,Exalted Monk,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Stome Shinu,stome shinu,Faunera,152,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-27T19:27:11Z,,pending
 Stonewolf,stonewolf,Faunera,916,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T12:56:27Z,,pending
 Straki,straki,Faunera,541,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Styleprox,styleprox,Faunera,524,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-24T02:53:54Z,,pending
+Subzek,subzek,Faunera,672,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Sucha Karma,sucha karma,Faunera,42,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Sugar King,sugar king,Faunera,47,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Sukecks,sukecks,Faunera,539,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-26T22:57:57Z,,pending
@@ -1476,7 +1487,7 @@ Talion Red,talion red,Faunera,121,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,20
 Tamo Debeise,tamo debeise,Faunera,12,Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-14T22:19:43Z,,pending
 Tamo Deolho,tamo deolho,Faunera,8,Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Tanis of Solace,tanis of solace,Faunera,115,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-24T02:53:54Z,,pending
-Tanjiro Nakamoto,tanjiro nakamoto,Faunera,408,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
+Tanjiro Nakamoto,tanjiro nakamoto,Faunera,408,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Tap Teller,tap teller,Faunera,60,Master Sorcerer,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Taquion,taquion,Faunera,200,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Targor Lano,targor lano,Faunera,933,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-27T19:27:11Z,,pending
@@ -1492,7 +1503,7 @@ Tempest Runn,tempest runn,Faunera,843,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,
 Tenje,tenje,Faunera,269,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T01:28:19Z,,pending
 Teorema Inverso,teorema inverso,Faunera,73,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Teporocho Gacho,teporocho gacho,Faunera,750,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
-Tetlioon,tetlioon,Faunera,820,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T13:51:10Z,,pending
+Tetlioon,tetlioon,Faunera,822,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T13:17:49Z,,pending
 Teto Stark,teto stark,Faunera,569,Exalted Monk,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-25T21:38:49Z,,pending
 Tetto Stark,tetto stark,Faunera,144,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Teyvat Knight,teyvat knight,Faunera,202,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-22T06:40:07Z,,pending
@@ -1511,7 +1522,7 @@ The Seven Meliodas,the seven meliodas,Faunera,865,Elite Knight,,,,,,,,,,2026-11-
 The Shieldmaiden,the shieldmaiden,Faunera,150,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-16T01:59:32Z,,pending
 The Skyler,the skyler,Faunera,851,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-24T02:53:54Z,,pending
 The Yaro,the yaro,Faunera,817,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-27T19:27:11Z,,pending
-Theamo lool,theamo lool,Faunera,245,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
+Theamo lool,theamo lool,Faunera,245,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Theendorr,theendorr,Faunera,186,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Thegonia Deshus,thegonia deshus,Faunera,123,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Thejagger,thejagger,Faunera,12,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
@@ -1520,6 +1531,7 @@ Theranos Guardian,theranos guardian,Faunera,90,Elite Knight,,,,,,,,,,2026-11-23T
 Thicc Palm,thicc palm,Faunera,38,Exalted Monk,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Thius Vitera,thius vitera,Faunera,431,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Thor Firehawk,thor firehawk,Faunera,92,Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
+Thora Asakos,thora asakos,Faunera,50,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Thrud Quill,thrud quill,Faunera,8,Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Thudyr Ston,thudyr ston,Faunera,703,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T22:57:57Z,,pending
 Thunderbolt Starlight,thunderbolt starlight,Faunera,635,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
@@ -1556,7 +1568,7 @@ Trollenlinea,trollenlinea,Faunera,102,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23
 Tros Raymo,tros raymo,Faunera,85,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-28T21:42:46Z,,pending
 Truffy Ante,truffy ante,Faunera,98,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
 Tsukuiomy,tsukuiomy,Faunera,446,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-26T04:08:20Z,,pending
-Tsukuyomi Darkmoon,tsukuyomi darkmoon,Faunera,1050,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
+Tsukuyomi Darkmoon,tsukuyomi darkmoon,Faunera,1050,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Tuchichy Takaida,tuchichy takaida,Faunera,105,Exalted Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Tudakila Daxi,tudakila daxi,Faunera,8,Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Turndown Forwat,turndown forwat,Faunera,173,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-25T00:39:13Z,,pending
@@ -1564,13 +1576,13 @@ Tutankamonk,tutankamonk,Faunera,634,Exalted Monk,,,,,,,,,,2026-11-25T00:39:13Z,2
 Two minus Two,two minus two,Faunera,172,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Txoqo,txoqo,Faunera,761,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
 Tygers of Hell,tygers of hell,Faunera,380,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-26T13:51:10Z,,pending
-Tyler Doc,tyler doc,Faunera,28,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
+Tyler Doc,tyler doc,Faunera,31,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-29T13:17:49Z,,pending
 Tynakos,tynakos,Faunera,291,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
-Tyrant King Susanoo,tyrant king susanoo,Faunera,1309,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-27T19:27:11Z,,pending
+Tyrant King Susanoo,tyrant king susanoo,Faunera,1309,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Ulerath,ulerath,Faunera,27,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Ulereando,ulereando,Faunera,395,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Umoji,umoji,Faunera,104,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
-Umpicole,umpicole,Faunera,87,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-27T19:27:11Z,,pending
+Umpicole,umpicole,Faunera,90,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-29T13:17:49Z,,pending
 Unara Athidux,unara athidux,Faunera,49,Exalted Monk,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Undead Swordman,undead swordman,Faunera,859,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T22:57:57Z,,pending
 Unhappy Gilmore,unhappy gilmore,Faunera,97,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
@@ -1602,12 +1614,12 @@ Veii,veii,Faunera,282,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-21T01:2
 Veiote,veiote,Faunera,1020,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-24T02:53:54Z,,pending
 Velflayer,velflayer,Faunera,1062,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-27T19:27:11Z,,pending
 Venorian Merchant,venorian merchant,Faunera,111,Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
-Vers Lavant,vers lavant,Faunera,1159,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T12:56:27Z,,pending
+Vers Lavant,vers lavant,Faunera,1160,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
 Veydrak,veydrak,Faunera,780,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-24T02:53:54Z,,pending
 Veyrith,veyrith,Faunera,362,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-25T00:39:13Z,,pending
 Vhaagarr,vhaagarr,Faunera,239,Elder Druid,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Vhanes Shooter,vhanes shooter,Faunera,382,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-20T18:35:38Z,,pending
-Vharock,vharock,Faunera,408,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-28T21:42:46Z,,pending
+Vharock,vharock,Faunera,409,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-29T13:17:49Z,,pending
 Vian Shon,vian shon,Faunera,20,Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Vicensz,vicensz,Faunera,1390,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
 Vichenty,vichenty,Faunera,1683,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
@@ -1632,14 +1644,14 @@ Vorquazul,vorquazul,Faunera,377,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,20
 Vramerx,vramerx,Faunera,482,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-24T02:53:54Z,,pending
 Vulcano Azzurra,vulcano azzurra,Faunera,775,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
 Vulcano Black,vulcano black,Faunera,278,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
-Vurn,vurn,Faunera,299,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
+Vurn,vurn,Faunera,300,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Vyrn,vyrn,Faunera,307,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
 Wagnim Fisgatodas,wagnim fisgatodas,Faunera,551,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-26T13:51:10Z,,pending
 Wakapunkz,wakapunkz,Faunera,461,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T04:08:20Z,,pending
 Wako Da Sorc,wako da sorc,Faunera,502,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-22T06:40:07Z,,pending
 Wall Op,wall op,Faunera,149,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Wan Fist,wan fist,Faunera,279,Master Sorcerer,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
-Warfell Uff,warfell uff,Faunera,129,Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T04:08:20Z,,pending
+Warfell Uff,warfell uff,Faunera,129,Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Wariatek Venox,wariatek venox,Faunera,603,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Warpigs,warpigs,Faunera,675,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-26T13:51:10Z,,pending
 Watagazh,watagazh,Faunera,488,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-28T12:56:27Z,,pending
@@ -1670,7 +1682,7 @@ Xilroth,xilroth,Faunera,658,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-2
 Xinsho,xinsho,Faunera,195,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
 Xkillax,xkillax,Faunera,677,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Xouyiro Stark,xouyiro stark,Faunera,537,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
-Xumur Dean,xumur dean,Faunera,82,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-23T02:43:04Z,,pending
+Xumur Dean,xumur dean,Faunera,82,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-29T13:17:49Z,,pending
 Xurdo,xurdo,Faunera,409,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-28T12:56:27Z,,pending
 Xuzzoji,xuzzoji,Faunera,741,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T22:57:57Z,,pending
 Xyths,xyths,Faunera,59,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-24T02:53:54Z,,pending
@@ -1678,31 +1690,31 @@ Xyzet,xyzet,Faunera,530,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-19T0
 Xzibliitz,xzibliitz,Faunera,1061,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T13:51:10Z,,pending
 Ya Mada,ya mada,Faunera,256,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
 Yah Hell,yah hell,Faunera,523,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-26T04:08:20Z,,pending
-Yakkult,yakkult,Faunera,69,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-26T04:08:20Z,,pending
+Yakkult,yakkult,Faunera,75,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-29T13:17:49Z,,pending
 Yaladrix,yaladrix,Faunera,129,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-27T19:27:11Z,,pending
 Yaleha,yaleha,Faunera,644,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T01:28:19Z,,pending
 Yato Monk,yato monk,Faunera,658,Exalted Monk,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-26T04:08:20Z,,pending
 Yatori,yatori,Faunera,320,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-15T21:01:09Z,,pending
-Yautli,yautli,Faunera,1114,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-28T12:56:27Z,,pending
+Yautli,yautli,Faunera,1116,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-29T13:17:49Z,,pending
 Yayotwo,yayotwo,Faunera,338,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-26T04:08:20Z,,pending
 Yegch,yegch,Faunera,21,Sorcerer,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Yeic Yeic,yeic yeic,Faunera,87,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Yexia,yexia,Faunera,385,Exalted Monk,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-23T02:43:04Z,,pending
 Ylon Lucadora,ylon lucadora,Faunera,9,Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Ynba,ynba,Faunera,446,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T00:39:13Z,,pending
-Yolixpa Storm,yolixpa storm,Faunera,90,Elder Druid,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
+Yolixpa Storm,yolixpa storm,Faunera,93,Elder Druid,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-29T13:17:49Z,,pending
 Yoruki,yoruki,Faunera,2,Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Yoski,yoski,Faunera,12,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Yossaled Melad,yossaled melad,Faunera,8,Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Young Capone,young capone,Faunera,28,Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-26T13:51:10Z,,pending
 Young Sorrentino,young sorrentino,Faunera,448,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T17:27:32Z,,pending
 Your Tobi,your tobi,Faunera,890,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-24T02:53:54Z,,pending
-Yudiro Hama,yudiro hama,Faunera,672,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-20T09:58:14Z,,pending
+Yudiro Hama,yudiro hama,Faunera,679,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-29T13:17:49Z,,pending
 Yukiitoo,yukiitoo,Faunera,407,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Yummy Slummy,yummy slummy,Faunera,368,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Yurine,yurine,Faunera,101,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Zaber Bakeo,zaber bakeo,Faunera,8,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
-Zaca Muelaz,zaca muelaz,Faunera,1051,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
+Zaca Muelaz,zaca muelaz,Faunera,1051,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Zagaxz,zagaxz,Faunera,182,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-16T20:25:18Z,,pending
 Zalizzors Teobel,zalizzors teobel,Faunera,26,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Zamkuditoo,zamkuditoo,Faunera,1051,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
@@ -1723,7 +1735,7 @@ Zeon nic,zeon nic,Faunera,965,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-
 Zesshi,zesshi,Faunera,92,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-26T04:08:20Z,,pending
 Zicarpo,zicarpo,Faunera,337,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Zicarppa,zicarppa,Faunera,891,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
-Zika Fer,zika fer,Faunera,84,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-21T01:28:19Z,,pending
+Zika Fer,zika fer,Faunera,101,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-29T13:17:49Z,,pending
 Zionbeby,zionbeby,Faunera,9,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Zionbeibi,zionbeibi,Faunera,13,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Zipocast,zipocast,Faunera,9,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
