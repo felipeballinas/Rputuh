@@ -1,10 +1,11 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
-Abyssol,abyssol,Idyllia,149,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
-Adiran Irodil,adiran irodil,Idyllia,21,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
+Abyssol,abyssol,Idyllia,151,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
+Adiran Irodil,adiran irodil,Idyllia,22,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-06T21:49:38Z,,pending
 Adus Cane,adus cane,Idyllia,42,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-17T23:29:35Z,,pending
 Adwi Raell,adwi raell,Idyllia,23,Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
+Aehther,aehther,Idyllia,8,Monk,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Aelthirk,aelthirk,Idyllia,119,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T17:27:32Z,,pending
-Alchol,alchol,Idyllia,558,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
+Alchol,alchol,Idyllia,567,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Alen Aigo,alen aigo,Idyllia,18,Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-26T22:57:57Z,,pending
 Aleryssos,aleryssos,Idyllia,43,Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Alma Lavini,alma lavini,Idyllia,23,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
@@ -44,8 +45,8 @@ Captain Bernard Hendriksen,captain bernard hendriksen,Idyllia,16,Knight,,,,,,,,,
 Celrorn,celrorn,Idyllia,35,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-19T00:19:21Z,,pending
 Chari Zadymiarz,chari zadymiarz,Idyllia,729,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-22T06:40:07Z,,pending
 Cierpiedole,cierpiedole,Idyllia,500,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
-Cinu Pewna Reka,cinu pewna reka,Idyllia,853,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T10:38:21Z,,pending
-Clanny,clanny,Idyllia,44,Exalted Monk,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T03:13:04Z,,pending
+Cinu Pewna Reka,cinu pewna reka,Idyllia,854,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T21:49:38Z,,pending
+Clanny,clanny,Idyllia,47,Exalted Monk,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T03:13:04Z,,pending
 Czterygrosze,czterygrosze,Idyllia,694,Exalted Monk,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-22T21:45:01Z,,pending
 Dar Nyx Junior,dar nyx junior,Idyllia,110,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Dargorus Joviano,dargorus joviano,Idyllia,239,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-29T13:17:49Z,,pending
@@ -56,19 +57,19 @@ Darkverqua,darkverqua,Idyllia,656,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,202
 Darkwin Migatika,darkwin migatika,Idyllia,31,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Darl Daton,darl daton,Idyllia,28,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Dawyn Nart,dawyn nart,Idyllia,546,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
-Degustator Dopaminy,degustator dopaminy,Idyllia,25,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T13:23:28Z,,pending
+Degustator Dopaminy,degustator dopaminy,Idyllia,31,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T13:23:28Z,,pending
 Degustator Kreatyny,degustator kreatyny,Idyllia,51,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-05T20:24:23Z,,pending
 Dexmor,dexmor,Idyllia,369,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T21:43:41Z,,pending
 Draeron,draeron,Idyllia,41,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
-Drunk Dion,drunk dion,Idyllia,52,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-25T21:38:49Z,,pending
+Drunk Dion,drunk dion,Idyllia,60,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T21:49:38Z,,pending
 Drunk Hades,drunk hades,Idyllia,159,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T13:23:28Z,,pending
 Durchuck,durchuck,Idyllia,21,Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Ecekk,ecekk,Idyllia,38,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-06T13:23:28Z,,pending
 Eef Hoos,eef hoos,Idyllia,39,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T13:23:28Z,,pending
 Ek Pet,ek pet,Idyllia,473,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-25T11:13:45Z,,pending
-El Rumano,el rumano,Idyllia,443,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
+El Rumano,el rumano,Idyllia,444,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 Elder Metyl,elder metyl,Idyllia,59,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-21T09:43:17Z,,pending
-Elite Mario,elite mario,Idyllia,190,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-23T14:32:01Z,,pending
+Elite Mario,elite mario,Idyllia,198,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T21:49:38Z,,pending
 Elite Metyl,elite metyl,Idyllia,3,Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Emporeo,emporeo,Idyllia,271,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 Energizer Bunnie,energizer bunnie,Idyllia,105,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
@@ -90,16 +91,16 @@ Fravdriz,fravdriz,Idyllia,75,Master Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-
 Fretia,fretia,Idyllia,12,Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Gadziorro Warrior,gadziorro warrior,Idyllia,130,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Gafone,gafone,Idyllia,303,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-25T11:13:45Z,,pending
-Gaspar Meiabomba,gaspar meiabomba,Idyllia,401,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-25T21:38:49Z,,pending
+Gaspar Meiabomba,gaspar meiabomba,Idyllia,405,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T21:49:38Z,,pending
 Gerus Mohntonblo,gerus mohntonblo,Idyllia,74,Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-29T13:17:49Z,,pending
 Gideon Vance,gideon vance,Idyllia,55,Master Sorcerer,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-29T21:43:41Z,,pending
 Giexmen,giexmen,Idyllia,9,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Gipsir Kaojaw,gipsir kaojaw,Idyllia,2,Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Gran Kameltana,gran kameltana,Idyllia,23,Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
-Grand Captain,grand captain,Idyllia,561,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-05T10:38:21Z,,pending
+Grand Captain,grand captain,Idyllia,565,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T21:49:38Z,,pending
 Green Bluered Yellow,green bluered yellow,Idyllia,905,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Grim Fern,grim fern,Idyllia,56,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-29T13:17:49Z,,pending
-Grina Dekin,grina dekin,Idyllia,558,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
+Grina Dekin,grina dekin,Idyllia,562,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Gwardia,gwardia,Idyllia,397,Elite Knight,,,,,,,,,,2026-11-25T11:13:45Z,2026-12-05T10:38:21Z,,pending
 Halvdan rovhalt,halvdan rovhalt,Idyllia,14,Monk,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-25T21:38:49Z,,pending
 Hellhunter Infernia,hellhunter infernia,Idyllia,189,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T13:23:28Z,,pending
@@ -120,12 +121,13 @@ Iron Pan Men,iron pan men,Idyllia,8,Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11
 Ironkim,ironkim,Idyllia,102,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T13:23:28Z,,pending
 Ironville,ironville,Idyllia,107,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T13:23:28Z,,pending
 Itz Matys,itz matys,Idyllia,542,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T03:13:04Z,,pending
-Jan Druid Pierwszy,jan druid pierwszy,Idyllia,267,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
+Jan Druid Pierwszy,jan druid pierwszy,Idyllia,268,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Jay Buny,jay buny,Idyllia,27,Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Jellalel ultimate,jellalel ultimate,Idyllia,417,Master Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-30T15:18:55Z,,pending
+Kachan,kachan,Idyllia,19,Monk,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Kagenohikari,kagenohikari,Idyllia,547,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
 Kamil Dawid Radwan,kamil dawid radwan,Idyllia,34,Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-25T11:13:45Z,,pending
-Kamzey,kamzey,Idyllia,743,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T13:51:10Z,,pending
+Kamzey,kamzey,Idyllia,757,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Kapec na offa,kapec na offa,Idyllia,151,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-29T21:43:41Z,,pending
 Karlito Mordinhi,karlito mordinhi,Idyllia,941,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
 Katin,katin,Idyllia,160,Elite Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
@@ -143,7 +145,7 @@ Laprathia,laprathia,Idyllia,576,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-
 Leeleeth,leeleeth,Idyllia,526,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-22T06:40:07Z,,pending
 Leh Ya,leh ya,Idyllia,31,Royal Paladin,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Lesus Lear,lesus lear,Idyllia,20,Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
-Lewla Jessicon,lewla jessicon,Idyllia,98,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
+Lewla Jessicon,lewla jessicon,Idyllia,101,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Lil Elfi,lil elfi,Idyllia,40,Royal Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-06T13:23:28Z,,pending
 Lootacus,lootacus,Idyllia,275,Exalted Monk,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Lord Avrix,lord avrix,Idyllia,350,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
@@ -151,7 +153,7 @@ Lord Galilen,lord galilen,Idyllia,227,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z
 Lord koniczek,lord koniczek,Idyllia,22,Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Lothu Last Dance,lothu last dance,Idyllia,204,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Luffar Hasse,luffar hasse,Idyllia,24,Sorcerer,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
-Luidie,luidie,Idyllia,514,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T21:43:41Z,,pending
+Luidie,luidie,Idyllia,518,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Luigi Eulllll Knight,luigi eulllll knight,Idyllia,183,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-23T02:43:04Z,,pending
 Luzz Sirguwez,luzz sirguwez,Idyllia,58,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Lyreko,lyreko,Idyllia,36,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-19T10:15:49Z,,pending
@@ -177,7 +179,7 @@ Murderhouse,murderhouse,Idyllia,42,Master Sorcerer,,,,,,,,,,2026-11-29T13:17:49Z
 Nagomy,nagomy,Idyllia,217,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-28T21:42:46Z,,pending
 Naptozis,naptozis,Idyllia,145,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-23T14:32:01Z,,pending
 Narutella,narutella,Idyllia,13,Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Natosar,natosar,Idyllia,100,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T13:23:28Z,,pending
+Natosar,natosar,Idyllia,102,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T13:23:28Z,,pending
 Nayron Ulter,nayron ulter,Idyllia,409,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 Nazan Palin,nazan palin,Idyllia,417,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
 Nemo me impune,nemo me impune,Idyllia,12,Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
@@ -196,32 +198,33 @@ Ofuczana,ofuczana,Idyllia,262,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11
 Ojczulek Denke,ojczulek denke,Idyllia,617,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T12:56:27Z,,pending
 Onenut Dutchie,onenut dutchie,Idyllia,109,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-05T10:38:21Z,,pending
 Oris Edibar,oris edibar,Idyllia,12,Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Ostra Przygoda,ostra przygoda,Idyllia,497,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
+Ostra Przygoda,ostra przygoda,Idyllia,498,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Owld,owld,Idyllia,451,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-05T10:38:21Z,,pending
 Pandplease,pandplease,Idyllia,1057,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
 Pepineta,pepineta,Idyllia,103,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-28T12:56:27Z,,pending
 Pi Poe,pi poe,Idyllia,10,Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
-Piangux,piangux,Idyllia,370,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
+Piangux,piangux,Idyllia,371,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Piekna Kobieta,piekna kobieta,Idyllia,169,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-29T21:43:41Z,,pending
 Pilskjutaren Liam,pilskjutaren liam,Idyllia,29,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
-Piona na zeszyt,piona na zeszyt,Idyllia,460,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Piona na zeszyt,piona na zeszyt,Idyllia,463,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Piskorzknight,piskorzknight,Idyllia,378,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T13:23:28Z,,pending
 Plap Per,plap per,Idyllia,34,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Player Twelve,player twelve,Idyllia,222,Royal Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
+Podpalacz Jozef,podpalacz jozef,Idyllia,26,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Poterzny Czarodziej,poterzny czarodziej,Idyllia,36,Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Princess Grace Vanpelt,princess grace vanpelt,Idyllia,14,Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-19T00:19:21Z,,pending
 Prins Emil,prins emil,Idyllia,329,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-16T20:25:18Z,,pending
 Propably Idyllia,propably idyllia,Idyllia,44,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-05T20:24:23Z,,pending
-Prosze Pokasz,prosze pokasz,Idyllia,388,Exalted Monk,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-05T20:24:23Z,,pending
+Prosze Pokasz,prosze pokasz,Idyllia,388,Exalted Monk,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T21:49:38Z,,pending
 Puffuffe,puffuffe,Idyllia,134,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Quantum Drifter,quantum drifter,Idyllia,11,Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Quicky Skadi,quicky skadi,Idyllia,311,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-22T21:45:01Z,,pending
 Qulife,qulife,Idyllia,40,Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Radien,radien,Idyllia,42,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T13:23:28Z,,pending
-Rakerii,rakerii,Idyllia,1004,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T15:18:55Z,,pending
+Rakerii,rakerii,Idyllia,1011,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Rashrus,rashrus,Idyllia,9,Sorcerer,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Riel Krysa,riel krysa,Idyllia,86,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
-Rokan Of Idyllia,rokan of idyllia,Idyllia,170,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
+Rokan Of Idyllia,rokan of idyllia,Idyllia,180,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Ruppo,ruppo,Idyllia,765,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-04T16:56:42Z,,pending
 Rzucam ii uciekam,rzucam ii uciekam,Idyllia,49,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Salius Duri,salius duri,Idyllia,180,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
@@ -240,7 +243,7 @@ Some Bored Dude,some bored dude,Idyllia,62,Exalted Monk,,,,,,,,,,2026-11-14T17:5
 Sooul Core,sooul core,Idyllia,57,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-19T00:19:21Z,,pending
 Sotika,sotika,Idyllia,70,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-15T21:01:09Z,,pending
 Sous Draukos,sous draukos,Idyllia,14,Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
-Specmajster,specmajster,Idyllia,297,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T10:38:21Z,,pending
+Specmajster,specmajster,Idyllia,297,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Starquiver,starquiver,Idyllia,25,Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Stellar Lux,stellar lux,Idyllia,278,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
 Sture Sten,sture sten,Idyllia,25,Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
@@ -254,7 +257,7 @@ Taleza,taleza,Idyllia,31,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T1
 Tapana Chavasca,tapana chavasca,Idyllia,16,Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Tari Amar,tari amar,Idyllia,67,Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-16T01:59:32Z,,pending
 Tarickher Rephiana,tarickher rephiana,Idyllia,8,Monk,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
-Temynet Ghalorn,temynet ghalorn,Idyllia,42,Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-05T20:24:23Z,,pending
+Temynet Ghalorn,temynet ghalorn,Idyllia,44,Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-06T21:49:38Z,,pending
 Teothon Raen,teothon raen,Idyllia,75,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-29T13:17:49Z,,pending
 Tezutsu Hanabi,tezutsu hanabi,Idyllia,60,Exalted Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-28T12:56:27Z,,pending
 Thaldas Elaulth,thaldas elaulth,Idyllia,346,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-06T13:23:28Z,,pending
@@ -264,12 +267,12 @@ Tillaker,tillaker,Idyllia,206,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-1
 Timmpaah,timmpaah,Idyllia,170,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-29T13:17:49Z,,pending
 Trotutu,trotutu,Idyllia,8,Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-30T03:23:54Z,,pending
 True Charii,true charii,Idyllia,593,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-29T13:17:49Z,,pending
-Trupica Tygodnica,trupica tygodnica,Idyllia,532,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-30T15:18:55Z,,pending
+Trupica Tygodnica,trupica tygodnica,Idyllia,536,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T21:49:38Z,,pending
 Ty Ran,ty ran,Idyllia,121,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-29T21:43:41Z,,pending
 Ufolek,ufolek,Idyllia,575,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-29T13:17:49Z,,pending
 Ultrhan,ultrhan,Idyllia,211,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
-Unholy Electron,unholy electron,Idyllia,40,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T13:23:28Z,,pending
-Upadly Aniiol,upadly aniiol,Idyllia,400,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Unholy Electron,unholy electron,Idyllia,42,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T13:23:28Z,,pending
+Upadly Aniiol,upadly aniiol,Idyllia,401,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Urulion,urulion,Idyllia,408,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T15:18:55Z,,pending
 Utopiony Bober,utopiony bober,Idyllia,311,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Uziel Druido,uziel druido,Idyllia,92,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-29T21:43:41Z,,pending
@@ -290,16 +293,18 @@ Wldka,wldka,Idyllia,8,Monk,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,p
 Wuja Marian,wuja marian,Idyllia,593,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T13:23:28Z,,pending
 Wujek Stiopa,wujek stiopa,Idyllia,485,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T13:23:28Z,,pending
 Wygazowany Zuber,wygazowany zuber,Idyllia,525,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-04T16:56:42Z,,pending
-Wypieszczona Buleczka,wypieszczona buleczka,Idyllia,423,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T16:14:16Z,,pending
+Wypieszczona Buleczka,wypieszczona buleczka,Idyllia,442,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Xampinho,xampinho,Idyllia,51,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-25T21:38:49Z,,pending
 Yanka,yanka,Idyllia,227,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-05T10:38:21Z,,pending
 Ye So Ho,ye so ho,Idyllia,44,Monk,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-25T21:38:49Z,,pending
 Yekim,yekim,Idyllia,20,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Yoda Bestia,yoda bestia,Idyllia,612,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T11:13:45Z,,pending
 Yot Zet,yot zet,Idyllia,344,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T06:40:07Z,,pending
-Yuna Raquel,yuna raquel,Idyllia,110,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Yuna Raquel,yuna raquel,Idyllia,110,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Zaogus Pirenta,zaogus pirenta,Idyllia,17,Monk,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Zarakusso,zarakusso,Idyllia,253,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-05T10:38:21Z,,pending
 Zatina Abiw,zatina abiw,Idyllia,34,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-17T23:29:35Z,,pending
+Zeikwijf,zeikwijf,Idyllia,19,Monk,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Zeth Joneciuni,zeth joneciuni,Idyllia,339,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Zeverus Frebso,zeverus frebso,Idyllia,8,Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Ziolsonek,ziolsonek,Idyllia,411,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending

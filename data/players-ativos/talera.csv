@@ -1,13 +1,13 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Aagel Salia,aagel salia,Talera,193,Master Sorcerer,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
-Abartgyy,abartgyy,Talera,730,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T03:13:04Z,,pending
+Abartgyy,abartgyy,Talera,731,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T03:13:04Z,,pending
 Abbee Acorazado,abbee acorazado,Talera,614,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-25T00:39:13Z,,pending
 Abby Malvada,abby malvada,Talera,554,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T20:24:23Z,,pending
 Abbyzs,abbyzs,Talera,150,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Abella Dark,abella dark,Talera,666,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-26T04:08:20Z,,pending
 Abner Siri Gueto,abner siri gueto,Talera,126,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
 Abomynation,abomynation,Talera,358,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-14T02:24:18Z,,pending
-Abraham Gedler,abraham gedler,Talera,664,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-15T15:38:52Z,,pending
+Abraham Gedler,abraham gedler,Talera,665,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:49:38Z,,pending
 Abu Azraell,abu azraell,Talera,98,Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Ac case,ac case,Talera,362,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Achorao,achorao,Talera,70,Master Sorcerer,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
@@ -20,7 +20,7 @@ Acuaticuz,acuaticuz,Talera,367,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-
 Acys Masinin,acys masinin,Talera,169,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Aczino Hazzard,aczino hazzard,Talera,37,Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Adexs,adexs,Talera,232,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-14T02:24:18Z,,pending
-Adkins,adkins,Talera,1038,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-29T21:43:41Z,,pending
+Adkins,adkins,Talera,1039,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T21:49:38Z,,pending
 Adoorroo,adoorroo,Talera,185,Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-16T01:59:32Z,,pending
 Adyn Gala,adyn gala,Talera,210,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-27T19:27:11Z,,pending
 Aegis Major,aegis major,Talera,212,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
@@ -63,8 +63,8 @@ Akrih,akrih,Talera,606,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:3
 Akroma-anjo da ira,akroma-anjo da ira,Talera,19,None,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Akurd Xarir,akurd xarir,Talera,559,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
 Akussinda Kroth,akussinda kroth,Talera,112,Elder Druid,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
-Alan Decepticon,alan decepticon,Talera,684,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
-Alan The Nightmare,alan the nightmare,Talera,992,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
+Alan Decepticon,alan decepticon,Talera,685,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Alan The Nightmare,alan the nightmare,Talera,994,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T21:49:38Z,,pending
 Albert Eyenstein,albert eyenstein,Talera,614,Master Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-22T16:14:16Z,,pending
 Alberto del Chat,alberto del chat,Talera,106,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-05T20:24:23Z,,pending
 Alcife,alcife,Talera,112,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
@@ -78,8 +78,9 @@ Aleks Naoki,aleks naoki,Talera,902,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2
 Alessj,alessj,Talera,669,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-23T02:43:04Z,,pending
 Alex Bombinhaa,alex bombinhaa,Talera,513,Elder Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Alex Heaven,alex heaven,Talera,286,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Alex Matanovatos,alex matanovatos,Talera,866,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T03:13:04Z,,pending
+Alex Matanovatos,alex matanovatos,Talera,867,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T03:13:04Z,,pending
 Alex Quinter,alex quinter,Talera,74,Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-30T15:18:55Z,,pending
+Alex Zetroc,alex zetroc,Talera,234,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Alexhari,alexhari,Talera,283,Royal Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-29T21:43:41Z,,pending
 Alexis Rose,alexis rose,Talera,420,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-27T19:27:11Z,,pending
 Alf Harald Fulker,alf harald fulker,Talera,692,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-29T13:17:49Z,,pending
@@ -114,7 +115,7 @@ Amaher Stoni,amaher stoni,Talera,190,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,
 Amariillo Warman,amariillo warman,Talera,846,Master Sorcerer,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-06T03:13:04Z,,pending
 Amarok Defender,amarok defender,Talera,275,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
 Amazing Ouragan,amazing ouragan,Talera,585,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-06T03:13:04Z,,pending
-Ambkhor,ambkhor,Talera,661,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-23T02:43:04Z,,pending
+Ambkhor,ambkhor,Talera,661,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T21:49:38Z,,pending
 America vzla,america vzla,Talera,263,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Amigoo Doos Carass,amigoo doos carass,Talera,717,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-04T16:56:42Z,,pending
 Ammateratzu,ammateratzu,Talera,18,Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
@@ -124,7 +125,7 @@ Amooriinhaahh,amooriinhaahh,Talera,27,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-
 Amor Malandro,amor malandro,Talera,308,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-20T01:45:50Z,,pending
 Amos Pekar,amos pekar,Talera,125,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Ampaxz Navy Seal,ampaxz navy seal,Talera,949,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
-Amy Meow,amy meow,Talera,685,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
+Amy Meow,amy meow,Talera,688,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Amylee Lyn,amylee lyn,Talera,102,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-30T03:23:54Z,,pending
 Amyo Maratem,amyo maratem,Talera,64,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-15T21:01:09Z,,pending
 Anarkistaafer,anarkistaafer,Talera,913,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-24T02:53:54Z,,pending
@@ -152,7 +153,7 @@ Anixito,anixito,Talera,175,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21
 Ank suna moon,ank suna moon,Talera,811,Elder Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-22T06:40:07Z,,pending
 Ankallysia Pagna,ankallysia pagna,Talera,9,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Anko Yas,anko yas,Talera,40,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T03:13:04Z,,pending
-Ankoku Yasha,ankoku yasha,Talera,71,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-26T22:57:57Z,,pending
+Ankoku Yasha,ankoku yasha,Talera,82,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T21:49:38Z,,pending
 Anorak The Dark,anorak the dark,Talera,73,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Anthoneus,anthoneus,Talera,232,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 Anuel Junior,anuel junior,Talera,116,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
@@ -180,7 +181,7 @@ Archangel Memosz,archangel memosz,Talera,253,Elder Druid,,,,,,,,,,2026-11-16T01:
 Archangel Red,archangel red,Talera,317,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-21T01:28:19Z,,pending
 Archer Ninja,archer ninja,Talera,61,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Archimonthe Dos,archimonthe dos,Talera,186,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-26T04:08:20Z,,pending
-Arcidia,arcidia,Talera,535,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-04T16:56:42Z,,pending
+Arcidia,arcidia,Talera,538,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Arck Tira,arck tira,Talera,82,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Arclight King,arclight king,Talera,85,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Arctic Fear,arctic fear,Talera,31,Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
@@ -234,6 +235,7 @@ Asmitag,asmitag,Talera,313,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-25T
 Asmon Thos,asmon thos,Talera,137,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Assanaxup Maxa,assanaxup maxa,Talera,680,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Assasin Anthonyx,assasin anthonyx,Talera,289,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
+Assassin infernal,assassin infernal,Talera,243,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Assassin Mayk,assassin mayk,Talera,173,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-14T02:24:18Z,,pending
 Assessino Musikal,assessino musikal,Talera,290,Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Asshira,asshira,Talera,32,Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
@@ -299,7 +301,7 @@ Baked Magi,baked magi,Talera,855,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-
 Bakor,bakor,Talera,65,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-06T03:13:04Z,,pending
 Bala Zakugas,bala zakugas,Talera,476,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Balackt,balackt,Talera,446,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-29T21:43:41Z,,pending
-Balleryon,balleryon,Talera,847,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
+Balleryon,balleryon,Talera,848,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Balrogwolf,balrogwolf,Talera,132,Royal Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Balrought,balrought,Talera,70,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Baltazar Trigger,baltazar trigger,Talera,423,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-04T16:56:42Z,,pending
@@ -328,17 +330,19 @@ Bebesita Diesel,bebesita diesel,Talera,16,Master Sorcerer,,,,,,,,,,2026-11-21T23
 Bechtel,bechtel,Talera,23,Exalted Monk,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Beckmann De Grimera,beckmann de grimera,Talera,223,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-18T17:13:21Z,,pending
 Bee-Lux,bee-lux,Talera,404,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
+Beepy,beepy,Talera,260,Exalted Monk,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Being Loved,being loved,Talera,315,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T03:13:04Z,,pending
 Bejova,bejova,Talera,463,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-30T03:23:54Z,,pending
 Bell Puxus,bell puxus,Talera,64,Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-26T13:51:10Z,,pending
 Bellfer Kriminal,bellfer kriminal,Talera,55,Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-15T21:01:09Z,,pending
-Bellota poderosa,bellota poderosa,Talera,107,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-24T02:53:54Z,,pending
+Bellota poderosa,bellota poderosa,Talera,133,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Bellzzebur,bellzzebur,Talera,46,Royal Paladin,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Belo Betty,belo betty,Talera,259,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Ben avides,ben avides,Talera,321,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Bene Pastor,bene pastor,Talera,118,Elder Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-27T19:27:11Z,,pending
-Benja Goodlike,benja goodlike,Talera,267,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
-Bentuk Luffy,bentuk luffy,Talera,1242,Elder Druid,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
+Benito Deatharrow,benito deatharrow,Talera,408,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Benja Goodlike,benja goodlike,Talera,273,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-06T21:49:38Z,,pending
+Bentuk Luffy,bentuk luffy,Talera,1243,Elder Druid,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Bepleey,bepleey,Talera,110,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T04:08:20Z,,pending
 Bepstarcito,bepstarcito,Talera,529,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Bere Bem,bere bem,Talera,68,Master Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
@@ -363,7 +367,8 @@ Bijidibabidi dadbiidi bouu,bijidibabidi dadbiidi bouu,Talera,695,Elder Druid,,,,
 Bilbo Pickpocket,bilbo pickpocket,Talera,175,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T16:14:16Z,,pending
 Bill Matanovatos,bill matanovatos,Talera,1052,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Billy Vietnamita,billy vietnamita,Talera,104,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Bilszteinz,bilszteinz,Talera,697,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-27T19:27:11Z,,pending
+Bilszteinz,bilszteinz,Talera,699,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T21:49:38Z,,pending
+Bio Portaz,bio portaz,Talera,20,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Biskroc,biskroc,Talera,133,Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Bixo do Pal,bixo do pal,Talera,159,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Bizzloc Thief,bizzloc thief,Talera,311,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-30T15:18:55Z,,pending
@@ -376,8 +381,8 @@ Blade Efesus,blade efesus,Talera,9,Monk,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20
 Bladerxz Hazzard,bladerxz hazzard,Talera,1422,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-29T21:43:41Z,,pending
 Blanca Original,blanca original,Talera,169,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Blank Runner,blank runner,Talera,80,Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
-Blase shadow,blase shadow,Talera,851,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
-Blasz Banditto,blasz banditto,Talera,460,Elder Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-26T04:08:20Z,,pending
+Blase shadow,blase shadow,Talera,854,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T21:49:38Z,,pending
+Blasz Banditto,blasz banditto,Talera,461,Elder Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-06T21:49:38Z,,pending
 Blazing Juggernaut,blazing juggernaut,Talera,607,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-04T16:56:42Z,,pending
 Bleak Midwinter,bleak midwinter,Talera,644,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Bleixer,bleixer,Talera,1215,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
@@ -385,7 +390,7 @@ Blisterback,blisterback,Talera,229,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z
 Blix Heal,blix heal,Talera,156,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-17T23:29:35Z,,pending
 Blkry,blkry,Talera,240,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
 Blood eas,blood eas,Talera,908,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-26T04:08:20Z,,pending
-Blood Shaltear,blood shaltear,Talera,432,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
+Blood Shaltear,blood shaltear,Talera,434,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Bloodfalhen,bloodfalhen,Talera,192,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Bloodson,bloodson,Talera,633,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Blue Lack,blue lack,Talera,666,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-26T04:08:20Z,,pending
@@ -395,14 +400,15 @@ Blutue,blutue,Talera,115,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15
 Boa hancko,boa hancko,Talera,58,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Bob Kru,bob kru,Talera,814,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
 Bob stars,bob stars,Talera,238,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T21:43:41Z,,pending
-Bobi-Lird,bobi-lird,Talera,916,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
-Bodicall,bodicall,Talera,541,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Bobi-Lird,bobi-lird,Talera,917,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
+Bodicall,bodicall,Talera,542,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Bolcownik Pospolity,bolcownik pospolity,Talera,12,Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Boldermoth,boldermoth,Talera,175,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-22T06:40:07Z,,pending
 Boletiiado,boletiiado,Talera,229,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
+Bolillouwu,bolillouwu,Talera,403,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Bollitho Jur,bollitho jur,Talera,332,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-27T19:27:11Z,,pending
 Bolzx,bolzx,Talera,257,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-21T23:10:05Z,,pending
-Bomba Sin Espueleta,bomba sin espueleta,Talera,636,Exalted Monk,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-24T02:53:54Z,,pending
+Bomba Sin Espueleta,bomba sin espueleta,Talera,641,Exalted Monk,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T21:49:38Z,,pending
 Bombaa Acorazado,bombaa acorazado,Talera,500,Master Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Bombaa unoo,bombaa unoo,Talera,10,Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Bombitazx,bombitazx,Talera,250,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -436,7 +442,7 @@ Breder Rookstayer,breder rookstayer,Talera,65,None,,,,,,,,,,2026-11-12T01:33:23Z
 Bredor,bredor,Talera,78,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Breeck Darck,breeck darck,Talera,389,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Breler,breler,Talera,513,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-05T20:24:23Z,,pending
-Brelersinho,brelersinho,Talera,29,Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
+Brelersinho,brelersinho,Talera,38,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Brelerzinha,brelerzinha,Talera,274,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T03:13:04Z,,pending
 Brenny,brenny,Talera,48,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Briennee ek,briennee ek,Talera,93,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
@@ -467,13 +473,13 @@ Bunker Streiker,bunker streiker,Talera,652,Royal Paladin,,,,,,,,,,2026-11-21T01:
 Buny Doll,buny doll,Talera,166,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Burakko,burakko,Talera,670,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-30T15:18:55Z,,pending
 Buritoman,buritoman,Talera,11,Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
-Buruska Thief,buruska thief,Talera,497,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
+Buruska Thief,buruska thief,Talera,499,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Buskar Here,buskar here,Talera,960,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-06T03:13:04Z,,pending
-Buster Soul,buster soul,Talera,480,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T03:13:04Z,,pending
+Buster Soul,buster soul,Talera,481,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T03:13:04Z,,pending
 Buwel Oden,buwel oden,Talera,307,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Buwux Pensoushir,buwux pensoushir,Talera,8,Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Buza,buza,Talera,258,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
-Buzusima delaide,buzusima delaide,Talera,468,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T15:18:55Z,,pending
+Buzusima delaide,buzusima delaide,Talera,471,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Byed,byed,Talera,457,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Byeed,byeed,Talera,182,Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Bymei,bymei,Talera,46,Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -494,14 +500,14 @@ Calizek,calizek,Talera,25,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:
 Calzetin conrombonsman,calzetin conrombonsman,Talera,111,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T06:40:07Z,,pending
 Camargo Palack,camargo palack,Talera,1078,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T00:39:13Z,,pending
 Camelot Cid,camelot cid,Talera,457,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-27T19:27:11Z,,pending
-Cami Poulain,cami poulain,Talera,415,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T21:43:41Z,,pending
+Cami Poulain,cami poulain,Talera,421,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Cammye,cammye,Talera,580,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-20T18:35:38Z,,pending
 Campos Delicius,campos delicius,Talera,188,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Candyk,candyk,Talera,164,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Capita Timbit,capita timbit,Talera,385,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Capitan detu vida,capitan detu vida,Talera,202,Master Sorcerer,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Capitan Monk,capitan monk,Talera,680,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
-Capitan Timoti,capitan timoti,Talera,811,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-30T03:23:54Z,,pending
+Capitan Timoti,capitan timoti,Talera,819,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-06T21:49:38Z,,pending
 Captain Craix,captain craix,Talera,306,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Captain Sausages,captain sausages,Talera,85,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Cara Cicero,cara cicero,Talera,768,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T06:40:07Z,,pending
@@ -510,6 +516,7 @@ Carionte,carionte,Talera,884,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-
 Carlitos Asessino,carlitos asessino,Talera,495,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-16T01:59:32Z,,pending
 Carmelo pata amarrilla,carmelo pata amarrilla,Talera,8,Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Carnero Esquilado,carnero esquilado,Talera,408,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
+Cartujo Matanovatos,cartujo matanovatos,Talera,653,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Cassi Bruxo,cassi bruxo,Talera,733,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Cassiusx,cassiusx,Talera,609,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-19T00:19:21Z,,pending
 Cat Mor,cat mor,Talera,422,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-30T03:23:54Z,,pending
@@ -519,6 +526,7 @@ Cavaleiro das Ondas,cavaleiro das ondas,Talera,107,Elder Druid,,,,,,,,,,2026-11-
 Cazadorhielo,cazadorhielo,Talera,96,Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-28T12:56:27Z,,pending
 Cecos Kroos,cecos kroos,Talera,260,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-26T22:57:57Z,,pending
 Ceeliixth,ceeliixth,Talera,275,Elder Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
+Ceelve,ceelve,Talera,445,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Ceguim em tirotei,ceguim em tirotei,Talera,79,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
 Celsa Dorosa,celsa dorosa,Talera,466,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Cenobita Necromancer,cenobita necromancer,Talera,576,Exalted Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-22T21:45:01Z,,pending
@@ -545,7 +553,7 @@ Charaali Sero,charaali sero,Talera,8,Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11
 Charal asesino,charal asesino,Talera,374,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-26T04:08:20Z,,pending
 Charlotte Chantal,charlotte chantal,Talera,341,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T15:18:55Z,,pending
 Charly El Mago,charly el mago,Talera,183,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T03:23:54Z,,pending
-Charlymonje,charlymonje,Talera,490,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T03:13:04Z,,pending
+Charlymonje,charlymonje,Talera,491,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T03:13:04Z,,pending
 Charyzord,charyzord,Talera,792,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T23:10:05Z,,pending
 Chavalier,chavalier,Talera,480,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Chaviitoh,chaviitoh,Talera,1204,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
@@ -568,7 +576,7 @@ Chibatao Demoniaco,chibatao demoniaco,Talera,126,Elder Druid,,,,,,,,,,2026-11-12
 Chica Project,chica project,Talera,131,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Chicharra con tomate,chicharra con tomate,Talera,104,Master Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Chicho Belho,chicho belho,Talera,225,Elite Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
-Chicho Gabriel,chicho gabriel,Talera,152,Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-05T20:24:23Z,,pending
+Chicho Gabriel,chicho gabriel,Talera,152,Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T21:49:38Z,,pending
 Chichu Rosse,chichu rosse,Talera,75,Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-25T00:39:13Z,,pending
 Chicken fried,chicken fried,Talera,149,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Chicletrix,chicletrix,Talera,594,Elder Druid,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
@@ -603,11 +611,11 @@ Chuo Fullcharlover,chuo fullcharlover,Talera,964,Elder Druid,,,,,,,,,,2026-11-11
 Chuuby Duby,chuuby duby,Talera,50,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Chybin,chybin,Talera,848,Elite Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-29T13:17:49Z,,pending
 Cid Pakesepa,cid pakesepa,Talera,385,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-21T01:28:19Z,,pending
-Cid Tampico,cid tampico,Talera,832,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
+Cid Tampico,cid tampico,Talera,834,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Cilindrito,cilindrito,Talera,604,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-30T15:18:55Z,,pending
 Ciro Sebas,ciro sebas,Talera,160,Master Sorcerer,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-25T00:39:13Z,,pending
 Clanick Locote,clanick locote,Talera,182,Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
-Clark hell Dark,clark hell dark,Talera,551,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-28T21:42:46Z,,pending
+Clark hell Dark,clark hell dark,Talera,554,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T21:49:38Z,,pending
 Clase Turka,clase turka,Talera,533,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Claudia Seinbaum,claudia seinbaum,Talera,13,Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Cleercks,cleercks,Talera,824,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-24T14:49:26Z,,pending
@@ -635,7 +643,7 @@ Contra Aa Maquina,contra aa maquina,Talera,85,Knight,,,,,,,,,,2026-11-12T18:21:4
 Coopee,coopee,Talera,8,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-06T13:23:28Z,,pending
 Coriinho,coriinho,Talera,276,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-05T20:24:23Z,,pending
 Corinusa Halara,corinusa halara,Talera,67,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
-Coronadox,coronadox,Talera,878,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T03:13:04Z,,pending
+Coronadox,coronadox,Talera,879,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T03:13:04Z,,pending
 Coronel Hard,coronel hard,Talera,311,Master Sorcerer,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Coronel Rokan,coronel rokan,Talera,46,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-21T01:28:19Z,,pending
 Corsimcornao,corsimcornao,Talera,90,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
@@ -690,7 +698,7 @@ Daanieel,daanieel,Talera,706,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-
 Daante Alighieri,daante alighieri,Talera,1505,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-23T14:32:01Z,,pending
 Daark Feniix,daark feniix,Talera,111,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Dadada Dedede,dadada dedede,Talera,342,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Dadala,dadala,Talera,34,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-14T02:24:18Z,,pending
+Dadala,dadala,Talera,35,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:49:38Z,,pending
 Daeat Sephyn,daeat sephyn,Talera,130,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Daen Von'Terryer,daen von'terryer,Talera,127,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-04T16:56:42Z,,pending
 Daena El,daena el,Talera,793,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
@@ -700,7 +708,7 @@ Dagolai,dagolai,Talera,162,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T
 Daja Rega,daja rega,Talera,186,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-19T18:59:45Z,,pending
 Dake Cecrath,dake cecrath,Talera,205,Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Daki Black,daki black,Talera,515,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T03:13:04Z,,pending
-Dakkah,dakkah,Talera,759,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-22T16:14:16Z,,pending
+Dakkah,dakkah,Talera,762,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-06T21:49:38Z,,pending
 Dallina,dallina,Talera,20,Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-29T13:17:49Z,,pending
 Dalsinn,dalsinn,Talera,295,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-23T02:43:04Z,,pending
 Dalux herus,dalux herus,Talera,129,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
@@ -713,7 +721,8 @@ Dani Talera Defender,dani talera defender,Talera,119,Elder Druid,,,,,,,,,,2026-1
 Dania Agerus,dania agerus,Talera,625,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T21:45:01Z,,pending
 Daniel Da Tank,daniel da tank,Talera,45,Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Daniel De'Troy,daniel de'troy,Talera,515,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
-Daniel lunarforce,daniel lunarforce,Talera,416,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-30T03:23:54Z,,pending
+Daniel Fortera,daniel fortera,Talera,102,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Daniel lunarforce,daniel lunarforce,Talera,416,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Daniel Moreno Garza,daniel moreno garza,Talera,620,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Daniel On Fortera,daniel on fortera,Talera,815,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-05T20:24:23Z,,pending
 Dante Legendary,dante legendary,Talera,109,Master Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -722,8 +731,9 @@ Dante Ozz,dante ozz,Talera,223,Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-29T1
 Dantto,dantto,Talera,857,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T03:13:04Z,,pending
 Danyy Queenn,danyy queenn,Talera,12,Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Darael Archer,darael archer,Talera,480,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
+Darck electrik,darck electrik,Talera,230,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Darder Elortio,darder elortio,Talera,39,Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
-Darion'Oakley,darion'oakley,Talera,194,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-29T21:43:41Z,,pending
+Darion'Oakley,darion'oakley,Talera,196,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T21:49:38Z,,pending
 Dariope Ragus,dariope ragus,Talera,36,Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-16T01:59:32Z,,pending
 Dark Boom,dark boom,Talera,290,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
 Dark Boxuron,dark boxuron,Talera,201,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-30T15:18:55Z,,pending
@@ -732,12 +742,13 @@ Dark Dragos,dark dragos,Talera,322,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z
 Dark Hataz,dark hataz,Talera,678,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Dark Hikaru,dark hikaru,Talera,34,Master Sorcerer,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Dark josue,dark josue,Talera,285,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-23T02:43:04Z,,pending
-Dark Memphis,dark memphis,Talera,339,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
+Dark Memphis,dark memphis,Talera,341,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
 Dark Nemesys,dark nemesys,Talera,491,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
+Dark Nikiin,dark nikiin,Talera,111,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Dark Sebinhas,dark sebinhas,Talera,28,Sorcerer,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
-Dark Talisman,dark talisman,Talera,581,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
-Dark'Fortex,dark'fortex,Talera,61,None,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
-Darkan,darkan,Talera,658,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-29T13:17:49Z,,pending
+Dark Talisman,dark talisman,Talera,583,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
+Dark'Fortex,dark'fortex,Talera,62,None,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
+Darkan,darkan,Talera,658,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T21:49:38Z,,pending
 Darkk Psy,darkk psy,Talera,258,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Darkmalionxzx,darkmalionxzx,Talera,301,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Darkoc,darkoc,Talera,164,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
@@ -758,11 +769,11 @@ David Sevenfold,david sevenfold,Talera,61,Exalted Monk,,,,,,,,,,2026-11-14T17:58
 David the master,david the master,Talera,224,Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-29T21:43:41Z,,pending
 Daviek,daviek,Talera,297,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-25T00:39:13Z,,pending
 Daviid Goodlike,daviid goodlike,Talera,659,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
-Davikas,davikas,Talera,774,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
+Davikas,davikas,Talera,775,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
 Davisito pakiztan,davisito pakiztan,Talera,70,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-28T21:42:46Z,,pending
 Davizerasz,davizerasz,Talera,46,Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Davld lovewar,davld lovewar,Talera,677,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T21:45:01Z,,pending
-Davynna Redal,davynna redal,Talera,8,Monk,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
+Davynna Redal,davynna redal,Talera,8,Monk,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-06T21:49:38Z,,pending
 Daydeath,daydeath,Talera,398,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-22T16:14:16Z,,pending
 Dclub,dclub,Talera,226,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 De Natural,de natural,Talera,590,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T13:23:28Z,,pending
@@ -776,7 +787,7 @@ Debaste,debaste,Talera,270,Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:
 Dedael,dedael,Talera,190,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Dedos De Mantequilla,dedos de mantequilla,Talera,59,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-25T00:39:13Z,,pending
 Deeqe,deeqe,Talera,597,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-29T13:17:49Z,,pending
-Definitely Not Losau,definitely not losau,Talera,1429,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Definitely Not Losau,definitely not losau,Talera,1430,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Degu nunda,degu nunda,Talera,232,Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Deifobo,deifobo,Talera,903,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
 Dejate Llevar,dejate llevar,Talera,323,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T21:45:01Z,,pending
@@ -786,10 +797,11 @@ Delisious The Lost,delisious the lost,Talera,644,Royal Paladin,,,,,,,,,,2026-11-
 Deluxe,deluxe,Talera,209,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Demeguevo nanipe,demeguevo nanipe,Talera,3,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Demnar Kimen,demnar kimen,Talera,60,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
+Demolidor Blackseventeen,demolidor blackseventeen,Talera,37,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Demon Kira,demon kira,Talera,236,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-20T01:45:50Z,,pending
 Demoniacs,demoniacs,Talera,216,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Demoniacs Senntence,demoniacs senntence,Talera,148,Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-26T22:57:57Z,,pending
-Demonic Saga,demonic saga,Talera,489,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
+Demonic Saga,demonic saga,Talera,493,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T21:49:38Z,,pending
 Demonio Logan,demonio logan,Talera,463,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T21:43:41Z,,pending
 Demyas of fire,demyas of fire,Talera,436,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-30T03:23:54Z,,pending
 Demyas Thief,demyas thief,Talera,606,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-22T06:40:07Z,,pending
@@ -811,7 +823,7 @@ Devlz,devlz,Talera,153,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18
 Dexter Malafama,dexter malafama,Talera,77,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
 Dexterpsico Keyplayer,dexterpsico keyplayer,Talera,626,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-26T04:08:20Z,,pending
 Dey Raw,dey raw,Talera,21,Monk,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-22T21:45:01Z,,pending
-Deyris Queen,deyris queen,Talera,105,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T03:23:54Z,,pending
+Deyris Queen,deyris queen,Talera,112,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Deztroyer Onlywar,deztroyer onlywar,Talera,832,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Dhanmix,dhanmix,Talera,738,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T03:13:04Z,,pending
 Dhanmix Talera,dhanmix talera,Talera,55,Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
@@ -823,7 +835,7 @@ Di Ras,di ras,Talera,216,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T
 Dialogue,dialogue,Talera,391,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-06T03:13:04Z,,pending
 Dias Carlos,dias carlos,Talera,372,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
 Didi Driverr,didi driverr,Talera,149,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
-Diego Cessar,diego cessar,Talera,344,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-25T00:39:13Z,,pending
+Diego Cessar,diego cessar,Talera,347,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Dieguito One,dieguito one,Talera,279,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-12T18:21:40Z,,pending
 Dielkinnyn,dielkinnyn,Talera,172,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Dielkinnyn Thindion,dielkinnyn thindion,Talera,346,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-27T19:27:11Z,,pending
@@ -853,6 +865,7 @@ Djalex,djalex,Talera,141,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-20T1
 Django East,django east,Talera,309,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-22T06:40:07Z,,pending
 Django North,django north,Talera,235,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T04:08:20Z,,pending
 Django West,django west,Talera,321,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-04T16:56:42Z,,pending
+Djelectrix,djelectrix,Talera,47,Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Djotas,djotas,Talera,399,Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T13:23:28Z,,pending
 Dmonks,dmonks,Talera,71,Exalted Monk,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Do Paralyze,do paralyze,Talera,176,Master Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
@@ -860,7 +873,7 @@ Doble Ipa,doble ipa,Talera,80,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026
 Doctor Escombro,doctor escombro,Talera,825,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Doctoxina,doctoxina,Talera,498,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Dodozinho ricaria,dodozinho ricaria,Talera,251,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
-Doffman,doffman,Talera,787,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T20:24:23Z,,pending
+Doffman,doffman,Talera,788,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T21:49:38Z,,pending
 Dohko de Liibraa,dohko de liibraa,Talera,386,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-06T03:13:04Z,,pending
 Doll Evil Eye,doll evil eye,Talera,36,Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-21T17:27:32Z,,pending
 Doll Fernfang,doll fernfang,Talera,13,Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
@@ -964,7 +977,7 @@ Eazyal,eazyal,Talera,61,Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:4
 Echidna Milfez,echidna milfez,Talera,153,Master Sorcerer,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Ecliptico Sauer,ecliptico sauer,Talera,915,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T16:14:16Z,,pending
 Ecroz,ecroz,Talera,208,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-22T16:14:16Z,,pending
-Ed Jerson Frontiline,ed jerson frontiline,Talera,129,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-05T20:24:23Z,,pending
+Ed Jerson Frontiline,ed jerson frontiline,Talera,134,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T21:49:38Z,,pending
 Ed Skysoopa,ed skysoopa,Talera,286,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Ed tixis,ed tixis,Talera,110,Druid,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-24T02:53:54Z,,pending
 Edd Brook,edd brook,Talera,608,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-05T20:24:23Z,,pending
@@ -977,13 +990,13 @@ Edislean Colina,edislean colina,Talera,114,Druid,,,,,,,,,,2026-11-15T21:01:09Z,2
 Edon Maligno,edon maligno,Talera,76,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Eduardo el Santo,eduardo el santo,Talera,121,Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Eduardo elcazadorde Dioses,eduardo elcazadorde dioses,Talera,22,Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Eduo Maru,eduo maru,Talera,1231,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T15:18:55Z,,pending
+Eduo Maru,eduo maru,Talera,1235,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Edy Toxico,edy toxico,Talera,336,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Efrain Teodoro Torres,efrain teodoro torres,Talera,50,Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T20:24:23Z,,pending
 Ehko,ehko,Talera,17,Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Ehn,ehn,Talera,439,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-22T16:14:16Z,,pending
-Eiden,eiden,Talera,789,Royal Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-05T20:24:23Z,,pending
-Eiwar Yaotl,eiwar yaotl,Talera,13,Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
+Eiden,eiden,Talera,789,Royal Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-06T21:49:38Z,,pending
+Eiwar Yaotl,eiwar yaotl,Talera,24,Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-06T21:49:38Z,,pending
 Ek Matanovatos,ek matanovatos,Talera,915,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 Ek Of Papel,ek of papel,Talera,578,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-30T03:23:54Z,,pending
 Ek Rosee,ek rosee,Talera,500,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-29T21:43:41Z,,pending
@@ -1013,17 +1026,18 @@ El Nobato,el nobato,Talera,455,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,202
 El Paulin,el paulin,Talera,431,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 El Porrisky,el porrisky,Talera,200,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 El Retro,el retro,Talera,657,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-22T06:40:07Z,,pending
-El rey david,el rey david,Talera,504,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
+El rey david,el rey david,Talera,505,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 El Sarabia,el sarabia,Talera,508,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-23T02:43:04Z,,pending
 El Semi Dios,el semi dios,Talera,433,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-30T03:23:54Z,,pending
 El sharu,el sharu,Talera,230,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 El sharuu,el sharuu,Talera,42,Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 El Telo,el telo,Talera,350,Exalted Monk,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-29T21:43:41Z,,pending
+El trolero,el trolero,Talera,74,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 El Vaitor,el vaitor,Talera,406,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 El Valhalla,el valhalla,Talera,258,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-24T02:53:54Z,,pending
 El Zero,el zero,Talera,323,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Elcond Enado,elcond enado,Talera,265,Elder Druid,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-29T13:17:49Z,,pending
-Eldel Afore,eldel afore,Talera,667,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T03:13:04Z,,pending
+Eldel Afore,eldel afore,Talera,668,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T03:13:04Z,,pending
 Elder Beliks,elder beliks,Talera,626,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-24T02:53:54Z,,pending
 Elder Bibson,elder bibson,Talera,407,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-26T22:57:57Z,,pending
 Elder Dreiko,elder dreiko,Talera,291,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -1063,6 +1077,7 @@ Elixalex,elixalex,Talera,310,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-28T12:
 Ell Brahma,ell brahma,Talera,180,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Elloco Masloco,elloco masloco,Talera,380,Master Sorcerer,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Elmaniatico,elmaniatico,Talera,40,Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
+Elministro,elministro,Talera,915,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Elotho prime,elotho prime,Talera,36,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Elpellopapi,elpellopapi,Talera,102,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-26T04:08:20Z,,pending
 Elpepe,elpepe,Talera,146,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
@@ -1076,6 +1091,7 @@ Elver Edas,elver edas,Talera,57,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,20
 Elviis Teekk,elviis teekk,Talera,265,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Elvis Simoes,elvis simoes,Talera,774,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-26T13:51:10Z,,pending
 Elwaffle,elwaffle,Talera,140,Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-06T03:13:04Z,,pending
+Elwuapo,elwuapo,Talera,18,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Elyte Feniix,elyte feniix,Talera,1200,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Elza Soares,elza soares,Talera,170,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-16T20:25:18Z,,pending
 Elzeackk,elzeackk,Talera,87,Elder Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
@@ -1086,9 +1102,9 @@ Emmed,emmed,Talera,311,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-30T
 Emmett Cullen,emmett cullen,Talera,623,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-30T15:18:55Z,,pending
 Emperador alejandro magno,emperador alejandro magno,Talera,8,Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Emperator Tigger,emperator tigger,Talera,91,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
-Emperor Markos,emperor markos,Talera,851,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-05T20:24:23Z,,pending
+Emperor Markos,emperor markos,Talera,852,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T21:49:38Z,,pending
 Enciende,enciende,Talera,257,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
-Endan Eala,endan eala,Talera,170,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-05T20:24:23Z,,pending
+Endan Eala,endan eala,Talera,174,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T21:49:38Z,,pending
 Ender the yoha,ender the yoha,Talera,129,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-22T21:45:01Z,,pending
 Enemyes,enemyes,Talera,172,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-27T19:27:11Z,,pending
 Enkin,enkin,Talera,298,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-30T15:18:55Z,,pending
@@ -1115,6 +1131,7 @@ Erza Apex Slayer,erza apex slayer,Talera,1061,Royal Paladin,,,,,,,,,,2026-11-12T
 Escanor Soberbio,escanor soberbio,Talera,82,Elite Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Escapaquarta,escapaquarta,Talera,65,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-23T14:32:01Z,,pending
 Escarimovi,escarimovi,Talera,8,Monk,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
+Escorbutos,escorbutos,Talera,41,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Esgar Ortega,esgar ortega,Talera,246,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-22T21:45:01Z,,pending
 Espadamia,espadamia,Talera,98,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-29T21:43:41Z,,pending
 Espectro Zinigual,espectro zinigual,Talera,243,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
@@ -1192,7 +1209,7 @@ Felipe Terror,felipe terror,Talera,515,Royal Paladin,,,,,,,,,,2026-11-12T01:33:2
 Felipesaurio,felipesaurio,Talera,339,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T17:27:32Z,,pending
 Felix Oni Yem,felix oni yem,Talera,297,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 Felocu,felocu,Talera,750,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
-Femto Warman,femto warman,Talera,816,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Femto Warman,femto warman,Talera,818,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Fenis Adaverel,fenis adaverel,Talera,445,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-23T02:43:04Z,,pending
 Fenix Majestuoso,fenix majestuoso,Talera,199,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-28T21:42:46Z,,pending
 Fer Fer,fer fer,Talera,244,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
@@ -1222,12 +1239,13 @@ Flaviojr,flaviojr,Talera,123,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-
 Flavum,flavum,Talera,283,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Floppy Floop,floppy floop,Talera,324,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T13:23:28Z,,pending
 Floppyware,floppyware,Talera,32,Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
-Floryn,floryn,Talera,921,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-06T13:23:28Z,,pending
+Floryn,floryn,Talera,922,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-06T13:23:28Z,,pending
+Floyd Plop,floyd plop,Talera,309,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Fobos Neptus,fobos neptus,Talera,322,Elder Druid,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Fogoloko,fogoloko,Talera,210,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Fokemon Taleriano,fokemon taleriano,Talera,100,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-22T16:14:16Z,,pending
 Folg Nethop,folg nethop,Talera,8,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Fomo Corp,fomo corp,Talera,739,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
+Fomo Corp,fomo corp,Talera,740,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 Foox Kniight,foox kniight,Talera,96,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Forcemick,forcemick,Talera,295,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Forronin,forronin,Talera,226,Elder Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
@@ -1248,6 +1266,7 @@ Fregon Dave,fregon dave,Talera,397,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,202
 Fregon Wick,fregon wick,Talera,305,Royal Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Frek massacree,frek massacree,Talera,270,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Frem Turkwino,frem turkwino,Talera,120,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
+Fresa Marine,fresa marine,Talera,42,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Fresaa,fresaa,Talera,633,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Fresawill,fresawill,Talera,160,Elite Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Fresita con Miwi,fresita con miwi,Talera,344,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
@@ -1266,7 +1285,8 @@ Fuert Sio,fuert sio,Talera,115,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-11
 Fujoxinho,fujoxinho,Talera,87,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Fullempty,fullempty,Talera,109,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Furia Maldita,furia maldita,Talera,47,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
-Futakuchi onna,futakuchi onna,Talera,1120,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
+Furius Reynight,furius reynight,Talera,47,Elder Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Futakuchi onna,futakuchi onna,Talera,1119,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Futurmex,futurmex,Talera,16,Sorcerer,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Fuvanian Tarokoe,fuvanian tarokoe,Talera,410,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Fzoher,fzoher,Talera,36,Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
@@ -1282,7 +1302,8 @@ Galartijo,galartijo,Talera,55,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-
 Galatros,galatros,Talera,738,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Galdramaar,galdramaar,Talera,331,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Gales Kena,gales kena,Talera,157,Master Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
-Galius Ligaf,galius ligaf,Talera,12,Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-28T12:56:27Z,,pending
+Galexa,galexa,Talera,65,Exalted Monk,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Galius Ligaf,galius ligaf,Talera,12,Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T21:49:38Z,,pending
 Gallardo Druid,gallardo druid,Talera,241,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Gallo Kantinas,gallo kantinas,Talera,784,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-06T13:23:28Z,,pending
 Gamatatsuu,gamatatsuu,Talera,554,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-19T00:19:21Z,,pending
@@ -1300,7 +1321,7 @@ Gatu The Crreizy,gatu the crreizy,Talera,149,Elder Druid,,,,,,,,,,2026-11-22T06:
 Gaviota gris,gaviota gris,Talera,522,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Gazille Evans,gazille evans,Talera,20,Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Ge Minis,ge minis,Talera,142,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T22:57:57Z,,pending
-Geah,geah,Talera,250,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-30T15:18:55Z,,pending
+Geah,geah,Talera,254,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-06T21:49:38Z,,pending
 Geerii,geerii,Talera,41,Elder Druid,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 General demon,general demon,Talera,513,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-17T15:55:55Z,,pending
 General manduco,general manduco,Talera,435,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
@@ -1341,6 +1362,8 @@ Golr,golr,Talera,6,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-28T21:42:46Z,,pe
 Gomita pop,gomita pop,Talera,217,Royal Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-06T03:13:04Z,,pending
 Gongoroth,gongoroth,Talera,149,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Gonzo Fajter,gonzo fajter,Talera,530,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-29T21:43:41Z,,pending
+Goordito,goordito,Talera,102,Elder Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Gordinho Do Mundo,gordinho do mundo,Talera,133,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Gorgonito Tanker,gorgonito tanker,Talera,451,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-05T20:24:23Z,,pending
 Gorilao Aesir,gorilao aesir,Talera,583,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Gortam,gortam,Talera,439,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
@@ -1391,15 +1414,17 @@ Haidrik,haidrik,Talera,299,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11
 Halas Cimofon,halas cimofon,Talera,123,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T13:23:28Z,,pending
 Halcon Orc Fortress,halcon orc fortress,Talera,21,Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Halloween King,halloween king,Talera,41,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
+Hamelins Pied Piper,hamelins pied piper,Talera,275,Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Hamer Tank,hamer tank,Talera,161,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Hankdabank,hankdabank,Talera,12,None,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-13T16:16:56Z,,pending
 Hannah Ramz,hannah ramz,Talera,10,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Haoz The Lasttiger,haoz the lasttiger,Talera,580,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Harald Huberson,harald huberson,Talera,652,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-26T22:57:57Z,,pending
 Hard Friday,hard friday,Talera,559,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-19T18:59:45Z,,pending
 Harda Bagieta,harda bagieta,Talera,22,Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
-Hardcoore Lord,hardcoore lord,Talera,339,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T10:38:21Z,,pending
-Harley Demon,harley demon,Talera,254,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-05T20:24:23Z,,pending
-Harrogath,harrogath,Talera,236,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-05T10:38:21Z,,pending
+Hardcoore Lord,hardcoore lord,Talera,342,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T21:49:38Z,,pending
+Harley Demon,harley demon,Talera,254,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-06T21:49:38Z,,pending
+Harrogath,harrogath,Talera,236,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T21:49:38Z,,pending
 Hashirama Senju Edotensei,hashirama senju edotensei,Talera,8,Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Haskee,haskee,Talera,1139,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 Hathor Eternal,hathor eternal,Talera,317,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -1445,24 +1470,25 @@ Hidromanthyz,hidromanthyz,Talera,547,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2
 Hierbinho,hierbinho,Talera,695,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
 Higtlr,higtlr,Talera,74,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Hija de Juanyaranza,hija de juanyaranza,Talera,99,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
-Himura Stark,himura stark,Talera,329,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
+Himura Stark,himura stark,Talera,330,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Hinata Magic,hinata magic,Talera,376,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-20T01:45:50Z,,pending
 Hiraka,hiraka,Talera,74,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-23T02:43:04Z,,pending
 Hiro Zero,hiro zero,Talera,706,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T03:23:54Z,,pending
 Hollyn Stanth,hollyn stanth,Talera,278,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-04T16:56:42Z,,pending
 Holy The Defender,holy the defender,Talera,813,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-23T14:32:01Z,,pending
-Holye,holye,Talera,326,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-29T21:43:41Z,,pending
+Holye,holye,Talera,329,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-06T21:49:38Z,,pending
 Honor Razo,honor razo,Talera,181,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Hook-Ness,hook-ness,Talera,114,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T09:43:17Z,,pending
-Hopezz,hopezz,Talera,913,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T13:23:28Z,,pending
+Hopezz,hopezz,Talera,914,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T13:23:28Z,,pending
 Horn Explorer,horn explorer,Talera,106,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
-Horry Fottel,horry fottel,Talera,725,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-12-05T20:24:23Z,,pending
+Horry Fottel,horry fottel,Talera,724,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-12-06T21:49:38Z,,pending
 Horus Akko,horus akko,Talera,54,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Horus Mindset,horus mindset,Talera,235,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
 Hoshikage Suna,hoshikage suna,Talera,599,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Hospicianox,hospicianox,Talera,448,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Houdini Fabuloso,houdini fabuloso,Talera,466,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-25T00:39:13Z,,pending
 How Yii,how yii,Talera,228,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
+Hozetura Nagoransin,hozetura nagoransin,Talera,59,Elder Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Hrabnik Drakella,hrabnik drakella,Talera,350,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T14:32:01Z,,pending
 Huastequilla,huastequilla,Talera,72,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Hugh Monk Gous,hugh monk gous,Talera,14,Monk,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
@@ -1483,7 +1509,7 @@ Hurzzs,hurzzs,Talera,906,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T2
 Hwangel,hwangel,Talera,733,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T03:13:04Z,,pending
 Hwcrisz,hwcrisz,Talera,999,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
 Hwdaarconyn,hwdaarconyn,Talera,942,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
-Hwjassa,hwjassa,Talera,1146,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-28T21:42:46Z,,pending
+Hwjassa,hwjassa,Talera,1147,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-06T21:49:38Z,,pending
 Hwkawai,hwkawai,Talera,738,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Hwpato,hwpato,Talera,1849,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
 Hwpato ed,hwpato ed,Talera,972,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T03:13:04Z,,pending
@@ -1498,7 +1524,7 @@ Iamface,iamface,Talera,90,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T
 Ian Bebe,ian bebe,Talera,425,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-25T00:39:13Z,,pending
 Ibarraa,ibarraa,Talera,91,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-30T03:23:54Z,,pending
 Ibelina Mojoug,ibelina mojoug,Talera,8,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
-Ice Neutraliinho,ice neutraliinho,Talera,584,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
+Ice Neutraliinho,ice neutraliinho,Talera,586,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Ice raiper,ice raiper,Talera,388,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Icee Cool,icee cool,Talera,469,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-06T03:13:04Z,,pending
 Icergit Turin,icergit turin,Talera,587,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-26T22:57:57Z,,pending
@@ -1515,7 +1541,7 @@ Ikan Mart,ikan mart,Talera,165,Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-30T
 Ikersiithow,ikersiithow,Talera,79,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Ilidan'Lord,ilidan'lord,Talera,321,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Illlilllllll,illlilllllll,Talera,123,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
-Ilustres,ilustres,Talera,931,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Ilustres,ilustres,Talera,931,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Imoth Zaram,imoth zaram,Talera,8,Monk,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Impasible,impasible,Talera,80,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Imperator Wiizzy,imperator wiizzy,Talera,66,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
@@ -1525,14 +1551,14 @@ Infernal'Axing,infernal'axing,Talera,553,Elite Knight,,,,,,,,,,2026-11-29T21:43:
 Ingeniiero Reyes,ingeniiero reyes,Talera,109,Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Inhigh Faker,inhigh faker,Talera,420,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 Inhigh Joker,inhigh joker,Talera,302,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Inhigh Ksclars,inhigh ksclars,Talera,586,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
+Inhigh Ksclars,inhigh ksclars,Talera,584,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-06T21:49:38Z,,pending
 Inicuo,inicuo,Talera,543,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
-Inpat,inpat,Talera,36,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
+Inpat,inpat,Talera,43,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Insane Bleser,insane bleser,Talera,268,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T10:38:21Z,,pending
 Insaniac,insaniac,Talera,629,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-21T01:28:19Z,,pending
 Inter Ketts,inter ketts,Talera,31,Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Intercambio,intercambio,Talera,96,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-15T15:38:52Z,,pending
-Intoxyc,intoxyc,Talera,1175,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
+Intoxyc,intoxyc,Talera,1180,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Invader No Mercy,invader no mercy,Talera,795,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-06T13:23:28Z,,pending
 Io Ioo,io ioo,Talera,437,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 Iop Akolatonico,iop akolatonico,Talera,116,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
@@ -1542,7 +1568,7 @@ Irion Shus,irion shus,Talera,113,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,202
 Irks,irks,Talera,1298,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
 Iron Duncan,iron duncan,Talera,52,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Iron Eskol,iron eskol,Talera,84,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-23T02:43:04Z,,pending
-Iron Shoulders,iron shoulders,Talera,330,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-04T16:56:42Z,,pending
+Iron Shoulders,iron shoulders,Talera,331,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Irotius,irotius,Talera,280,Master Sorcerer,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Isabellitaz,isabellitaz,Talera,667,Elite Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-06T13:23:28Z,,pending
 Isac Foster,isac foster,Talera,94,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
@@ -1568,6 +1594,7 @@ Jack Spaarrrow,jack spaarrrow,Talera,144,Elite Knight,,,,,,,,,,2026-12-06T03:13:
 Jackie Abelhuda,jackie abelhuda,Talera,76,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-28T21:42:46Z,,pending
 Jackpott,jackpott,Talera,257,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T23:10:05Z,,pending
 Jacomix,jacomix,Talera,371,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-30T03:23:54Z,,pending
+Jager Bombs,jager bombs,Talera,175,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Jaibithox,jaibithox,Talera,353,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T03:13:04Z,,pending
 Jaime Da Snake,jaime da snake,Talera,1126,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-23T02:43:04Z,,pending
 Jair Lugo,jair lugo,Talera,68,Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-30T03:23:54Z,,pending
@@ -1627,7 +1654,7 @@ Joem Enzu,joem enzu,Talera,308,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11
 Joeru Navy Seal,joeru navy seal,Talera,1600,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-13T21:59:42Z,,pending
 Jogador Humilde,jogador humilde,Talera,469,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-04T16:56:42Z,,pending
 Johanna Jussinniemi,johanna jussinniemi,Talera,12,Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
-Johario Theloh,johario theloh,Talera,208,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-22T21:45:01Z,,pending
+Johario Theloh,johario theloh,Talera,213,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-06T21:49:38Z,,pending
 Jojocito Killer,jojocito killer,Talera,7,Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Jona Belyko,jona belyko,Talera,342,Exalted Monk,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Jonas Fogueteiro,jonas fogueteiro,Talera,52,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
@@ -1637,11 +1664,12 @@ Jony Legendary,jony legendary,Talera,247,Master Sorcerer,,,,,,,,,,2026-11-20T18:
 Jopzin,jopzin,Talera,645,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-04T16:56:42Z,,pending
 Jorge Neutraliinho,jorge neutraliinho,Talera,451,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-18T07:20:56Z,,pending
 Jorgerp,jorgerp,Talera,464,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T13:23:28Z,,pending
-Jorgiito wake,jorgiito wake,Talera,256,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
+Jorgiito wake,jorgiito wake,Talera,266,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T21:49:38Z,,pending
 Jose exodio,jose exodio,Talera,194,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Joseph Modotanke,joseph modotanke,Talera,643,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T13:23:28Z,,pending
 Josue Sigmapp Croke,josue sigmapp croke,Talera,639,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-20T18:35:38Z,,pending
 Jotha Selassie,jotha selassie,Talera,39,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
+Jousseeph,jousseeph,Talera,41,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Joven Kamikaze,joven kamikaze,Talera,368,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-28T21:42:46Z,,pending
 Jovin lukas,jovin lukas,Talera,117,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Jovon Frel,jovon frel,Talera,357,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
@@ -1650,7 +1678,7 @@ Jtcxbi,jtcxbi,Talera,112,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-25T0
 Juan qarloz,juan qarloz,Talera,203,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-23T02:43:04Z,,pending
 Juan The Legend,juan the legend,Talera,332,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T21:43:41Z,,pending
 Juarito Infinity,juarito infinity,Talera,209,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
-Juggernaut Montefori,juggernaut montefori,Talera,209,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
+Juggernaut Montefori,juggernaut montefori,Talera,213,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T21:49:38Z,,pending
 Juji itadori,juji itadori,Talera,253,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T21:43:41Z,,pending
 Julian Iv,julian iv,Talera,207,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-29T21:43:41Z,,pending
 Julian oke,julian oke,Talera,315,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-06T03:13:04Z,,pending
@@ -1676,10 +1704,10 @@ Kadzen,kadzen,Talera,275,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-20T0
 Kadzen Thief,kadzen thief,Talera,929,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 Kaedric Voidreaver,kaedric voidreaver,Talera,303,Exalted Monk,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-26T22:57:57Z,,pending
 Kagura,kagura,Talera,290,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
-Kahc Nahc,kahc nahc,Talera,418,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-05T20:24:23Z,,pending
+Kahc Nahc,kahc nahc,Talera,419,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T21:49:38Z,,pending
 Kaior Potisek,kaior potisek,Talera,283,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-30T03:23:54Z,,pending
 Kaithou Eloodir,kaithou eloodir,Talera,136,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
-Kaivor,kaivor,Talera,58,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-06T03:13:04Z,,pending
+Kaivor,kaivor,Talera,60,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-06T03:13:04Z,,pending
 Kakaroto Namikaze,kakaroto namikaze,Talera,275,Royal Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Kakarottoz,kakarottoz,Talera,280,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Kakashii Hatake,kakashii hatake,Talera,854,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-16T20:25:18Z,,pending
@@ -1690,9 +1718,9 @@ Kalani Viky,kalani viky,Talera,41,Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18
 Kalash Nikovv,kalash nikovv,Talera,611,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-26T04:08:20Z,,pending
 Kaleakius Alyna,kaleakius alyna,Talera,424,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Kalikatres,kalikatres,Talera,141,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-29T13:17:49Z,,pending
-Kaliman Huasteco,kaliman huasteco,Talera,834,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-29T21:43:41Z,,pending
-Kalin San Gober,kalin san gober,Talera,361,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
-Kami maru,kami maru,Talera,1214,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Kaliman Huasteco,kaliman huasteco,Talera,835,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-06T21:49:38Z,,pending
+Kalin San Gober,kalin san gober,Talera,362,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
+Kami maru,kami maru,Talera,1212,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Kamus Salystys,kamus salystys,Talera,239,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Kan Archer,kan archer,Talera,628,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-26T04:08:20Z,,pending
 Kandida,kandida,Talera,161,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
@@ -1707,25 +1735,25 @@ Karceuz,karceuz,Talera,86,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-
 Karen Miaw,karen miaw,Talera,1214,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Karen Padawan,karen padawan,Talera,606,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Karito Babyarcher,karito babyarcher,Talera,521,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
-Karito Babydruid,karito babydruid,Talera,447,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
+Karito Babydruid,karito babydruid,Talera,449,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Karzoy The Striker,karzoy the striker,Talera,446,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Kasper Kai,kasper kai,Talera,372,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-21T01:28:19Z,,pending
 Kassinho Mage,kassinho mage,Talera,64,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-19T00:19:21Z,,pending
 Kaszienka,kaszienka,Talera,120,Master Sorcerer,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Kate Kyokotsu,kate kyokotsu,Talera,64,Elite Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-30T03:23:54Z,,pending
 Kathet,kathet,Talera,854,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-23T14:32:01Z,,pending
-Kathtlr,kathtlr,Talera,62,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
+Kathtlr,kathtlr,Talera,64,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T21:49:38Z,,pending
 Katrazz,katrazz,Talera,303,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-23T14:32:01Z,,pending
 Katu Kemmz,katu kemmz,Talera,338,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Katue Slayer,katue slayer,Talera,84,Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Kava Lonewolf,kava lonewolf,Talera,1065,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-26T13:51:10Z,,pending
 Kawwa Moon,kawwa moon,Talera,656,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
 Kayinsz,kayinsz,Talera,1156,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T21:43:41Z,,pending
-Kaylewwk zorck,kaylewwk zorck,Talera,136,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
+Kaylewwk zorck,kaylewwk zorck,Talera,141,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T21:49:38Z,,pending
 Kazan Alontrios,kazan alontrios,Talera,921,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Keagna Galamna,keagna galamna,Talera,52,Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-30T03:23:54Z,,pending
 Keasboss,keasboss,Talera,1288,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-05T20:24:23Z,,pending
-Kebimz,kebimz,Talera,281,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-29T21:43:41Z,,pending
+Kebimz,kebimz,Talera,288,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T21:49:38Z,,pending
 Keep Rollin Baby,keep rollin baby,Talera,973,Exalted Monk,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-06T13:23:28Z,,pending
 Keikun Belmont,keikun belmont,Talera,140,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T21:43:41Z,,pending
 Keinith,keinith,Talera,785,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
@@ -1749,16 +1777,17 @@ Kexo Mimite,kexo mimite,Talera,37,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,20
 Key matanovatos,key matanovatos,Talera,666,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Khal Gadot,khal gadot,Talera,463,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-30T03:23:54Z,,pending
 Khalahar Drakarious,khalahar drakarious,Talera,319,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
+Khaleesi Stark,khaleesi stark,Talera,151,Elder Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Khalifa Mcy,khalifa mcy,Talera,777,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-30T03:23:54Z,,pending
 Kharye,kharye,Talera,581,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-25T00:39:13Z,,pending
-Khas Azes,khas azes,Talera,68,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-04T16:56:42Z,,pending
+Khas Azes,khas azes,Talera,74,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T21:49:38Z,,pending
 Khas Ravit,khas ravit,Talera,517,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Khenty Imentiu,khenty imentiu,Talera,32,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Khesito,khesito,Talera,316,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
 Khiller Bee,khiller bee,Talera,428,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-25T21:38:49Z,,pending
-Khuriix,khuriix,Talera,352,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-30T03:23:54Z,,pending
+Khuriix,khuriix,Talera,352,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T21:49:38Z,,pending
 Kid Named Cudi,kid named cudi,Talera,74,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
-Kiing trackk,kiing trackk,Talera,400,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-30T15:18:55Z,,pending
+Kiing trackk,kiing trackk,Talera,406,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T21:49:38Z,,pending
 Kiing Vlader,kiing vlader,Talera,829,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-26T04:08:20Z,,pending
 Kiirito In Talera,kiirito in talera,Talera,8,Monk,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Kiirvito flow,kiirvito flow,Talera,593,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
@@ -1767,7 +1796,7 @@ Kiko Maniaco,kiko maniaco,Talera,269,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2
 Killer Chef,killer chef,Talera,47,Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-20T18:35:38Z,,pending
 Kilrogg,kilrogg,Talera,404,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-23T02:43:04Z,,pending
 Kilti Atemo,kilti atemo,Talera,35,Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
-Kim From Heaven,kim from heaven,Talera,500,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-25T21:38:49Z,,pending
+Kim From Heaven,kim from heaven,Talera,506,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T21:49:38Z,,pending
 Kim Talera,kim talera,Talera,8,Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Kimichi,kimichi,Talera,555,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T15:18:55Z,,pending
 Kimust,kimust,Talera,804,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
@@ -1780,20 +1809,20 @@ King Nanoxz,king nanoxz,Talera,1566,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2
 King Patthod,king patthod,Talera,397,Master Sorcerer,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 King Piipexz,king piipexz,Talera,1406,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-05T20:24:23Z,,pending
 King Rotch,king rotch,Talera,277,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-20T09:58:14Z,,pending
-King Scorpion Thief,king scorpion thief,Talera,580,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+King Scorpion Thief,king scorpion thief,Talera,582,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 King Shamaleon,king shamaleon,Talera,615,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-30T15:18:55Z,,pending
 King Sonne,king sonne,Talera,35,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 King Thomm,king thomm,Talera,286,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 King Tuts,king tuts,Talera,486,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 King Warman,king warman,Talera,160,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-27T19:27:11Z,,pending
 Kingg Alef,kingg alef,Talera,510,Royal Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
-Kingsman Clasic,kingsman clasic,Talera,773,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
+Kingsman Clasic,kingsman clasic,Talera,774,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 Kire Royal,kire royal,Talera,370,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T15:18:55Z,,pending
 Kiren Sad,kiren sad,Talera,48,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Kirenie,kirenie,Talera,20,Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Kirito Jhon,kirito jhon,Talera,91,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-22T16:14:16Z,,pending
 Kito Suave,kito suave,Talera,419,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-21T09:43:17Z,,pending
-Kitosko Warman,kitosko warman,Talera,732,Exalted Monk,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-05T20:24:23Z,,pending
+Kitosko Warman,kitosko warman,Talera,735,Exalted Monk,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-06T21:49:38Z,,pending
 Kiva Saph,kiva saph,Talera,498,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-19T18:59:45Z,,pending
 Kiviino Navy Seal,kiviino navy seal,Talera,907,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-16T01:59:32Z,,pending
 Kizaru Sanz,kizaru sanz,Talera,57,Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
@@ -1805,18 +1834,18 @@ Kleyders,kleyders,Talera,366,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-
 Kloa Joeru,kloa joeru,Talera,965,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Klofoven,klofoven,Talera,117,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-06T03:13:04Z,,pending
 Klosus,klosus,Talera,103,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
-Klubbriel,klubbriel,Talera,864,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
+Klubbriel,klubbriel,Talera,866,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Klyn Deus,klyn deus,Talera,75,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Kmas,kmas,Talera,389,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
-Kmi thief,kmi thief,Talera,632,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-29T21:43:41Z,,pending
+Kmi thief,kmi thief,Talera,635,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T21:49:38Z,,pending
 Knaviz Inthe House,knaviz inthe house,Talera,323,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Knight Blindaddo,knight blindaddo,Talera,100,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Knight el mito,knight el mito,Talera,533,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
 Knight Estarossa,knight estarossa,Talera,774,Elite Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Knight Fef,knight fef,Talera,356,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-23T02:43:04Z,,pending
 Knight Launch,knight launch,Talera,304,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-30T03:23:54Z,,pending
-Knight nappa,knight nappa,Talera,404,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
-Knight Nessaj,knight nessaj,Talera,573,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T21:42:46Z,,pending
+Knight nappa,knight nappa,Talera,405,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T21:49:38Z,,pending
+Knight Nessaj,knight nessaj,Talera,578,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Knight Of Kaio,knight of kaio,Talera,195,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T13:23:28Z,,pending
 Knight Stump,knight stump,Talera,371,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Knight Troyano,knight troyano,Talera,636,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
@@ -1827,7 +1856,7 @@ Koda Star,koda star,Talera,9,Monk,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20
 Koliney Suma,koliney suma,Talera,753,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Kolossale Druide,kolossale druide,Talera,137,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 Koneus,koneus,Talera,492,Master Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T03:13:04Z,,pending
-Kore Daz,kore daz,Talera,537,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T10:38:21Z,,pending
+Kore Daz,kore daz,Talera,538,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Korik Zatera,korik zatera,Talera,8,Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-17T23:29:35Z,,pending
 Kostucha,kostucha,Talera,108,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T03:13:04Z,,pending
 Kote the Innkeeper,kote the innkeeper,Talera,204,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
@@ -1842,7 +1871,7 @@ Krazie Beoulve,krazie beoulve,Talera,79,Royal Paladin,,,,,,,,,,2026-11-23T02:43:
 Krippy Sirvet,krippy sirvet,Talera,264,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-24T02:53:54Z,,pending
 Krispyvinho Navy Seal,krispyvinho navy seal,Talera,1078,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
 Krissker,krissker,Talera,412,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-20T01:45:50Z,,pending
-Kriszaks,kriszaks,Talera,1031,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
+Kriszaks,kriszaks,Talera,1030,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Kronnos of Kaos,kronnos of kaos,Talera,182,None,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 Kronos Healers,kronos healers,Talera,228,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-24T02:53:54Z,,pending
 Kronos Navy Seal,kronos navy seal,Talera,1440,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T21:45:01Z,,pending
@@ -1898,7 +1927,7 @@ Ladyy lilika,ladyy lilika,Talera,68,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,20
 Lagatijito Beliks,lagatijito beliks,Talera,480,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Lagom Bandit,lagom bandit,Talera,997,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Lahor Dywan,lahor dywan,Talera,203,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-19T00:19:21Z,,pending
-Lakudek Flatus,lakudek flatus,Talera,556,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
+Lakudek Flatus,lakudek flatus,Talera,557,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Lalo Navy Seal,lalo navy seal,Talera,1454,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-25T11:13:45Z,,pending
 Lana Kraft,lana kraft,Talera,39,Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Landa Mu,landa mu,Talera,100,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-16T01:59:32Z,,pending
@@ -1912,8 +1941,9 @@ Lariuus,lariuus,Talera,1494,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-
 Larquin,larquin,Talera,324,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T03:13:04Z,,pending
 Lasansualll,lasansualll,Talera,288,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Lassca,lassca,Talera,365,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
+Latox Pixel,latox pixel,Talera,167,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Laububu,laububu,Talera,678,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-04T16:56:42Z,,pending
-Lavax Xolt,lavax xolt,Talera,166,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-22T21:45:01Z,,pending
+Lavax Xolt,lavax xolt,Talera,179,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T21:49:38Z,,pending
 Lavoladora Tetumba,lavoladora tetumba,Talera,580,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-05T20:24:23Z,,pending
 Lawjk,lawjk,Talera,508,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-14T02:24:18Z,,pending
 Laxt Esticma,laxt esticma,Talera,394,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
@@ -1921,10 +1951,10 @@ Lazen Share,lazen share,Talera,690,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,202
 Lazindo Eoxa,lazindo eoxa,Talera,5,None,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Leaahhh,leaahhh,Talera,80,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Lebara Max,lebara max,Talera,52,Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
-Leennox,leennox,Talera,477,Royal Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
+Leennox,leennox,Talera,488,Royal Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-06T21:49:38Z,,pending
 Legend Kimera,legend kimera,Talera,200,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
-Legend Manuelx,legend manuelx,Talera,134,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-21T17:27:32Z,,pending
-Legolaz celti,legolaz celti,Talera,444,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
+Legend Manuelx,legend manuelx,Talera,153,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T21:49:38Z,,pending
+Legolaz celti,legolaz celti,Talera,446,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T21:49:38Z,,pending
 Legollice,legollice,Talera,320,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Leguntof,leguntof,Talera,207,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Leib von Jaffa,leib von jaffa,Talera,54,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-22T16:14:16Z,,pending
@@ -1943,7 +1973,7 @@ Leozin Rajada,leozin rajada,Talera,598,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z
 Ler hea,ler hea,Talera,547,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Lerowe Soul,lerowe soul,Talera,67,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Lesnaj,lesnaj,Talera,849,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
-Lessym Tyrell,lessym tyrell,Talera,130,Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
+Lessym Tyrell,lessym tyrell,Talera,131,Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T21:49:38Z,,pending
 Lete Siu,lete siu,Talera,143,Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Lethal Kratos,lethal kratos,Talera,752,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-05T20:24:23Z,,pending
 Letodin Chasi,letodin chasi,Talera,31,Elder Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
@@ -1951,14 +1981,15 @@ Leviis Ackerman,leviis ackerman,Talera,531,Elite Knight,,,,,,,,,,2026-11-14T22:1
 Lewins,lewins,Talera,102,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Lex Gengar,lex gengar,Talera,58,Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T15:18:55Z,,pending
 Leyenda of Xayro,leyenda of xayro,Talera,46,None,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-05T20:24:23Z,,pending
-Leysi,leysi,Talera,467,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
-Lgertha,lgertha,Talera,97,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-06T13:23:28Z,,pending
+Leysi,leysi,Talera,467,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Lgertha,lgertha,Talera,100,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-06T13:23:28Z,,pending
 Liam Navy Seal,liam navy seal,Talera,1496,Royal Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Liamsz Navy Seal,liamsz navy seal,Talera,1383,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T03:13:04Z,,pending
 Lian Jamim,lian jamim,Talera,280,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T13:23:28Z,,pending
 Libby Loo,libby loo,Talera,49,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Likaria Lunothram,likaria lunothram,Talera,1183,Elder Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-30T03:23:54Z,,pending
-Lil Kwa,lil kwa,Talera,906,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-05T20:24:23Z,,pending
+Lil Kwa,lil kwa,Talera,906,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-06T21:49:38Z,,pending
+Lil Rae,lil rae,Talera,780,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Lilianzita,lilianzita,Talera,36,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Lilinatoa,lilinatoa,Talera,146,Exalted Monk,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-26T22:57:57Z,,pending
 Lilith ek,lilith ek,Talera,410,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
@@ -1967,13 +1998,13 @@ Lily Bliss,lily bliss,Talera,117,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2
 Limp Bizki,limp bizki,Talera,1107,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-30T03:23:54Z,,pending
 Link malee,link malee,Talera,269,Exalted Monk,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Lion Alim,lion alim,Talera,21,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
-Lipi Lipi,lipi lipi,Talera,422,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
+Lipi Lipi,lipi lipi,Talera,424,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Lirito,lirito,Talera,418,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Liros,liros,Talera,667,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Little Oswaldo,little oswaldo,Talera,573,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
 Liwe Nalcia,liwe nalcia,Talera,19,Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Liwyrlope,liwyrlope,Talera,318,Royal Paladin,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-30T15:18:55Z,,pending
-Liyou,liyou,Talera,1445,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T20:24:23Z,,pending
+Liyou,liyou,Talera,1446,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T21:49:38Z,,pending
 Lizz Deisy,lizz deisy,Talera,176,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Llama Albina,llama albina,Talera,800,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Llaverito,llaverito,Talera,45,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
@@ -2001,7 +2032,7 @@ Lord Dekert,lord dekert,Talera,168,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,20
 Lord Dwe,lord dwe,Talera,34,Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Lord Dynamus,lord dynamus,Talera,143,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-21T23:10:05Z,,pending
 Lord Eddar Stark,lord eddar stark,Talera,328,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-04T16:56:42Z,,pending
-Lord el amigo de chif,lord el amigo de chif,Talera,315,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-30T03:23:54Z,,pending
+Lord el amigo de chif,lord el amigo de chif,Talera,321,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T21:49:38Z,,pending
 Lord Evilseed,lord evilseed,Talera,101,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-20T01:45:50Z,,pending
 Lord Genius kratos,lord genius kratos,Talera,8,Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Lord Hamondorf,lord hamondorf,Talera,622,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-19T18:59:45Z,,pending
@@ -2018,10 +2049,10 @@ Lord Masacre,lord masacre,Talera,213,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,
 Lord Master Assassin,lord master assassin,Talera,498,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T06:40:07Z,,pending
 Lord Mexcalito,lord mexcalito,Talera,470,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-26T13:51:10Z,,pending
 Lord Mitokondriako,lord mitokondriako,Talera,121,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T13:23:28Z,,pending
-Lord Mollette,lord mollette,Talera,780,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
+Lord Mollette,lord mollette,Talera,781,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Lord Neu Paladin,lord neu paladin,Talera,33,Royal Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Lord of Bone,lord of bone,Talera,76,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-22T21:45:01Z,,pending
-Lord of Law,lord of law,Talera,95,Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-24T02:53:54Z,,pending
+Lord of Law,lord of law,Talera,101,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T21:49:38Z,,pending
 Lord of the Claw,lord of the claw,Talera,157,Elite Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Lord Rakegod,lord rakegod,Talera,524,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-14T17:58:01Z,,pending
 Lord Riusam,lord riusam,Talera,793,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
@@ -2051,7 +2082,7 @@ Lucarishow,lucarishow,Talera,1203,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,
 Lucas Tankerr,lucas tankerr,Talera,814,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Lucas the avenger,lucas the avenger,Talera,156,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Lucasiandi Daelator,lucasiandi daelator,Talera,8,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
-Luccy Fer,luccy fer,Talera,407,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-21T01:28:19Z,,pending
+Luccy Fer,luccy fer,Talera,420,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-06T21:49:38Z,,pending
 Lucel Ravefus,lucel ravefus,Talera,185,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Lucia Anee,lucia anee,Talera,238,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Lucia Blakfyre,lucia blakfyre,Talera,87,Sorcerer,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
@@ -2086,12 +2117,12 @@ Lyco Leene,lyco leene,Talera,113,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026
 Lyron Sani,lyron sani,Talera,161,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-23T02:43:04Z,,pending
 Lyuba Tretha,lyuba tretha,Talera,59,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Lyvh,lyvh,Talera,479,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-25T00:39:13Z,,pending
-Maat Sorcia,maat sorcia,Talera,829,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Maat Sorcia,maat sorcia,Talera,831,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Mabuxs Matanovatos,mabuxs matanovatos,Talera,907,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Mabzito Meow,mabzito meow,Talera,970,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-30T03:23:54Z,,pending
 Mac Hell,mac hell,Talera,465,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Mace Runner,mace runner,Talera,784,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-26T13:51:10Z,,pending
-Machete Boom,machete boom,Talera,629,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T20:24:23Z,,pending
+Machete Boom,machete boom,Talera,630,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T21:49:38Z,,pending
 Mack Gedbrak,mack gedbrak,Talera,15,Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Mad Trainer,mad trainer,Talera,10,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-20T09:58:14Z,,pending
 Madah Neinelam,madah neinelam,Talera,10,Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T03:13:04Z,,pending
@@ -2151,7 +2182,7 @@ Malick Soul,malick soul,Talera,250,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,20
 Malitanth Erus,malitanth erus,Talera,256,Master Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Malok Roltyz,malok roltyz,Talera,153,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-23T14:32:01Z,,pending
 Malvada bambina,malvada bambina,Talera,49,Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Maly Sazo,maly sazo,Talera,484,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
+Maly Sazo,maly sazo,Talera,490,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Mambik,mambik,Talera,631,Exalted Monk,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-05T20:24:23Z,,pending
 Man inthecave Stalker,man inthecave stalker,Talera,88,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Manchaa Alviverdee,manchaa alviverdee,Talera,90,Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
@@ -2200,7 +2231,7 @@ Marzcianito,marzcianito,Talera,551,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,20
 Marzita,marzita,Talera,8,Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Masiosare Invazor,masiosare invazor,Talera,99,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Mask of Evil,mask of evil,Talera,198,Royal Paladin,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-05T10:38:21Z,,pending
-Massterr megaashee,massterr megaashee,Talera,77,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-15T15:38:52Z,,pending
+Massterr megaashee,massterr megaashee,Talera,91,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:49:38Z,,pending
 Master Aura,master aura,Talera,48,Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Master Druid Aphonso,master druid aphonso,Talera,44,Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Master Laaki,master laaki,Talera,391,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
@@ -2215,7 +2246,7 @@ Matheuzinho Paladino,matheuzinho paladino,Talera,160,Royal Paladin,,,,,,,,,,2026
 Mathias Sagardia,mathias sagardia,Talera,210,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-26T22:57:57Z,,pending
 Matialbo,matialbo,Talera,661,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-19T00:19:21Z,,pending
 Matthath,matthath,Talera,351,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-04T16:56:42Z,,pending
-Matthew Elrics,matthew elrics,Talera,129,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-23T02:43:04Z,,pending
+Matthew Elrics,matthew elrics,Talera,134,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T21:49:38Z,,pending
 Matwes,matwes,Talera,244,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-06T13:23:28Z,,pending
 Maurlikario,maurlikario,Talera,335,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Mawiraz,mawiraz,Talera,146,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
@@ -2234,10 +2265,10 @@ Maxmas,maxmas,Talera,110,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T
 Maxo Adoz,maxo adoz,Talera,150,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Maxuzs,maxuzs,Talera,260,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 May Almighty,may almighty,Talera,260,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-29T21:43:41Z,,pending
-Maykath,maykath,Talera,164,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-06T03:13:04Z,,pending
+Maykath,maykath,Talera,166,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-06T03:13:04Z,,pending
 Mayombero Hazzard,mayombero hazzard,Talera,862,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-19T18:59:45Z,,pending
 Mazter Rush,mazter rush,Talera,222,Master Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
-Mazza Monk,mazza monk,Talera,139,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T22:57:57Z,,pending
+Mazza Monk,mazza monk,Talera,145,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Mazzaroph,mazzaroph,Talera,205,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Mean Less,mean less,Talera,487,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-23T02:43:04Z,,pending
 Mearverzito,mearverzito,Talera,502,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-22T06:40:07Z,,pending
@@ -2245,7 +2276,7 @@ Medieval Healer,medieval healer,Talera,504,Elder Druid,,,,,,,,,,2026-11-13T21:59
 Medyk Luredo,medyk luredo,Talera,368,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
 Meeko Lann,meeko lann,Talera,491,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
 Megatron Decepticon,megatron decepticon,Talera,989,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-29T21:43:41Z,,pending
-Meguii,meguii,Talera,428,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
+Meguii,meguii,Talera,430,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 Meikelly Flow,meikelly flow,Talera,58,Exalted Monk,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Mel Leaf,mel leaf,Talera,8,Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Melao Druid,melao druid,Talera,337,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -2273,7 +2304,7 @@ Micha Silva,micha silva,Talera,688,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2
 Michael Weston,michael weston,Talera,40,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Michel Legolas Oliveira,michel legolas oliveira,Talera,513,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Michii Sky,michii sky,Talera,954,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-05T20:24:23Z,,pending
-Michoacanito Sixseven,michoacanito sixseven,Talera,429,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-30T03:23:54Z,,pending
+Michoacanito Sixseven,michoacanito sixseven,Talera,435,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T21:49:38Z,,pending
 Michona,michona,Talera,56,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-30T03:23:54Z,,pending
 Micke Loow,micke loow,Talera,48,Master Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-22T16:14:16Z,,pending
 Micreiro,micreiro,Talera,475,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
@@ -2285,7 +2316,7 @@ Miguelonz,miguelonz,Talera,30,Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:
 Migueltrix,migueltrix,Talera,515,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-24T02:53:54Z,,pending
 Miguetrix,miguetrix,Talera,193,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Mihir Vuhuniah,mihir vuhuniah,Talera,60,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
-Miighty Arrow,miighty arrow,Talera,734,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Miighty Arrow,miighty arrow,Talera,733,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Miimiikyu,miimiikyu,Talera,671,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-20T18:35:38Z,,pending
 Mike wasoskyx,mike wasoskyx,Talera,44,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Mikeytaff,mikeytaff,Talera,58,Royal Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
@@ -2315,7 +2346,7 @@ Minionsita,minionsita,Talera,121,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2
 Minos Navy Seal,minos navy seal,Talera,1320,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-21T09:43:17Z,,pending
 Miotto,miotto,Talera,520,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T13:23:28Z,,pending
 Miracle of Adorian,miracle of adorian,Talera,335,Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
-Miraenoo,miraenoo,Talera,593,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
+Miraenoo,miraenoo,Talera,595,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Mirana Morcan,mirana morcan,Talera,139,Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Miras Strudor,miras strudor,Talera,148,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-25T00:39:13Z,,pending
 Miris Kahia,miris kahia,Talera,179,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -2323,7 +2354,7 @@ Mirweacis Kaer,mirweacis kaer,Talera,82,Elite Knight,,,,,,,,,,2026-11-12T01:33:2
 Mishiix,mishiix,Talera,502,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-17T23:29:35Z,,pending
 Misil Dark,misil dark,Talera,220,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Misora mei,misora mei,Talera,111,Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
-Miss Punisher,miss punisher,Talera,299,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T03:13:04Z,,pending
+Miss Punisher,miss punisher,Talera,301,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T03:13:04Z,,pending
 Miss Sarita Rou,miss sarita rou,Talera,39,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Miss Vanity,miss vanity,Talera,39,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-06T03:13:04Z,,pending
 Missi Pandora,missi pandora,Talera,63,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
@@ -2345,7 +2376,7 @@ Mix Arcangel,mix arcangel,Talera,141,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z
 Mixwell,mixwell,Talera,580,Elder Druid,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Mizzukage,mizzukage,Talera,71,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Mo niz,mo niz,Talera,1479,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-21T01:28:19Z,,pending
-Moakai Supp,moakai supp,Talera,397,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
+Moakai Supp,moakai supp,Talera,400,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Mob Papiiz,mob papiiz,Talera,483,Master Sorcerer,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Mobster Dropshop,mobster dropshop,Talera,551,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T22:57:57Z,,pending
 Moch Cohuo,moch cohuo,Talera,701,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-30T03:23:54Z,,pending
@@ -2353,10 +2384,11 @@ Mochi Leiro,mochi leiro,Talera,11,None,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T
 Mockos,mockos,Talera,148,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T01:28:19Z,,pending
 Moderkayzer,moderkayzer,Talera,543,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
 Mohsen,mohsen,Talera,104,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-29T21:43:41Z,,pending
+Moldrax,moldrax,Talera,81,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Mon Tao,mon tao,Talera,443,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T13:23:28Z,,pending
-Monarcha,monarcha,Talera,1105,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-05T20:24:23Z,,pending
+Monarcha,monarcha,Talera,1106,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T21:49:38Z,,pending
 Moniiiz,moniiiz,Talera,390,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-16T20:25:18Z,,pending
-Monje Dictador,monje dictador,Talera,1069,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-04T16:56:42Z,,pending
+Monje Dictador,monje dictador,Talera,1069,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T21:49:38Z,,pending
 Monjerrat,monjerrat,Talera,512,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T04:08:20Z,,pending
 Monk Abisol,monk abisol,Talera,209,Exalted Monk,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Monk Athelsthan,monk athelsthan,Talera,40,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
@@ -2389,14 +2421,14 @@ Mortem Rex,mortem rex,Talera,433,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2
 Mortencent'The Death,mortencent'the death,Talera,330,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T21:43:41Z,,pending
 Moso La Pesadilla,moso la pesadilla,Talera,527,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T22:57:57Z,,pending
 Mostafa Seno,mostafa seno,Talera,1180,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
-Mothy Acorazado,mothy acorazado,Talera,696,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
+Mothy Acorazado,mothy acorazado,Talera,703,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Motyto Acorazado,motyto acorazado,Talera,77,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Movidas,movidas,Talera,635,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-24T02:53:54Z,,pending
 Mrco,mrco,Talera,311,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-04T16:56:42Z,,pending
 Mrino Loko,mrino loko,Talera,331,Royal Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Mrio,mrio,Talera,306,Master Sorcerer,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-23T02:43:04Z,,pending
 Mrnomada Escombro,mrnomada escombro,Talera,561,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-30T03:23:54Z,,pending
-Mrten,mrten,Talera,923,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-04T16:56:42Z,,pending
+Mrten,mrten,Talera,925,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Mrtucanian,mrtucanian,Talera,34,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Mu Zan,mu zan,Talera,469,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Mucho Frio,mucho frio,Talera,605,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
@@ -2415,7 +2447,7 @@ Naci Cres,naci cres,Talera,302,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-1
 Naickee,naickee,Talera,11,Paladin,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Najizhin,najizhin,Talera,536,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T03:23:54Z,,pending
 Naka Sejina,naka sejina,Talera,273,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-17T23:29:35Z,,pending
-Nani Miel,nani miel,Talera,100,Master Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
+Nani Miel,nani miel,Talera,104,Master Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-06T21:49:38Z,,pending
 Nano Modo Agresivo,nano modo agresivo,Talera,1096,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-22T06:40:07Z,,pending
 Nano Modo Pinata,nano modo pinata,Talera,159,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Nano Thereal Rondo,nano thereal rondo,Talera,479,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
@@ -2548,10 +2580,10 @@ Oddrian Morodiash,oddrian morodiash,Talera,200,Elite Knight,,,,,,,,,,2026-11-15T
 Odib Salic,odib salic,Talera,80,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Odir heloara,odir heloara,Talera,31,Sorcerer,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Odonocos,odonocos,Talera,134,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Oegon,oegon,Talera,315,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
+Oegon,oegon,Talera,318,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T21:49:38Z,,pending
 Oela laa,oela laa,Talera,485,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Oelalaa,oelalaa,Talera,983,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T17:27:32Z,,pending
-Og Elotho,og elotho,Talera,58,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T03:13:04Z,,pending
+Og Elotho,og elotho,Talera,63,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T03:13:04Z,,pending
 Okamy,okamy,Talera,52,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
 Olan Thyruy,olan thyruy,Talera,194,Exalted Monk,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Olanu Kronp,olanu kronp,Talera,100,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
@@ -2587,16 +2619,17 @@ Orge,orge,Talera,503,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T13:51
 Orinthor Crieus,orinthor crieus,Talera,49,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-22T06:40:07Z,,pending
 Oriol aser,oriol aser,Talera,50,Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Orlando ek,orlando ek,Talera,28,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
-Orly Bute,orly bute,Talera,286,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T01:28:19Z,,pending
+Orly Bute,orly bute,Talera,294,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Ortiz Alb,ortiz alb,Talera,448,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Ortiz Malandro,ortiz malandro,Talera,550,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-23T14:32:01Z,,pending
-Ortiz Tanketa,ortiz tanketa,Talera,642,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-05T20:24:23Z,,pending
+Ortiz Tanketa,ortiz tanketa,Talera,643,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-06T21:49:38Z,,pending
 Osearama Avron,osearama avron,Talera,8,Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-20T01:45:50Z,,pending
 Oshasha,oshasha,Talera,164,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-22T16:14:16Z,,pending
 Oshi No Ko,oshi no ko,Talera,503,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-06T13:23:28Z,,pending
 Osiris Blood,osiris blood,Talera,441,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-25T00:39:13Z,,pending
 Osman spy,osman spy,Talera,107,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Ossy Cimornox,ossy cimornox,Talera,232,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-25T00:39:13Z,,pending
+Otaguro,otaguro,Talera,94,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Otlad,otlad,Talera,133,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-29T21:43:41Z,,pending
 Oushimink,oushimink,Talera,788,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-26T22:57:57Z,,pending
 Outfit Elementalist,outfit elementalist,Talera,314,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-20T01:45:50Z,,pending
@@ -2614,12 +2647,12 @@ Pacheco Fashion,pacheco fashion,Talera,115,Master Sorcerer,,,,,,,,,,2026-11-21T0
 Padre Del Cielo,padre del cielo,Talera,243,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-06T03:13:04Z,,pending
 Pagma Miraclee,pagma miraclee,Talera,349,Exalted Monk,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Paico San,paico san,Talera,109,Master Sorcerer,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
-Pain Rider,pain rider,Talera,897,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
+Pain Rider,pain rider,Talera,898,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 Paker Prokleti,paker prokleti,Talera,43,Master Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Pakiuaoo,pakiuaoo,Talera,605,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-19T00:19:21Z,,pending
 Pala Maliguino,pala maliguino,Talera,136,Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Paladeon,paladeon,Talera,451,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
-Paladino Polez,paladino polez,Talera,170,Royal Paladin,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-29T21:43:41Z,,pending
+Paladino Polez,paladino polez,Talera,171,Royal Paladin,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-06T21:49:38Z,,pending
 Paladyna Elfica Oscura,paladyna elfica oscura,Talera,168,Royal Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-30T03:23:54Z,,pending
 Palif,palif,Talera,535,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-06T03:13:04Z,,pending
 Palifervo,palifervo,Talera,139,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
@@ -2653,7 +2686,7 @@ Papii Monkk,papii monkk,Talera,158,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,20
 Papii Paraiba,papii paraiba,Talera,1230,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T03:23:54Z,,pending
 Papyn Adi,papyn adi,Talera,476,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Paralyzer Afa,paralyzer afa,Talera,418,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
-Parashoks,parashoks,Talera,839,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
+Parashoks,parashoks,Talera,840,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Parlita,parlita,Talera,453,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T04:08:20Z,,pending
 Paste hidalguense,paste hidalguense,Talera,107,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Patitoo Malok,patitoo malok,Talera,182,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-25T00:39:13Z,,pending
@@ -2667,7 +2700,7 @@ Paxlofx Navy Seal,paxlofx navy seal,Talera,1280,Master Sorcerer,,,,,,,,,,2026-11
 Pazdeja,pazdeja,Talera,299,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-22T06:40:07Z,,pending
 Pe Chan,pe chan,Talera,658,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
 Peanut Gatherer,peanut gatherer,Talera,1281,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-26T13:51:10Z,,pending
-Pebblesz,pebblesz,Talera,1083,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-06T03:13:04Z,,pending
+Pebblesz,pebblesz,Talera,1084,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-06T03:13:04Z,,pending
 Pebre Thief,pebre thief,Talera,710,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-27T19:27:11Z,,pending
 Peco Tadez,peco tadez,Talera,20,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Pegatanke,pegatanke,Talera,293,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
@@ -2685,11 +2718,11 @@ Pepino vengador,pepino vengador,Talera,61,Royal Paladin,,,,,,,,,,2026-11-16T01:5
 Pepoh Re Gediento,pepoh re gediento,Talera,115,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Pepy Niyo,pepy niyo,Talera,119,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-30T03:23:54Z,,pending
 Perigosinho Syke,perigosinho syke,Talera,1067,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-24T02:53:54Z,,pending
-Perro Muerto,perro muerto,Talera,327,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T12:56:27Z,,pending
+Perro Muerto,perro muerto,Talera,333,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Perro Viivo,perro viivo,Talera,28,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-21T01:28:19Z,,pending
 Perropa Monk,perropa monk,Talera,338,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Perseo Navy Seal,perseo navy seal,Talera,992,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T06:40:07Z,,pending
-Persi Zen,persi zen,Talera,778,Exalted Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-04T16:56:42Z,,pending
+Persi Zen,persi zen,Talera,781,Exalted Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-06T21:49:38Z,,pending
 Persiax,persiax,Talera,13,Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Peruanito Ek,peruanito ek,Talera,347,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
 Peruanitoh,peruanitoh,Talera,209,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
@@ -2705,7 +2738,7 @@ Petunio Navy Seal,petunio navy seal,Talera,541,Master Sorcerer,,,,,,,,,,2026-11-
 Pewax,pewax,Talera,20,Knight,,,,,,,,,,2026-11-25T11:13:45Z,2026-12-06T13:23:28Z,,pending
 Pewokovo,pewokovo,Talera,70,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T21:42:46Z,,pending
 Phaphy,phaphy,Talera,357,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
-Phaphy Knight,phaphy knight,Talera,1293,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
+Phaphy Knight,phaphy knight,Talera,1293,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Phil Nilzer,phil nilzer,Talera,390,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-27T19:27:11Z,,pending
 Phobos Royale,phobos royale,Talera,397,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T21:45:01Z,,pending
 Phoenix Dahaka,phoenix dahaka,Talera,1026,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
@@ -2718,6 +2751,7 @@ Piibe edo,piibe edo,Talera,473,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,202
 Piipexz,piipexz,Talera,1562,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Pikers,pikers,Talera,198,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T06:40:07Z,,pending
 Pikolinha,pikolinha,Talera,518,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
+Pill poppa,pill poppa,Talera,44,Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Pinbolinha,pinbolinha,Talera,41,Exalted Monk,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Pinkie,pinkie,Talera,691,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-29T21:43:41Z,,pending
 Pinkman Madlife,pinkman madlife,Talera,715,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-25T11:13:45Z,,pending
@@ -2739,7 +2773,7 @@ Pitiiriijas,pitiiriijas,Talera,328,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,20
 Pitruzin,pitruzin,Talera,158,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Pitzi in Talera,pitzi in talera,Talera,20,Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Pivaron Samas,pivaron samas,Talera,99,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-26T13:51:10Z,,pending
-Pixel Gengar,pixel gengar,Talera,40,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T03:13:04Z,,pending
+Pixel Gengar,pixel gengar,Talera,42,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T03:13:04Z,,pending
 Plaga Truju,plaga truju,Talera,74,Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Platex,platex,Talera,485,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-23T02:43:04Z,,pending
 Plugss,plugss,Talera,256,Elder Druid,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
@@ -2779,11 +2813,11 @@ Profetrix,profetrix,Talera,406,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-1
 Progimo,progimo,Talera,90,Master Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Project Monksz,project monksz,Talera,53,Exalted Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Prometheusx,prometheusx,Talera,503,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Prometteo,prometteo,Talera,323,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T10:38:21Z,,pending
+Prometteo,prometteo,Talera,323,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Prophett,prophett,Talera,358,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Proxy Cangaceiro,proxy cangaceiro,Talera,80,Royal Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Proyecto Dpain,proyecto dpain,Talera,654,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-04T16:56:42Z,,pending
-Proyecto Melzika,proyecto melzika,Talera,288,Elite Knight,,,,,,,,,,2026-11-30T15:18:55Z,2026-12-06T03:13:04Z,,pending
+Proyecto Melzika,proyecto melzika,Talera,289,Elite Knight,,,,,,,,,,2026-11-30T15:18:55Z,2026-12-06T03:13:04Z,,pending
 Proyecto Strong Knight,proyecto strong knight,Talera,91,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
 Prunk,prunk,Talera,815,Elder Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-29T21:43:41Z,,pending
 Psy Night,psy night,Talera,116,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
@@ -2798,6 +2832,7 @@ Pumbaneitor,pumbaneitor,Talera,505,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,20
 Punisher'pro,punisher'pro,Talera,504,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-30T03:23:54Z,,pending
 Punito Asesino,punito asesino,Talera,51,Exalted Monk,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Punsita,punsita,Talera,221,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
+Punta Cana,punta cana,Talera,928,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Punx Rock Soldier,punx rock soldier,Talera,32,Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Pupito das Trevas,pupito das trevas,Talera,144,Elder Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Puquiti,puquiti,Talera,6,Monk,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -2820,7 +2855,7 @@ Quienes Shiestyzx,quienes shiestyzx,Talera,715,Elder Druid,,,,,,,,,,2026-11-29T1
 Quienes Thanos,quienes thanos,Talera,1131,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-30T15:18:55Z,,pending
 Quiicksiilver,quiicksiilver,Talera,80,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Quimera Espacial,quimera espacial,Talera,223,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-24T02:53:54Z,,pending
-Quinto Mage,quinto mage,Talera,41,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
+Quinto Mage,quinto mage,Talera,41,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T21:49:38Z,,pending
 Qyong,qyong,Talera,51,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Raaven Tym,raaven tym,Talera,512,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Raazek,raazek,Talera,330,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
@@ -2868,9 +2903,9 @@ Rapso,rapso,Talera,292,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:0
 Raptor Mustang,raptor mustang,Talera,27,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Rasht Bounty,rasht bounty,Talera,1113,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-24T14:49:26Z,,pending
 Rat Decode,rat decode,Talera,290,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
-Rata Criminal,rata criminal,Talera,656,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-05T20:24:23Z,,pending
-Ratito Axedamage,ratito axedamage,Talera,186,None,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
-Ratonesz,ratonesz,Talera,487,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-04T16:56:42Z,,pending
+Rata Criminal,rata criminal,Talera,656,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-06T21:49:38Z,,pending
+Ratito Axedamage,ratito axedamage,Talera,187,None,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Ratonesz,ratonesz,Talera,487,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-06T21:49:38Z,,pending
 Raven from hell,raven from hell,Talera,380,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Ravena Raven,ravena raven,Talera,113,Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Ravro Bomiuni,ravro bomiuni,Talera,8,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
@@ -2892,7 +2927,7 @@ Rebullon,rebullon,Talera,140,Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:1
 Redbones,redbones,Talera,244,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T21:38:49Z,,pending
 Reebecca,reebecca,Talera,482,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
 Reexnto,reexnto,Talera,593,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
-Registro Civil,registro civil,Talera,866,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T20:24:23Z,,pending
+Registro Civil,registro civil,Talera,867,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T21:49:38Z,,pending
 Rehd John,rehd john,Talera,497,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-05T20:24:23Z,,pending
 Reiihzor,reiihzor,Talera,1342,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T13:23:28Z,,pending
 Reikon,reikon,Talera,585,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
@@ -2918,7 +2953,7 @@ Rex Shadow,rex shadow,Talera,34,Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-06T
 Rey Mago Zeta,rey mago zeta,Talera,126,Master Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Rey Majesty,rey majesty,Talera,545,Elder Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Rey Perdedor,rey perdedor,Talera,28,Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
-Rey Warman,rey warman,Talera,979,Elite Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-30T03:23:54Z,,pending
+Rey Warman,rey warman,Talera,984,Elite Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-12-06T21:49:38Z,,pending
 Rhadhan,rhadhan,Talera,47,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-30T03:23:54Z,,pending
 Rhayslez,rhayslez,Talera,154,Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Rhazarphy,rhazarphy,Talera,208,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
@@ -2926,7 +2961,7 @@ Rhino Caballero,rhino caballero,Talera,30,Elite Knight,,,,,,,,,,2026-11-20T18:35
 Rhoger Matanovatos,rhoger matanovatos,Talera,739,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-21T23:10:05Z,,pending
 Rhomina,rhomina,Talera,14,Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Rhydrus,rhydrus,Talera,201,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-26T04:08:20Z,,pending
-Ri Kha,ri kha,Talera,78,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-22T21:45:01Z,,pending
+Ri Kha,ri kha,Talera,78,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Ricardo Vindicator,ricardo vindicator,Talera,298,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-16T20:25:18Z,,pending
 Richie Astral,richie astral,Talera,80,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Richie Syke,richie syke,Talera,520,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T04:08:20Z,,pending
@@ -2938,6 +2973,7 @@ Riketzu,riketzu,Talera,453,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-26T
 Riki Tecantaeltiro,riki tecantaeltiro,Talera,371,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Riko Amanai,riko amanai,Talera,123,Exalted Monk,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Riky Wey,riky wey,Talera,140,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
+Risu Chia,risu chia,Talera,36,Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Rixaari,rixaari,Talera,1163,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-29T13:17:49Z,,pending
 Rixi Navy Seal,rixi navy seal,Talera,553,Master Sorcerer,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Riyuditd,riyuditd,Talera,335,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
@@ -2945,6 +2981,7 @@ Rize Sparkly,rize sparkly,Talera,181,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2
 Roadster Kitad,roadster kitad,Talera,1642,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T21:42:46Z,,pending
 Robbin hoodx,robbin hoodx,Talera,210,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Roberto of cruzader,roberto of cruzader,Talera,94,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
+Robin Elygard,robin elygard,Talera,21,Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Robin Levixox,robin levixox,Talera,226,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-28T21:42:46Z,,pending
 Rock exodio,rock exodio,Talera,9,Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Rock Sheep Druid,rock sheep druid,Talera,125,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -2985,7 +3022,7 @@ Royal Endrick,royal endrick,Talera,8,Monk,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-
 Royal Kayzer,royal kayzer,Talera,372,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-15T15:38:52Z,,pending
 Royal kiss,royal kiss,Talera,53,Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-23T14:32:01Z,,pending
 Royal Linear,royal linear,Talera,27,Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-05T20:24:23Z,,pending
-Royal Mikk,royal mikk,Talera,203,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T03:13:04Z,,pending
+Royal Mikk,royal mikk,Talera,206,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T03:13:04Z,,pending
 Royal Paladiin,royal paladiin,Talera,33,Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Royal Rheo,royal rheo,Talera,181,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Royal Sihura,royal sihura,Talera,349,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T22:57:57Z,,pending
@@ -3006,7 +3043,7 @@ Rumoreck Archer,rumoreck archer,Talera,8,Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2
 Rumorek Kodiziado,rumorek kodiziado,Talera,50,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-21T01:28:19Z,,pending
 Rumpelstilkin,rumpelstilkin,Talera,24,Monk,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Runeboi,runeboi,Talera,549,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
-Russky Archer,russky archer,Talera,175,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-25T00:39:13Z,,pending
+Russky Archer,russky archer,Talera,175,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-06T21:49:38Z,,pending
 Rustam Pitt,rustam pitt,Talera,768,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-26T04:08:20Z,,pending
 Rusty Druid,rusty druid,Talera,514,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T21:43:41Z,,pending
 Rutel Misticchio,rutel misticchio,Talera,102,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T03:13:04Z,,pending
@@ -3081,7 +3118,7 @@ Sear Hy,sear hy,Talera,421,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-2
 Sebas Ciro,sebas ciro,Talera,175,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-22T06:40:07Z,,pending
 Sebas De Andrea,sebas de andrea,Talera,112,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-04T16:56:42Z,,pending
 Seis Sombrs,seis sombrs,Talera,309,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
-Sekt Mavus,sekt mavus,Talera,1122,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
+Sekt Mavus,sekt mavus,Talera,1124,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Self Ignite,self ignite,Talera,49,Monk,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-26T04:08:20Z,,pending
 Semluta No Ahconquista,semluta no ahconquista,Talera,700,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-06T03:13:04Z,,pending
 Seninha Pombas,seninha pombas,Talera,647,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-04T16:56:42Z,,pending
@@ -3100,26 +3137,27 @@ Sesshomaruk,sesshomaruk,Talera,301,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2
 Sethaide Takith,sethaide takith,Talera,138,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Setrie,setrie,Talera,227,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T21:42:46Z,,pending
 Seyrein,seyrein,Talera,501,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-05T10:38:21Z,,pending
-Shadow Gam,shadow gam,Talera,250,Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-30T15:18:55Z,,pending
+Shadow Gam,shadow gam,Talera,254,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Shadow Zasuke,shadow zasuke,Talera,38,Monk,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Shadowrose Ripper,shadowrose ripper,Talera,424,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Shadowwx,shadowwx,Talera,8,Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Shadowwx Rock,shadowwx rock,Talera,13,Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Shaintanhia,shaintanhia,Talera,49,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
-Shainy Marilover,shainy marilover,Talera,1446,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Shainy Marilover,shainy marilover,Talera,1447,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Shakalito Sanguine,shakalito sanguine,Talera,540,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-27T19:27:11Z,,pending
 Shaker Nightson,shaker nightson,Talera,193,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-20T01:45:50Z,,pending
 Shamantha Queen,shamantha queen,Talera,695,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
 Shamarock,shamarock,Talera,377,Exalted Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Shantty,shantty,Talera,822,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-30T03:23:54Z,,pending
 Shaoz Dpain,shaoz dpain,Talera,82,Exalted Monk,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
-Sharik Arrow,sharik arrow,Talera,321,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
+Sharik Arrow,sharik arrow,Talera,324,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Sharus Rofex,sharus rofex,Talera,112,Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Shattro,shattro,Talera,790,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-30T15:18:55Z,,pending
 Shazorck,shazorck,Talera,260,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Shazox,shazox,Talera,568,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-26T04:08:20Z,,pending
 Shearah,shearah,Talera,40,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-23T02:43:04Z,,pending
 Shek Peph,shek peph,Talera,195,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
+Shenlom,shenlom,Talera,249,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Sherk Curador,sherk curador,Talera,173,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-28T21:42:46Z,,pending
 Shez Co,shez co,Talera,619,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-21T23:10:05Z,,pending
 Shiathio,shiathio,Talera,44,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
@@ -3142,23 +3180,24 @@ Shinto Remur,shinto remur,Talera,9,Knight,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-
 Shipilin Flow,shipilin flow,Talera,932,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Shipilinita flow,shipilinita flow,Talera,200,Master Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Shir Cosmic,shir cosmic,Talera,921,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-06T03:13:04Z,,pending
-Shiruuko,shiruuko,Talera,627,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-30T03:23:54Z,,pending
+Shiruuko,shiruuko,Talera,634,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T21:49:38Z,,pending
 Shishi Turbo,shishi turbo,Talera,583,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Shisui uchihasz,shisui uchihasz,Talera,20,Master Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Shisuiiz,shisuiiz,Talera,57,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Shodz,shodz,Talera,657,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-26T22:57:57Z,,pending
 Shteekarrn,shteekarrn,Talera,308,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Shtroxman,shtroxman,Talera,362,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
-Shupasuay asesino,shupasuay asesino,Talera,398,Royal Paladin,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-04T16:56:42Z,,pending
+Shupasuay asesino,shupasuay asesino,Talera,399,Royal Paladin,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-06T21:49:38Z,,pending
 Shuy Bomb,shuy bomb,Talera,453,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T10:38:21Z,,pending
 Shuyxd,shuyxd,Talera,653,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T20:24:23Z,,pending
 Shuzia,shuzia,Talera,184,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-21T01:28:19Z,,pending
+Shyn Saroy,shyn saroy,Talera,82,Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Shyny King Demon,shyny king demon,Talera,214,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-25T21:38:49Z,,pending
 Shyx Sho,shyx sho,Talera,698,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-24T02:53:54Z,,pending
 Si soy breler,si soy breler,Talera,103,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Si Te Pillo,si te pillo,Talera,50,Druid,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Sicfrid,sicfrid,Talera,325,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
-Side Effectss,side effectss,Talera,573,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
+Side Effectss,side effectss,Talera,573,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-06T21:49:38Z,,pending
 Siegfried doble Alfa,siegfried doble alfa,Talera,281,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-19T18:59:45Z,,pending
 Siegfried Navy Seal,siegfried navy seal,Talera,767,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Siempre Noob,siempre noob,Talera,402,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T03:13:04Z,,pending
@@ -3169,24 +3208,25 @@ Silence Paladin,silence paladin,Talera,207,Royal Paladin,,,,,,,,,,2026-11-29T21:
 Silenno,silenno,Talera,1286,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T01:28:19Z,,pending
 Silentium Sacrum,silentium sacrum,Talera,107,Exalted Monk,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Sill rush,sill rush,Talera,171,Elder Druid,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
-Simbahb,simbahb,Talera,438,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T21:43:41Z,,pending
+Simbahb,simbahb,Talera,441,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Simus Siger,simus siger,Talera,1198,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-23T02:43:04Z,,pending
 Sin Maza,sin maza,Talera,222,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-27T19:27:11Z,,pending
-Sinatraka,sinatraka,Talera,194,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-26T22:57:57Z,,pending
+Sinatraka,sinatraka,Talera,198,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-06T21:49:38Z,,pending
 Sinnys,sinnys,Talera,480,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-05T20:24:23Z,,pending
 Sinsontonlon,sinsontonlon,Talera,8,Sorcerer,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Sio Do Cais,sio do cais,Talera,175,Elder Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Sio siioo,sio siioo,Talera,63,Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
+Siprox Locote,siprox locote,Talera,541,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Sir Apocalypse,sir apocalypse,Talera,400,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-29T13:17:49Z,,pending
 Sir Ardix,sir ardix,Talera,328,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
 Sir Arukar,sir arukar,Talera,236,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
 Sir Blackx,sir blackx,Talera,151,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
 Sir Claptone,sir claptone,Talera,496,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T21:38:49Z,,pending
 Sir Dracux,sir dracux,Talera,134,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
-Sir Erikson,sir erikson,Talera,676,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Sir Erikson,sir erikson,Talera,677,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Sir Fernand,sir fernand,Talera,272,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-25T00:39:13Z,,pending
 Sir Frostknight,sir frostknight,Talera,244,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-05T20:24:23Z,,pending
-Sir Gracia,sir gracia,Talera,240,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
+Sir Gracia,sir gracia,Talera,245,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Sir Graff,sir graff,Talera,257,Master Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-06T03:13:04Z,,pending
 Sir Harald,sir harald,Talera,703,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Sir Iski,sir iski,Talera,302,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
@@ -3205,7 +3245,8 @@ Sir Pradao,sir pradao,Talera,132,Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-2
 Sir Rasto,sir rasto,Talera,111,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Sir Razzak,sir razzak,Talera,176,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-25T21:38:49Z,,pending
 Sir Rhosiz,sir rhosiz,Talera,18,Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-30T03:23:54Z,,pending
-Sir Shaos Grabar,sir shaos grabar,Talera,708,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T21:43:41Z,,pending
+Sir Shaos Grabar,sir shaos grabar,Talera,708,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
+Sir Shumasso,sir shumasso,Talera,683,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Sir Sonic Return,sir sonic return,Talera,36,Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Sir Valor Crest,sir valor crest,Talera,796,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-26T04:08:20Z,,pending
 Sir Viku Ferguzon,sir viku ferguzon,Talera,427,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
@@ -3236,6 +3277,7 @@ Skyreback,skyreback,Talera,97,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11
 Skyt Seravia,skyt seravia,Talera,145,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Skyth enxo,skyth enxo,Talera,396,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-24T02:53:54Z,,pending
 Slaker Valyx,slaker valyx,Talera,62,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-29T13:17:49Z,,pending
+Slayer the'Knight,slayer the'knight,Talera,126,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Slayfer Zangief,slayfer zangief,Talera,69,Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Slebbaa,slebbaa,Talera,494,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-04T16:56:42Z,,pending
 Slide Ops,slide ops,Talera,78,Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
@@ -3266,15 +3308,17 @@ Son of Topok,son of topok,Talera,137,Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-
 Son runi,son runi,Talera,198,Elder Druid,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Sonexus,sonexus,Talera,382,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T06:40:07Z,,pending
 Sonicsphere,sonicsphere,Talera,384,Elder Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
+Sonik Draptor,sonik draptor,Talera,227,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Soplas,soplas,Talera,261,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Sor hai hai,sor hai hai,Talera,504,Royal Paladin,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Sorc Hell,sorc hell,Talera,192,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-27T19:27:11Z,,pending
 Sorcerer Malcriado,sorcerer malcriado,Talera,1110,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-30T03:23:54Z,,pending
-Sosick,sosick,Talera,117,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T21:43:41Z,,pending
+Sorcerfervo,sorcerfervo,Talera,69,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Sosick,sosick,Talera,121,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:49:38Z,,pending
 Soul maker,soul maker,Talera,264,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Soullessness,soullessness,Talera,359,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Souloofdead,souloofdead,Talera,9,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
-Soultakerszk,soultakerszk,Talera,357,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-25T00:39:13Z,,pending
+Soultakerszk,soultakerszk,Talera,357,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T21:49:38Z,,pending
 Soupi relload,soupi relload,Talera,245,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-21T23:10:05Z,,pending
 Soy Calabazin,soy calabazin,Talera,48,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-22T21:45:01Z,,pending
 Soy Fito,soy fito,Talera,749,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T03:13:04Z,,pending
@@ -3284,7 +3328,8 @@ Spartakos Skalibur,spartakos skalibur,Talera,529,Elite Knight,,,,,,,,,,2026-11-1
 Spartan Archers,spartan archers,Talera,349,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Spartan Laser,spartan laser,Talera,1107,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T10:38:21Z,,pending
 Sparten,sparten,Talera,728,Royal Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-29T13:17:49Z,,pending
-Speedy Stewie,speedy stewie,Talera,581,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-30T03:23:54Z,,pending
+Spear instinc,spear instinc,Talera,81,Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Speedy Stewie,speedy stewie,Talera,584,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T21:49:38Z,,pending
 Speluno klub,speluno klub,Talera,188,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
 Sponk Tank,sponk tank,Talera,319,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
 Sponky loky,sponky loky,Talera,89,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
@@ -3302,7 +3347,7 @@ Stella Nox,stella nox,Talera,40,Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-28T
 Step Paladino,step paladino,Talera,837,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Ston Senk,ston senk,Talera,441,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-05T20:24:23Z,,pending
 Ston Shial,ston shial,Talera,433,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-24T14:49:26Z,,pending
-Stone Rom,stone rom,Talera,111,Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
+Stone Rom,stone rom,Talera,113,Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T21:49:38Z,,pending
 Stor Reaper,stor reaper,Talera,601,Elite Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Stor Trollkarlen Lurifix,stor trollkarlen lurifix,Talera,808,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-21T17:27:32Z,,pending
 Storm Defender,storm defender,Talera,385,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-06T13:23:28Z,,pending
@@ -3310,7 +3355,7 @@ Storm Reaver,storm reaver,Talera,347,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,
 Stormlight Waffle,stormlight waffle,Talera,931,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-23T02:43:04Z,,pending
 Strange Mors,strange mors,Talera,825,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-26T04:08:20Z,,pending
 Straters,straters,Talera,102,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
-Straw Hat Lufffy,straw hat lufffy,Talera,875,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
+Straw Hat Lufffy,straw hat lufffy,Talera,876,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 Strive,strive,Talera,410,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-24T14:49:26Z,,pending
 Strom Roud,strom roud,Talera,148,Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Stronk Betovscky,stronk betovscky,Talera,433,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
@@ -3320,7 +3365,7 @@ Stussy Fullcharlover,stussy fullcharlover,Talera,93,Elder Druid,,,,,,,,,,2026-11
 Suapiti,suapiti,Talera,8,Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Sub Prassima,sub prassima,Talera,34,Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Suge Knnight,suge knnight,Talera,539,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-05T20:24:23Z,,pending
-Sukis Trukiis,sukis trukiis,Talera,848,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-30T15:18:55Z,,pending
+Sukis Trukiis,sukis trukiis,Talera,853,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T21:49:38Z,,pending
 Sukoi,sukoi,Talera,762,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Sulfher,sulfher,Talera,270,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
 Super Aron,super aron,Talera,880,Royal Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
@@ -3328,7 +3373,7 @@ Super Orian,super orian,Talera,405,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,202
 Supermmen,supermmen,Talera,150,Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Supra Sapiens,supra sapiens,Talera,20,None,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Sus Kozlov,sus kozlov,Talera,465,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
-Sus Messi,sus messi,Talera,1209,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
+Sus Messi,sus messi,Talera,1212,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Sussann Joosd,sussann joosd,Talera,727,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-15T21:01:09Z,,pending
 Sussann sa,sussann sa,Talera,707,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-17T23:29:35Z,,pending
 Suttonn Vik,suttonn vik,Talera,8,Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
@@ -3336,7 +3381,7 @@ Suzany,suzany,Talera,276,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-19T0
 Suzuko Krauss,suzuko krauss,Talera,158,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Sweeth Tooth,sweeth tooth,Talera,183,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T17:27:32Z,,pending
 Sweetie Scarlet,sweetie scarlet,Talera,381,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-29T13:17:49Z,,pending
-Swift Oblivion,swift oblivion,Talera,262,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-29T13:17:49Z,,pending
+Swift Oblivion,swift oblivion,Talera,264,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T21:49:38Z,,pending
 Swykifire,swykifire,Talera,665,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-20T01:45:50Z,,pending
 Sylex Xoth,sylex xoth,Talera,90,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Sylveon Lee,sylveon lee,Talera,108,Master Sorcerer,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
@@ -3370,6 +3415,7 @@ Talera Mi Casa,talera mi casa,Talera,902,Elder Druid,,,,,,,,,,2026-11-23T02:43:0
 Talera Til,talera til,Talera,8,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Talerian,talerian,Talera,80,None,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-21T23:10:05Z,,pending
 Talerian Monk,talerian monk,Talera,26,Monk,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
+Talerito,talerito,Talera,8,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Tamal Puerco,tamal puerco,Talera,22,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-21T01:28:19Z,,pending
 Tamgaardiana,tamgaardiana,Talera,31,None,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Tank Holigano,tank holigano,Talera,567,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T21:45:01Z,,pending
@@ -3380,16 +3426,16 @@ Tanque de Speedy,tanque de speedy,Talera,807,Elite Knight,,,,,,,,,,2026-11-13T21
 Targund,targund,Talera,121,Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-27T19:27:11Z,,pending
 Taria Astahalix,taria astahalix,Talera,195,Exalted Monk,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-29T13:17:49Z,,pending
 Tarigot,tarigot,Talera,37,Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
-Taros Stone,taros stone,Talera,451,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-05T20:24:23Z,,pending
+Taros Stone,taros stone,Talera,451,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T21:49:38Z,,pending
 Tashaz el manco,tashaz el manco,Talera,518,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-22T06:40:07Z,,pending
 Tati Tarianan,tati tarianan,Talera,199,Elder Druid,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Tatirano de Kina,tatirano de kina,Talera,221,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Tawa,tawa,Talera,332,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-21T17:27:32Z,,pending
-Taya lissett,taya lissett,Talera,506,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-05T20:24:23Z,,pending
+Taya lissett,taya lissett,Talera,506,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T21:49:38Z,,pending
 Tazhito,tazhito,Talera,304,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Tazks,tazks,Talera,154,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-22T06:40:07Z,,pending
 Tchores Shura,tchores shura,Talera,130,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
-Tebi,tebi,Talera,93,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-06T03:13:04Z,,pending
+Tebi,tebi,Talera,103,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-06T03:13:04Z,,pending
 Tecko Ahn,tecko ahn,Talera,289,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-18T17:13:21Z,,pending
 Tedious Lemur,tedious lemur,Talera,11,Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Tefiontras Dafyna,tefiontras dafyna,Talera,42,Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-29T13:17:49Z,,pending
@@ -3410,7 +3456,7 @@ Testess,testess,Talera,8,Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28
 Testigo the jeova,testigo the jeova,Talera,4,Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Teustace,teustace,Talera,247,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-24T02:53:54Z,,pending
 Texas Criminal,texas criminal,Talera,377,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
-Tha Hustler,tha hustler,Talera,649,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T15:18:55Z,,pending
+Tha Hustler,tha hustler,Talera,651,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Thaarmoz,thaarmoz,Talera,176,Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-16T20:25:18Z,,pending
 Thales Esperanza,thales esperanza,Talera,8,Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Thalin canalha,thalin canalha,Talera,209,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
@@ -3418,7 +3464,7 @@ Thamara princess,thamara princess,Talera,63,Elite Knight,,,,,,,,,,2026-11-17T15:
 Thami Krendo,thami krendo,Talera,538,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-28T21:42:46Z,,pending
 Thanatos Navy Seal,thanatos navy seal,Talera,1294,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T00:39:13Z,,pending
 Thanketika,thanketika,Talera,741,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-30T03:23:54Z,,pending
-Thaor Blade,thaor blade,Talera,889,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
+Thaor Blade,thaor blade,Talera,891,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Thargkon,thargkon,Talera,559,Elder Druid,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Thash Shan,thash shan,Talera,330,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
 Thay Amorinha,thay amorinha,Talera,99,None,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-21T23:10:05Z,,pending
@@ -3440,6 +3486,7 @@ Thiablo,thiablo,Talera,209,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T
 Thiaguin do Funk,thiaguin do funk,Talera,1022,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Thicket,thicket,Talera,132,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-22T06:40:07Z,,pending
 Thin Etus,thin etus,Talera,8,Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
+Thin Themary,thin themary,Talera,313,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Thizao,thizao,Talera,233,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T17:27:32Z,,pending
 Thonous,thonous,Talera,373,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Thor Wolfskin,thor wolfskin,Talera,250,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
@@ -3454,6 +3501,7 @@ Thun Orun,thun orun,Talera,138,Master Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,202
 Thunder Lachin,thunder lachin,Talera,289,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Thupaj Red Eyes,thupaj red eyes,Talera,696,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-14T02:24:18Z,,pending
 Thus arios devil,thus arios devil,Talera,178,Elder Druid,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
+Thus Thona,thus thona,Talera,314,Elder Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Tibasmia Meron,tibasmia meron,Talera,8,Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Tibulcio,tibulcio,Talera,348,Royal Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-12-04T16:56:42Z,,pending
 Tidios,tidios,Talera,181,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
@@ -3487,14 +3535,14 @@ Toallayin,toallayin,Talera,525,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11
 Toallin Belicon,toallin belicon,Talera,201,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Toallinmonje,toallinmonje,Talera,529,Exalted Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-28T21:42:46Z,,pending
 Toallita Asesina,toallita asesina,Talera,454,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-30T03:23:54Z,,pending
-Tobi sharingan,tobi sharingan,Talera,264,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-26T04:08:20Z,,pending
+Tobi sharingan,tobi sharingan,Talera,265,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-06T21:49:38Z,,pending
 Tobiasek Quillia,tobiasek quillia,Talera,292,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Toji West,toji west,Talera,261,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-25T00:39:13Z,,pending
 Tokezon,tokezon,Talera,619,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Tolkhien,tolkhien,Talera,106,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Toly The Nightmare,toly the nightmare,Talera,502,Elder Druid,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-04T16:56:42Z,,pending
 Tom Hoffman,tom hoffman,Talera,30,Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
-Tommy Jack wippi,tommy jack wippi,Talera,294,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
+Tommy Jack wippi,tommy jack wippi,Talera,297,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Tomoeh Gozen,tomoeh gozen,Talera,114,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Tomy druid,tomy druid,Talera,105,Elder Druid,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-30T15:18:55Z,,pending
 Ton Hanson Parker,ton hanson parker,Talera,74,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
@@ -3521,8 +3569,8 @@ Toxiic Boy,toxiic boy,Talera,380,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,202
 Toxo Yeangoz,toxo yeangoz,Talera,218,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Toxxicity,toxxicity,Talera,53,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Toynojado,toynojado,Talera,259,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
-Toypo,toypo,Talera,30,Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
-Traaaczu,traaaczu,Talera,635,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
+Toypo,toypo,Talera,30,Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T21:49:38Z,,pending
+Traaaczu,traaaczu,Talera,637,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Traicion Ghost,traicion ghost,Talera,832,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-15T21:01:09Z,,pending
 Trampcykel,trampcykel,Talera,595,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T03:13:04Z,,pending
 Tranquilillo,tranquilillo,Talera,394,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
@@ -3564,11 +3612,12 @@ Tzalwel Zen,tzalwel zen,Talera,666,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2
 Uberraschung,uberraschung,Talera,56,Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Uffe den tuffe,uffe den tuffe,Talera,282,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-16T01:59:32Z,,pending
 Ulric Kaiser,ulric kaiser,Talera,425,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
-Underbeastten,underbeastten,Talera,8,Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
+Underbeastten,underbeastten,Talera,8,Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-06T21:49:38Z,,pending
 Underssito,underssito,Talera,351,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 Upper Goodlike,upper goodlike,Talera,613,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T03:13:04Z,,pending
 User Betsi,user betsi,Talera,361,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-29T21:43:41Z,,pending
-User Black Wolf,user black wolf,Talera,831,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-05T20:24:23Z,,pending
+User Black Wolf,user black wolf,Talera,832,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-06T21:49:38Z,,pending
+User Magykzz,user magykzz,Talera,656,Elder Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 User Mystiko,user mystiko,Talera,849,Master Sorcerer,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-24T02:53:54Z,,pending
 User One,user one,Talera,607,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 User Sixseven,user sixseven,Talera,1224,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
@@ -3581,7 +3630,7 @@ Vaalerion,vaalerion,Talera,418,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-
 Vaaroo,vaaroo,Talera,576,Royal Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Vabayagaa,vabayagaa,Talera,478,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Vadk,vadk,Talera,73,Royal Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
-Vagich,vagich,Talera,1285,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Vagich,vagich,Talera,1286,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Vahlar Morgulis,vahlar morgulis,Talera,20,None,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Vaik,vaik,Talera,558,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-06T03:13:04Z,,pending
 Vaitor Bandres,vaitor bandres,Talera,123,Royal Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
@@ -3592,7 +3641,8 @@ Valhalla Navy Seal,valhalla navy seal,Talera,1249,Elder Druid,,,,,,,,,,2026-11-1
 Valiek,valiek,Talera,115,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T06:40:07Z,,pending
 Valienx,valienx,Talera,422,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-16T20:25:18Z,,pending
 Valvion dragi,valvion dragi,Talera,316,Royal Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
-Vamon Hood,vamon hood,Talera,534,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
+Vamagmaish Zundydek,vamagmaish zundydek,Talera,2,None,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Vamon Hood,vamon hood,Talera,536,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T21:49:38Z,,pending
 Vampy Girl,vampy girl,Talera,563,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T21:45:01Z,,pending
 Vanesa kof,vanesa kof,Talera,97,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-23T02:43:04Z,,pending
 Vansfeel,vansfeel,Talera,103,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
@@ -3615,7 +3665,7 @@ Vaso Patron Tym,vaso patron tym,Talera,705,Royal Paladin,,,,,,,,,,2026-11-12T22:
 Vasoo Bombiinhaa,vasoo bombiinhaa,Talera,287,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Vasto'Lorde,vasto'lorde,Talera,390,Master Sorcerer,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Vaug The Memories,vaug the memories,Talera,241,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
-Velasis,velasis,Talera,792,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-24T02:53:54Z,,pending
+Velasis,velasis,Talera,800,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T21:49:38Z,,pending
 Veldora Noo,veldora noo,Talera,674,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Velis Aigh,velis aigh,Talera,8,Monk,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Veltran,veltran,Talera,162,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-26T04:08:20Z,,pending
@@ -3643,9 +3693,10 @@ Viejo Swag,viejo swag,Talera,543,Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-1
 Viernes Trece Matanovatos,viernes trece matanovatos,Talera,510,Elder Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Vikochan,vikochan,Talera,92,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T03:13:04Z,,pending
 Villanito,villanito,Talera,292,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
-Villanoox,villanoox,Talera,320,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-21T01:28:19Z,,pending
+Villanoox,villanoox,Talera,331,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T21:49:38Z,,pending
 Villas Boas,villas boas,Talera,250,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Vincent Prey,vincent prey,Talera,128,Exalted Monk,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-26T13:51:10Z,,pending
+Vindo Sudinnia,vindo sudinnia,Talera,179,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Vino Aroc,vino aroc,Talera,173,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Vinoo Gato,vinoo gato,Talera,384,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Violenth Vicko,violenth vicko,Talera,131,Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
@@ -3663,7 +3714,7 @@ Vollu Zyn,vollu zyn,Talera,158,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,202
 Volny,volny,Talera,173,None,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Volvii,volvii,Talera,8,Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-16T01:59:32Z,,pending
 Volwa,volwa,Talera,54,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-28T21:42:46Z,,pending
-Vornaketh,vornaketh,Talera,517,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-05T20:24:23Z,,pending
+Vornaketh,vornaketh,Talera,517,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:49:38Z,,pending
 Vortexsdz,vortexsdz,Talera,122,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Vosaf,vosaf,Talera,48,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Vou Matar Adriano,vou matar adriano,Talera,61,Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
@@ -3677,7 +3728,7 @@ Waarao,waarao,Talera,53,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T2
 Wallsitas Dewar,wallsitas dewar,Talera,55,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-22T16:14:16Z,,pending
 Wallson,wallson,Talera,113,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Wallzin Economico,wallzin economico,Talera,868,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-06T03:13:04Z,,pending
-Wan,wan,Talera,833,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-29T21:43:41Z,,pending
+Wan,wan,Talera,838,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T21:49:38Z,,pending
 Waninho,waninho,Talera,21,Master Sorcerer,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Wapha Joeru,wapha joeru,Talera,957,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-26T04:08:20Z,,pending
 Wardefrad,wardefrad,Talera,397,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -3695,14 +3746,14 @@ Wayfer Chaber,wayfer chaber,Talera,128,Paladin,,,,,,,,,,2026-11-27T19:27:11Z,202
 Waylokoo,waylokoo,Talera,1083,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-04T16:56:42Z,,pending
 Wazabick,wazabick,Talera,621,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Wedh,wedh,Talera,215,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-20T01:45:50Z,,pending
-Wedu Ilu,wedu ilu,Talera,378,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-26T04:08:20Z,,pending
+Wedu Ilu,wedu ilu,Talera,379,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T21:49:38Z,,pending
 Wero Chifladox,wero chifladox,Talera,479,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-30T15:18:55Z,,pending
-Werokaizer,werokaizer,Talera,461,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-28T21:42:46Z,,pending
-Wexz,wexz,Talera,504,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
+Werokaizer,werokaizer,Talera,464,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-06T21:49:38Z,,pending
+Wexz,wexz,Talera,506,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Whanda,whanda,Talera,634,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T13:51:10Z,,pending
 Whazek,whazek,Talera,169,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Whyzerdjer,whyzerdjer,Talera,227,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-16T01:59:32Z,,pending
-Wichol Beliks,wichol beliks,Talera,905,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
+Wichol Beliks,wichol beliks,Talera,904,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-06T21:49:38Z,,pending
 Widepeepo Happy,widepeepo happy,Talera,393,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-26T22:57:57Z,,pending
 Widi,widi,Talera,70,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Wiisin Sky,wiisin sky,Talera,300,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
@@ -3719,12 +3770,12 @@ Wiss Canek,wiss canek,Talera,687,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026
 Wiwito Blue,wiwito blue,Talera,116,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Wixxen,wixxen,Talera,637,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
 Wizard Dmarola,wizard dmarola,Talera,675,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
-Wizzard Blaack,wizzard blaack,Talera,410,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T21:43:41Z,,pending
+Wizzard Blaack,wizzard blaack,Talera,412,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Wizzard of Shadonw,wizzard of shadonw,Talera,138,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Wolfang,wolfang,Talera,66,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Wolwick,wolwick,Talera,410,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
+Wolwick,wolwick,Talera,411,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 Wonka Teddy,wonka teddy,Talera,583,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
-Wooytek,wooytek,Talera,811,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-05T10:38:21Z,,pending
+Wooytek,wooytek,Talera,810,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T21:49:38Z,,pending
 Worthy Retro,worthy retro,Talera,1099,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-22T21:45:01Z,,pending
 Wrachziike Simaekzl Hozmzcha,wrachziike simaekzl hozmzcha,Talera,447,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Wrachzike Simaekzl Hozmzcha,wrachzike simaekzl hozmzcha,Talera,304,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
@@ -3790,7 +3841,7 @@ Ygualito,ygualito,Talera,892,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-
 Yhurioz,yhurioz,Talera,139,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Yo Corroburda,yo corroburda,Talera,130,Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Yober,yober,Talera,542,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
-Yogih Aevad,yogih aevad,Talera,479,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T21:43:41Z,,pending
+Yogih Aevad,yogih aevad,Talera,480,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:49:38Z,,pending
 Yogursito premmiun,yogursito premmiun,Talera,76,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-21T17:27:32Z,,pending
 Yoolo Pescosolo,yoolo pescosolo,Talera,735,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T04:08:20Z,,pending
 Yopiki,yopiki,Talera,954,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
@@ -3803,12 +3854,13 @@ Youshure,youshure,Talera,630,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-2
 Yoxng,yoxng,Talera,417,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-22T06:40:07Z,,pending
 Yufs,yufs,Talera,499,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T21:42:46Z,,pending
 Yugaxara Zeznoxade,yugaxara zeznoxade,Talera,357,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-29T21:43:41Z,,pending
-Yune Wiwina,yune wiwina,Talera,471,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
+Yuna newk,yuna newk,Talera,391,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Yune Wiwina,yune wiwina,Talera,472,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Yunkelt,yunkelt,Talera,392,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Yunyz,yunyz,Talera,480,Exalted Monk,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-23T14:32:01Z,,pending
 Yurus,yurus,Talera,90,Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-22T06:40:07Z,,pending
 Yusk daiannah,yusk daiannah,Talera,301,Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
-Yuu Ko,yuu ko,Talera,1105,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Yuu Ko,yuu ko,Talera,1106,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Yzw,yzw,Talera,312,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Zachmanb,zachmanb,Talera,314,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T20:24:23Z,,pending
 Zadyan,zadyan,Talera,91,Elite Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
@@ -3832,14 +3884,14 @@ Ze Pauladinha,ze pauladinha,Talera,81,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z
 Zeen mage,zeen mage,Talera,449,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T23:10:05Z,,pending
 Zeh da Granah,zeh da granah,Talera,241,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T20:24:23Z,,pending
 Zeliing,zeliing,Talera,62,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
-Zenimus,zenimus,Talera,388,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T03:13:04Z,,pending
+Zenimus,zenimus,Talera,389,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T03:13:04Z,,pending
 Zenin Yura,zenin yura,Talera,55,Elder Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Zenryu,zenryu,Talera,205,Exalted Monk,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-30T03:23:54Z,,pending
 Zepedamjz,zepedamjz,Talera,44,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Zeratul Dovahkiin,zeratul dovahkiin,Talera,200,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T22:57:57Z,,pending
 Zerkeerr,zerkeerr,Talera,1244,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T17:27:32Z,,pending
 Zerkzt,zerkzt,Talera,203,Royal Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
-Zesaen Noxy,zesaen noxy,Talera,1250,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
+Zesaen Noxy,zesaen noxy,Talera,1250,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Zeteric Hedus,zeteric hedus,Talera,72,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Zethran,zethran,Talera,508,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Zethran Thief,zethran thief,Talera,451,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-22T21:45:01Z,,pending
@@ -3847,7 +3899,7 @@ Zeus Aka Fortyfive,zeus aka fortyfive,Talera,107,Exalted Monk,,,,,,,,,,2026-11-2
 Zeus Navy Seal,zeus navy seal,Talera,1230,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T04:08:20Z,,pending
 Zeus of chimera,zeus of chimera,Talera,279,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-20T01:45:50Z,,pending
 Zeus Rip,zeus rip,Talera,460,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T03:13:04Z,,pending
-Zhaloed,zhaloed,Talera,608,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
+Zhaloed,zhaloed,Talera,611,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
 Zhamara'Saint,zhamara'saint,Talera,176,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T10:38:21Z,,pending
 Zidruna,zidruna,Talera,347,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-24T02:53:54Z,,pending
 Ziermaskem,ziermaskem,Talera,756,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-22T06:40:07Z,,pending
@@ -3862,7 +3914,7 @@ Zinalokoo,zinalokoo,Talera,191,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11
 Ziquinmonk,ziquinmonk,Talera,292,Exalted Monk,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-28T21:42:46Z,,pending
 Zir chester,zir chester,Talera,280,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Zir Zelada,zir zelada,Talera,201,Royal Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
-Ziro Argoon,ziro argoon,Talera,455,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-30T15:18:55Z,,pending
+Ziro Argoon,ziro argoon,Talera,459,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T21:49:38Z,,pending
 Zirom,zirom,Talera,504,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Zivy Rozina,zivy rozina,Talera,8,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Znozen Talerski,znozen talerski,Talera,8,Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -3871,7 +3923,7 @@ Zodiac Core,zodiac core,Talera,494,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2
 Zol Athennea,zol athennea,Talera,171,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
 Zondra Queen,zondra queen,Talera,66,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Zood Genta,zood genta,Talera,100,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
-Zoonosis,zoonosis,Talera,113,Royal Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
+Zoonosis,zoonosis,Talera,117,Royal Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Zopi Lote,zopi lote,Talera,164,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T01:28:19Z,,pending
 Zorathiel,zorathiel,Talera,172,Elite Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Zoro Cifer,zoro cifer,Talera,602,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -3883,7 +3935,7 @@ Zpinho-Sorcerer,zpinho-sorcerer,Talera,1135,Master Sorcerer,,,,,,,,,,2026-11-12T
 Zpli,zpli,Talera,251,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Zratx,zratx,Talera,14,Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Zri Zri Wiss,zri zri wiss,Talera,527,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
-Ztanly,ztanly,Talera,368,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-29T21:43:41Z,,pending
+Ztanly,ztanly,Talera,368,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-06T21:49:38Z,,pending
 Zthor,zthor,Talera,124,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Zuko Durazno,zuko durazno,Talera,45,Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Zuleari Doul,zuleari doul,Talera,55,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
@@ -3891,7 +3943,7 @@ Zumbeira Justera,zumbeira justera,Talera,131,Elite Knight,,,,,,,,,,2026-11-21T17
 Zuna Malip,zuna malip,Talera,8,Sorcerer,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Zuneco,zuneco,Talera,80,Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-16T01:59:32Z,,pending
 Zuriell,zuriell,Talera,691,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-26T04:08:20Z,,pending
-Zutantios,zutantios,Talera,47,Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-06T03:13:04Z,,pending
+Zutantios,zutantios,Talera,48,Master Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-06T03:13:04Z,,pending
 Zyanis,zyanis,Talera,201,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-19T18:59:45Z,,pending
 Zygfryda,zygfryda,Talera,301,Sorcerer,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Zynn Favela,zynn favela,Talera,293,Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
