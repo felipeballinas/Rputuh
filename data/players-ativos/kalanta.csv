@@ -1,7 +1,7 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Aachi,aachi,Kalanta,243,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Aadio,aadio,Kalanta,100,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
-Aaeeab,aaeeab,Kalanta,612,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Aaeeab,aaeeab,Kalanta,612,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Aarriiaasss,aarriiaasss,Kalanta,144,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Abaloos,abaloos,Kalanta,159,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Abrakadabruh,abrakadabruh,Kalanta,831,Master Sorcerer,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-05T10:38:21Z,,pending
@@ -26,7 +26,7 @@ Aler Dhanth,aler dhanth,Kalanta,8,Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-
 Alex Oldtrip,alex oldtrip,Kalanta,654,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-05T20:24:23Z,,pending
 Alia Poug,alia poug,Kalanta,14,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-25T00:39:13Z,,pending
 Alllkomat,alllkomat,Kalanta,229,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
-Allven,allven,Kalanta,923,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
+Allven,allven,Kalanta,924,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 Almighty Thorgner,almighty thorgner,Kalanta,584,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Alsaino Anjoharini,alsaino anjoharini,Kalanta,15,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-22T21:45:01Z,,pending
 Altannn,altannn,Kalanta,58,Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-29T21:43:41Z,,pending
@@ -93,14 +93,14 @@ Aviatoris,aviatoris,Kalanta,621,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026
 Avioded,avioded,Kalanta,120,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Avius Elite,avius elite,Kalanta,1014,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-05T20:24:23Z,,pending
 Avius Junior,avius junior,Kalanta,431,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-28T21:42:46Z,,pending
-Avooo,avooo,Kalanta,1537,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
+Avooo,avooo,Kalanta,1541,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Axequter,axequter,Kalanta,325,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-29T21:43:41Z,,pending
 Ayaam Monk Wielki,ayaam monk wielki,Kalanta,17,Monk,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Aydo Matem,aydo matem,Kalanta,8,Monk,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Ayeeeeee,ayeeeeee,Kalanta,248,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-21T09:43:17Z,,pending
 Ayos Tayn,ayos tayn,Kalanta,81,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-30T15:18:55Z,,pending
 Azaleq,azaleq,Kalanta,397,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Azrael Cupil,azrael cupil,Kalanta,71,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
+Azrael Cupil,azrael cupil,Kalanta,75,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Babarast,babarast,Kalanta,74,Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-21T01:28:19Z,,pending
 Badaskan the Nevian,badaskan the nevian,Kalanta,373,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T21:43:41Z,,pending
 Baia Malkai,baia malkai,Kalanta,945,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-30T15:18:55Z,,pending
@@ -117,6 +117,7 @@ Baxton nie chciol,baxton nie chciol,Kalanta,147,Elite Knight,,,,,,,,,,2026-11-17
 Bazar za tydzien,bazar za tydzien,Kalanta,488,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-05T20:24:23Z,,pending
 Beezern,beezern,Kalanta,196,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
 Belliec,belliec,Kalanta,8,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
+Belugacci,belugacci,Kalanta,835,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Ben the Druid,ben the druid,Kalanta,105,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-25T21:38:49Z,,pending
 Benny Monkman,benny monkman,Kalanta,325,Exalted Monk,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Bernadino,bernadino,Kalanta,816,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T17:27:32Z,,pending
@@ -134,7 +135,7 @@ Birds Cant Fly,birds cant fly,Kalanta,486,Elite Knight,,,,,,,,,,2026-11-11T18:41
 Biskaa,biskaa,Kalanta,895,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T21:43:41Z,,pending
 Biskey,biskey,Kalanta,1101,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T10:38:21Z,,pending
 Black Umbra,black umbra,Kalanta,132,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T14:32:01Z,,pending
-Blackvein Druid,blackvein druid,Kalanta,220,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T10:38:21Z,,pending
+Blackvein Druid,blackvein druid,Kalanta,225,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
 Blood Jaw,blood jaw,Kalanta,784,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-28T12:56:27Z,,pending
 Blue Potion,blue potion,Kalanta,141,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-30T15:18:55Z,,pending
 Bluski,bluski,Kalanta,53,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
@@ -145,7 +146,7 @@ Bobinsonowiec,bobinsonowiec,Kalanta,225,Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2
 Bodo Bierschiss,bodo bierschiss,Kalanta,139,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-20T18:35:38Z,,pending
 Bolcuje Uchem,bolcuje uchem,Kalanta,32,Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Bolesne Piety,bolesne piety,Kalanta,440,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-22T06:40:07Z,,pending
-Bom Bon,bom bon,Kalanta,715,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-21T17:27:32Z,,pending
+Bom Bon,bom bon,Kalanta,717,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T03:13:04Z,,pending
 Bongobingo,bongobingo,Kalanta,69,Master Sorcerer,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Boni Inwestor,boni inwestor,Kalanta,1034,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-27T19:27:11Z,,pending
 Boogschutter Kees,boogschutter kees,Kalanta,356,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
@@ -240,6 +241,7 @@ Dajic Skas,dajic skas,Kalanta,8,Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-05
 Dalibaba,dalibaba,Kalanta,216,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Damaryn,damaryn,Kalanta,1061,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
 Danashi,danashi,Kalanta,914,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-05T10:38:21Z,,pending
+Dand Drak,dand drak,Kalanta,24,Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Danger bob,danger bob,Kalanta,645,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-05T20:24:23Z,,pending
 Dangerous Daveee,dangerous daveee,Kalanta,582,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Danisite,danisite,Kalanta,175,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
@@ -295,7 +297,7 @@ Don Triceps,don triceps,Kalanta,20,Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-
 Donkey Paws,donkey paws,Kalanta,1204,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
 Doomslinger,doomslinger,Kalanta,1218,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T04:08:20Z,,pending
 Dooriano,dooriano,Kalanta,944,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
-Doriloko Con Salsa,doriloko con salsa,Kalanta,830,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-30T03:23:54Z,,pending
+Doriloko Con Salsa,doriloko con salsa,Kalanta,830,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-06T03:13:04Z,,pending
 Dovekielele,dovekielele,Kalanta,1054,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Druid Druciany,druid druciany,Kalanta,259,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-24T14:49:26Z,,pending
 Druid na Maxa,druid na maxa,Kalanta,61,Druid,,,,,,,,,,2026-11-23T14:32:01Z,2026-12-04T16:56:42Z,,pending
@@ -305,7 +307,7 @@ Dunder Jalle,dunder jalle,Kalanta,45,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z
 Duryllet,duryllet,Kalanta,37,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-21T09:43:17Z,,pending
 Dutch Soulknight,dutch soulknight,Kalanta,521,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-30T15:18:55Z,,pending
 Dutchh Druid,dutchh druid,Kalanta,429,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
-Duy Mig,duy mig,Kalanta,50,Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-30T15:18:55Z,,pending
+Duy Mig,duy mig,Kalanta,56,Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-06T03:13:04Z,,pending
 Dyskola,dyskola,Kalanta,632,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-21T09:43:17Z,,pending
 Dzej Dzej Torpeda,dzej dzej torpeda,Kalanta,241,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Dzejas,dzejas,Kalanta,728,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-30T15:18:55Z,,pending
@@ -373,7 +375,7 @@ Falkon,falkon,Kalanta,203,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-14
 Fantasma Deadshot,fantasma deadshot,Kalanta,176,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-25T11:13:45Z,,pending
 Farsan Micke,farsan micke,Kalanta,113,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Farzan Gigachad,farzan gigachad,Kalanta,477,Elder Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-29T13:17:49Z,,pending
-Fazaxd,fazaxd,Kalanta,315,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Fazaxd,fazaxd,Kalanta,315,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Feetman,feetman,Kalanta,258,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Fego,fego,Kalanta,521,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-17T23:29:35Z,,pending
 Fegus Levi,fegus levi,Kalanta,213,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T17:27:32Z,,pending
@@ -390,7 +392,7 @@ Fistrz Mistingu,fistrz mistingu,Kalanta,130,Exalted Monk,,,,,,,,,,2026-11-14T22:
 Fllafy,fllafy,Kalanta,333,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-30T15:18:55Z,,pending
 Flyde,flyde,Kalanta,323,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-04T16:56:42Z,,pending
 Flyna Gane,flyna gane,Kalanta,32,Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
-Flypzz,flypzz,Kalanta,770,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Flypzz,flypzz,Kalanta,770,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Flypzzzz,flypzzzz,Kalanta,284,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Forced Miecz,forced miecz,Kalanta,21,Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Fork Sake,fork sake,Kalanta,203,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T21:42:46Z,,pending
@@ -435,7 +437,7 @@ Gosp ek,gosp ek,Kalanta,532,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-1
 Gotyckagotka Lilith Alicja,gotyckagotka lilith alicja,Kalanta,391,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
 Gracjanna Roztocka,gracjanna roztocka,Kalanta,290,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-29T13:17:49Z,,pending
 Grande Maczuga,grande maczuga,Kalanta,165,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
-Great Pixel,great pixel,Kalanta,614,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Great Pixel,great pixel,Kalanta,614,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Gregor na Zephyrze,gregor na zephyrze,Kalanta,136,Elder Druid,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Grejson,grejson,Kalanta,813,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-22T21:45:01Z,,pending
 Grek Ko,grek ko,Kalanta,871,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-23T02:43:04Z,,pending
@@ -467,7 +469,7 @@ Helsinska Ewaporacja,helsinska ewaporacja,Kalanta,574,Exalted Monk,,,,,,,,,,2026
 Henry Tenebriz,henry tenebriz,Kalanta,100,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Herr Dante,herr dante,Kalanta,201,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-23T02:43:04Z,,pending
 Herr Moritz,herr moritz,Kalanta,1005,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
-Hex Appeal,hex appeal,Kalanta,401,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-24T02:53:54Z,,pending
+Hex Appeal,hex appeal,Kalanta,434,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
 Himher Theythem,himher theythem,Kalanta,172,Master Sorcerer,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Hinjoo,hinjoo,Kalanta,264,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-15T15:38:52Z,,pending
 Hippy Soul,hippy soul,Kalanta,117,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
@@ -492,14 +494,14 @@ Iqor,iqor,Kalanta,758,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24
 Iritevix,iritevix,Kalanta,33,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-18T07:20:56Z,,pending
 Irrahia,irrahia,Kalanta,156,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-29T13:17:49Z,,pending
 Iscarloot,iscarloot,Kalanta,897,Master Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-30T15:18:55Z,,pending
-Ishvara Devine,ishvara devine,Kalanta,575,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-05T20:24:23Z,,pending
+Ishvara Devine,ishvara devine,Kalanta,575,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-06T03:13:04Z,,pending
 Iskir Theria,iskir theria,Kalanta,312,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-25T11:13:45Z,,pending
 Isobario,isobario,Kalanta,67,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-28T21:42:46Z,,pending
 It As,it as,Kalanta,890,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Itz Abys,itz abys,Kalanta,853,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-30T15:18:55Z,,pending
 Itz Fristorm,itz fristorm,Kalanta,1256,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Itz Killah Priest,itz killah priest,Kalanta,523,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T13:51:10Z,,pending
-Itz Morra,itz morra,Kalanta,927,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-04T16:56:42Z,,pending
+Itz Morra,itz morra,Kalanta,927,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T03:13:04Z,,pending
 Ja Patryk Druid,ja patryk druid,Kalanta,1288,Elder Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-05T20:24:23Z,,pending
 Jack Palasa,jack palasa,Kalanta,1086,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-12T01:33:23Z,,pending
 Jacksd,jacksd,Kalanta,399,Master Sorcerer,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-29T21:43:41Z,,pending
@@ -537,7 +539,7 @@ Kael Montbencto,kael montbencto,Kalanta,295,Exalted Monk,,,,,,,,,,2026-11-12T22:
 Kaensa ejk,kaensa ejk,Kalanta,30,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Kainzz Ek,kainzz ek,Kalanta,439,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Kaka Rambo,kaka rambo,Kalanta,48,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
-Kakmil,kakmil,Kalanta,552,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
+Kakmil,kakmil,Kalanta,552,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Kalanstines,kalanstines,Kalanta,56,Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-23T14:32:01Z,,pending
 Kalantamento Humano,kalantamento humano,Kalanta,8,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Kalantinha,kalantinha,Kalanta,161,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
@@ -565,7 +567,7 @@ Karlach Cliffgate,karlach cliffgate,Kalanta,320,Elite Knight,,,,,,,,,,2026-11-20
 Kashriuus Daroc,kashriuus daroc,Kalanta,330,Royal Paladin,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Kasztan Dubaju,kasztan dubaju,Kalanta,556,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Katikkss,katikkss,Kalanta,1086,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
-Katix Paladyn,katix paladyn,Kalanta,617,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-04T16:56:42Z,,pending
+Katix Paladyn,katix paladyn,Kalanta,618,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T03:13:04Z,,pending
 Kayl,kayl,Kalanta,439,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Kaz Kalanta,kaz kalanta,Kalanta,9,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Kaz Wadira,kaz wadira,Kalanta,8,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -588,7 +590,7 @@ Killa Luis,killa luis,Kalanta,112,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,20
 Kim Czii,kim czii,Kalanta,1238,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Kinda No Hand,kinda no hand,Kalanta,7,Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 King Astrinek,king astrinek,Kalanta,655,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
-King Olaaf,king olaaf,Kalanta,631,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-04T16:56:42Z,,pending
+King Olaaf,king olaaf,Kalanta,631,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-06T03:13:04Z,,pending
 King Toad,king toad,Kalanta,436,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-21T17:27:32Z,,pending
 Kingbreezy,kingbreezy,Kalanta,549,Royal Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Kinshikii,kinshikii,Kalanta,754,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
@@ -637,7 +639,7 @@ Kwisatz Muad Dib,kwisatz muad dib,Kalanta,536,Royal Paladin,,,,,,,,,,2026-11-19T
 Kyan Palwroty,kyan palwroty,Kalanta,126,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Kykam Yage,kykam yage,Kalanta,37,Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-26T22:57:57Z,,pending
 Kylian Dctator,kylian dctator,Kalanta,296,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
-Kysu Druid,kysu druid,Kalanta,612,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
+Kysu Druid,kysu druid,Kalanta,612,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 La Kogzita,la kogzita,Kalanta,1443,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T10:38:21Z,,pending
 Lady Galka,lady galka,Kalanta,43,Exalted Monk,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-23T02:43:04Z,,pending
 Lady Kerria,lady kerria,Kalanta,202,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
@@ -676,10 +678,11 @@ Lord Exorius,lord exorius,Kalanta,242,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z
 Lord Ghuul Zildruhaar,lord ghuul zildruhaar,Kalanta,121,Master Sorcerer,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Lord Hawkins,lord hawkins,Kalanta,658,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-23T02:43:04Z,,pending
 Lord Lingongrova,lord lingongrova,Kalanta,340,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Lord Tadeo,lord tadeo,Kalanta,742,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-05T10:38:21Z,,pending
+Lord Tadeo,lord tadeo,Kalanta,742,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-06T03:13:04Z,,pending
 Lord Vimpie,lord vimpie,Kalanta,741,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-23T14:32:01Z,,pending
 Lord Volgaar Zildruhaar,lord volgaar zildruhaar,Kalanta,412,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-21T09:43:17Z,,pending
 Lord Woz,lord woz,Kalanta,144,Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
+Loth Calippear,loth calippear,Kalanta,11,Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Loth Sazura,loth sazura,Kalanta,8,Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Lotus Lia,lotus lia,Kalanta,891,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Low Sugar,low sugar,Kalanta,413,Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
@@ -731,7 +734,7 @@ Mastah Heszu,mastah heszu,Kalanta,1230,Royal Paladin,,,,,,,,,,2026-11-11T18:41:3
 Mastermagito,mastermagito,Kalanta,478,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Masteroshii,masteroshii,Kalanta,344,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Mastre,mastre,Kalanta,95,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-22T16:14:16Z,,pending
-Matched Filter,matched filter,Kalanta,988,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-22T16:14:16Z,,pending
+Matched Filter,matched filter,Kalanta,990,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
 Mateusz Dragon Wataha,mateusz dragon wataha,Kalanta,283,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-04T16:56:42Z,,pending
 Matheos,matheos,Kalanta,285,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Matte Gigachad,matte gigachad,Kalanta,512,Master Sorcerer,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
@@ -762,7 +765,7 @@ Mierny Zadymiarz,mierny zadymiarz,Kalanta,458,Elite Knight,,,,,,,,,,2026-11-11T1
 Mihajokalu,mihajokalu,Kalanta,136,Elite Knight,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-29T13:17:49Z,,pending
 Mikeal,mikeal,Kalanta,12,Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-28T21:42:46Z,,pending
 Milexu,milexu,Kalanta,1011,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
-Milten Paladin,milten paladin,Kalanta,277,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-30T15:18:55Z,,pending
+Milten Paladin,milten paladin,Kalanta,289,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T03:13:04Z,,pending
 Miluu Zephyra,miluu zephyra,Kalanta,343,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-20T18:35:38Z,,pending
 Mimojo,mimojo,Kalanta,90,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Mimushek,mimushek,Kalanta,712,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-22T06:40:07Z,,pending
@@ -772,7 +775,7 @@ Miro king,miro king,Kalanta,8,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15
 Miss Decorator,miss decorator,Kalanta,674,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Miss Ingrid,miss ingrid,Kalanta,116,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-15T15:38:52Z,,pending
 Mister Cytrus,mister cytrus,Kalanta,165,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
-Mister Two Bonclay,mister two bonclay,Kalanta,521,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-21T01:28:19Z,,pending
+Mister Two Bonclay,mister two bonclay,Kalanta,526,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
 Mithus Reizin,mithus reizin,Kalanta,178,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-05T20:24:23Z,,pending
 Mlody Pet Ems,mlody pet ems,Kalanta,27,Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Mnemose,mnemose,Kalanta,406,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T16:14:16Z,,pending
@@ -791,12 +794,12 @@ Monkinirio,monkinirio,Kalanta,239,Exalted Monk,,,,,,,,,,2026-11-19T00:19:21Z,202
 Monkinowski,monkinowski,Kalanta,628,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-23T02:43:04Z,,pending
 Monkomox,monkomox,Kalanta,82,Exalted Monk,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-22T16:14:16Z,,pending
 Monksa,monksa,Kalanta,915,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T10:38:21Z,,pending
-Monkzudo,monkzudo,Kalanta,436,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Monkzudo,monkzudo,Kalanta,437,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Montgomery Kurns,montgomery kurns,Kalanta,156,Master Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Mony Soul,mony soul,Kalanta,134,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Moocny Gaz,moocny gaz,Kalanta,1909,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Moon Kert,moon kert,Kalanta,54,Royal Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-05T10:38:21Z,,pending
-Moonkine,moonkine,Kalanta,43,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-21T23:10:05Z,,pending
+Moonkine,moonkine,Kalanta,66,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-06T03:13:04Z,,pending
 Moonstone enjoyer,moonstone enjoyer,Kalanta,481,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T21:45:01Z,,pending
 Moriarty Profesor,moriarty profesor,Kalanta,1112,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-30T15:18:55Z,,pending
 Morrago,morrago,Kalanta,661,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-29T13:17:49Z,,pending
@@ -838,10 +841,10 @@ Nikan Sard,nikan sard,Kalanta,14,Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-2
 Nitrouse,nitrouse,Kalanta,104,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Niu Sia,niu sia,Kalanta,747,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-05T10:38:21Z,,pending
 Niuchacz,niuchacz,Kalanta,523,Elder Druid,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
-No Justice,no justice,Kalanta,437,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T21:43:41Z,,pending
+No Justice,no justice,Kalanta,440,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 No priimalrottenb phosporus,no priimalrottenb phosporus,Kalanta,1084,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 No Soul Today,no soul today,Kalanta,286,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
-Nobody Amenadier,nobody amenadier,Kalanta,550,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-04T16:56:42Z,,pending
+Nobody Amenadier,nobody amenadier,Kalanta,552,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T03:13:04Z,,pending
 Noctis Vale,noctis vale,Kalanta,541,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
 Nosw Norb,nosw norb,Kalanta,808,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-26T22:57:57Z,,pending
 Notex,notex,Kalanta,314,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-28T12:56:27Z,,pending
@@ -867,7 +870,7 @@ On Spy,on spy,Kalanta,45,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T1
 Ona Doszla Tutaj,ona doszla tutaj,Kalanta,171,Royal Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Onlly you,onlly you,Kalanta,1272,Royal Paladin,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-05T20:24:23Z,,pending
 Only Monk,only monk,Kalanta,460,Exalted Monk,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-30T15:18:55Z,,pending
-Opcopulus,opcopulus,Kalanta,117,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-05T10:38:21Z,,pending
+Opcopulus,opcopulus,Kalanta,118,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T03:13:04Z,,pending
 Opus fablujacy,opus fablujacy,Kalanta,80,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-23T02:43:04Z,,pending
 Oria Larilin,oria larilin,Kalanta,106,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-05T20:24:23Z,,pending
 Ormek Vadira,ormek vadira,Kalanta,420,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-29T21:43:41Z,,pending
@@ -935,6 +938,7 @@ Pozytywex,pozytywex,Kalanta,318,Royal Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026
 Praktyczny Praktykant,praktyczny praktykant,Kalanta,251,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Praktykant Monka,praktykant monka,Kalanta,562,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Pringle Sen,pringle sen,Kalanta,121,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
+Private Peepo,private peepo,Kalanta,158,Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Pro Profa,pro profa,Kalanta,367,Elder Druid,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Pron Orphor,pron orphor,Kalanta,30,Exalted Monk,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Proul,proul,Kalanta,330,Royal Paladin,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
@@ -968,23 +972,24 @@ Rawvr,rawvr,Kalanta,960,Master Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-05
 Re Tavo,re tavo,Kalanta,1296,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-05T10:38:21Z,,pending
 Reaper Ek,reaper ek,Kalanta,654,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Regatten,regatten,Kalanta,300,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-29T21:43:41Z,,pending
-Ren Ji,ren ji,Kalanta,212,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-05T20:24:23Z,,pending
+Ren Ji,ren ji,Kalanta,212,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-06T03:13:04Z,,pending
 Retro Pulse,retro pulse,Kalanta,111,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
 Revilex,revilex,Kalanta,854,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-29T13:17:49Z,,pending
 Rewd Soul,rewd soul,Kalanta,393,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-29T13:17:49Z,,pending
 Rhaevyn,rhaevyn,Kalanta,87,Knight,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Rhamth,rhamth,Kalanta,34,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-12T01:33:23Z,,pending
 Rherel,rherel,Kalanta,174,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T17:27:32Z,,pending
-Rico Rozrabiaka,rico rozrabiaka,Kalanta,1162,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
+Rico Rozrabiaka,rico rozrabiaka,Kalanta,1162,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Riddaren Marcus,riddaren marcus,Kalanta,661,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T10:38:21Z,,pending
 Riker Saint,riker saint,Kalanta,742,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-25T00:39:13Z,,pending
 Rocket Bolts,rocket bolts,Kalanta,836,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-05T20:24:23Z,,pending
+Rogal Paladin,rogal paladin,Kalanta,390,Royal Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Rogal Waleczny,rogal waleczny,Kalanta,1588,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Roger Yoyeky,roger yoyeky,Kalanta,692,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
 Rokuto,rokuto,Kalanta,124,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-22T16:14:16Z,,pending
 Ronye Zeco,ronye zeco,Kalanta,9,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Rook Bowl,rook bowl,Kalanta,40,None,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T20:24:23Z,,pending
-Roperzh,roperzh,Kalanta,723,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-05T20:24:23Z,,pending
+Roperzh,roperzh,Kalanta,723,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T03:13:04Z,,pending
 Roppo,roppo,Kalanta,500,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Rostio,rostio,Kalanta,282,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-20T09:58:14Z,,pending
 Royal Dubis,royal dubis,Kalanta,400,Royal Paladin,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-23T14:32:01Z,,pending
@@ -1016,12 +1021,13 @@ Sarionia Salyne,sarionia salyne,Kalanta,22,Knight,,,,,,,,,,2026-11-26T22:57:57Z,
 Saro Khel,saro khel,Kalanta,18,Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Saskiah,saskiah,Kalanta,562,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-29T13:17:49Z,,pending
 Sath Dous,sath dous,Kalanta,381,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
-Screamsiak,screamsiak,Kalanta,1025,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-05T20:24:23Z,,pending
+Screamsiak,screamsiak,Kalanta,1025,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-06T03:13:04Z,,pending
 Sebatron,sebatron,Kalanta,723,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T09:43:17Z,,pending
 Sedzia Dreed,sedzia dreed,Kalanta,254,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Seeway,seeway,Kalanta,403,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T10:38:21Z,,pending
 Selius Mahila,selius mahila,Kalanta,35,Monk,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-05T20:24:23Z,,pending
 Senhorio de Carlin,senhorio de carlin,Kalanta,76,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-24T14:49:26Z,,pending
+Sepia Zeliu,sepia zeliu,Kalanta,353,Exalted Monk,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 September Mike,september mike,Kalanta,181,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-19T18:59:45Z,,pending
 Serene Potato,serene potato,Kalanta,858,Exalted Monk,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-05T20:24:23Z,,pending
 Settin,settin,Kalanta,8,Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
@@ -1094,7 +1100,7 @@ Some Lovec,some lovec,Kalanta,199,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,20
 Sonia Szabelka,sonia szabelka,Kalanta,579,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-29T21:43:41Z,,pending
 Sonny Coorleone,sonny coorleone,Kalanta,198,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-21T09:43:17Z,,pending
 Sortherer,sortherer,Kalanta,376,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-05T10:38:21Z,,pending
-Soul Aegis,soul aegis,Kalanta,310,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-05T10:38:21Z,,pending
+Soul Aegis,soul aegis,Kalanta,310,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T03:13:04Z,,pending
 Soul Ambulance,soul ambulance,Kalanta,364,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Soul bee,soul bee,Kalanta,93,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Soul Bloom,soul bloom,Kalanta,427,Master Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-23T02:43:04Z,,pending
@@ -1173,7 +1179,7 @@ Tetlion,tetlion,Kalanta,1197,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-
 Thanes Irovao,thanes irovao,Kalanta,33,Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 That Sorcerer,that sorcerer,Kalanta,8,Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 The Dragon Shatterer,the dragon shatterer,Kalanta,16,Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
-The heavyweight champion,the heavyweight champion,Kalanta,19,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
+The heavyweight champion,the heavyweight champion,Kalanta,19,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-06T03:13:04Z,,pending
 The Ironblaze,the ironblaze,Kalanta,50,Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 The Ironhand,the ironhand,Kalanta,52,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 The Ironshot,the ironshot,Kalanta,50,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
@@ -1187,6 +1193,7 @@ Thinlight,thinlight,Kalanta,56,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-
 Thinshot,thinshot,Kalanta,319,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-05T20:24:23Z,,pending
 Thor Arctus,thor arctus,Kalanta,25,Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Thor Volios,thor volios,Kalanta,176,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-20T09:58:14Z,,pending
+Thordoli Cameda,thordoli cameda,Kalanta,16,Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Thorussauro Rex,thorussauro rex,Kalanta,615,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-29T21:43:41Z,,pending
 Thunor Thunderbolt,thunor thunderbolt,Kalanta,216,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-20T18:35:38Z,,pending
 Thur Bawokas,thur bawokas,Kalanta,188,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
@@ -1195,14 +1202,14 @@ Tian Jigo,tian jigo,Kalanta,196,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026
 Timebound Soul,timebound soul,Kalanta,304,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T21:42:46Z,,pending
 Timez Archer,timez archer,Kalanta,111,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-22T21:45:01Z,,pending
 Timez Monk,timez monk,Kalanta,147,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-23T02:43:04Z,,pending
-Tipsy Kidda,tipsy kidda,Kalanta,571,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-05T20:24:23Z,,pending
+Tipsy Kidda,tipsy kidda,Kalanta,572,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T03:13:04Z,,pending
 Tiptop Uno,tiptop uno,Kalanta,118,Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Tipyxzz,tipyxzz,Kalanta,739,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Titanical Sword,titanical sword,Kalanta,499,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Tomasz Grozny,tomasz grozny,Kalanta,946,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-23T02:43:04Z,,pending
 Tonii Vempire,tonii vempire,Kalanta,310,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T13:17:49Z,,pending
 Tonttu Soul,tonttu soul,Kalanta,122,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
-Torus Deriaheif,torus deriaheif,Kalanta,191,Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-05T20:24:23Z,,pending
+Torus Deriaheif,torus deriaheif,Kalanta,191,Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T03:13:04Z,,pending
 Toxic Leo,toxic leo,Kalanta,746,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-23T02:43:04Z,,pending
 Toxic Samu,toxic samu,Kalanta,1403,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Trazoth,trazoth,Kalanta,905,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
@@ -1221,7 +1228,7 @@ Uhne bo wybuchne,uhne bo wybuchne,Kalanta,1030,Master Sorcerer,,,,,,,,,,2026-11-
 Ulanbolon,ulanbolon,Kalanta,181,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Ulane Zwiesze,ulane zwiesze,Kalanta,290,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Ulany Wieprz,ulany wieprz,Kalanta,26,Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
-Umbigo do Tanos,umbigo do tanos,Kalanta,29,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
+Umbigo do Tanos,umbigo do tanos,Kalanta,38,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T03:13:04Z,,pending
 Urdoron Froq,urdoron froq,Kalanta,481,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Utheero,utheero,Kalanta,1575,Elder Druid,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Va Dos,va dos,Kalanta,126,Master Sorcerer,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-05T20:24:23Z,,pending
@@ -1245,7 +1252,7 @@ Venoaibit,venoaibit,Kalanta,143,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,20
 Venussa,venussa,Kalanta,267,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-04T16:56:42Z,,pending
 Veronica Angeli,veronica angeli,Kalanta,179,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
 Vespheris,vespheris,Kalanta,383,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
-Vexkor,vexkor,Kalanta,883,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
+Vexkor,vexkor,Kalanta,883,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-06T03:13:04Z,,pending
 Vicerko,vicerko,Kalanta,625,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
 Vika Rivux,vika rivux,Kalanta,87,Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-23T14:32:01Z,,pending
 Villino,villino,Kalanta,195,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-17T15:55:55Z,,pending
@@ -1278,7 +1285,7 @@ Wezuwioo,wezuwioo,Kalanta,70,Elite Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-
 Whisper of Devil,whisper of devil,Kalanta,600,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T21:38:49Z,,pending
 Whisper Queen,whisper queen,Kalanta,109,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 White Vyking,white vyking,Kalanta,532,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-05T20:24:23Z,,pending
-Wiadrhinio,wiadrhinio,Kalanta,1133,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Wiadrhinio,wiadrhinio,Kalanta,1133,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Wiecznie Bez Kasy,wiecznie bez kasy,Kalanta,1173,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
 Wiedmolol bul,wiedmolol bul,Kalanta,47,Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-23T14:32:01Z,,pending
 Wielka Zla Mysz,wielka zla mysz,Kalanta,422,Exalted Monk,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
@@ -1301,7 +1308,7 @@ Wuja Cie Pobuja,wuja cie pobuja,Kalanta,681,Master Sorcerer,,,,,,,,,,2026-12-05T
 Wuja Daron,wuja daron,Kalanta,256,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-24T02:53:54Z,,pending
 Wuja Pawelek,wuja pawelek,Kalanta,250,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T14:32:01Z,,pending
 Wulled,wulled,Kalanta,356,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T01:28:19Z,,pending
-Wyian Aque,wyian aque,Kalanta,42,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Wyian Aque,wyian aque,Kalanta,43,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Wylis Woodfoot,wylis woodfoot,Kalanta,125,Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Xampero,xampero,Kalanta,10,Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-30T03:23:54Z,,pending
 Xareex,xareex,Kalanta,709,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T10:38:21Z,,pending
@@ -1344,7 +1351,7 @@ Zephyryjczyk,zephyryjczyk,Kalanta,741,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17
 Zepyza,zepyza,Kalanta,130,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Zerghul,zerghul,Kalanta,799,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Zero Rutikotho,zero rutikotho,Kalanta,8,Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-23T14:32:01Z,,pending
-Zgreeed,zgreeed,Kalanta,607,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T10:38:21Z,,pending
+Zgreeed,zgreeed,Kalanta,608,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T03:13:04Z,,pending
 Zinbrek,zinbrek,Kalanta,439,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Ziwyn Napo,ziwyn napo,Kalanta,46,Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Zizulek,zizulek,Kalanta,8,None,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
