@@ -1,7 +1,7 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Acrysto,acrysto,Epoca,555,Master Sorcerer,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Adok Raka,adok raka,Epoca,354,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-28T12:56:27Z,,pending
-Ador Jansh,ador jansh,Epoca,360,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-27T19:27:11Z,,pending
+Ador Jansh,ador jansh,Epoca,362,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Afex Twin,afex twin,Epoca,9,Monk,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Again Fifi,again fifi,Epoca,884,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-05T20:24:23Z,,pending
 Ai Tri,ai tri,Epoca,436,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-06T21:49:38Z,,pending
@@ -34,8 +34,8 @@ Ayok Suneco,ayok suneco,Epoca,8,Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T
 Aziro,aziro,Epoca,730,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-21T17:27:32Z,,pending
 Baardhaar,baardhaar,Epoca,94,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Babi,babi,Epoca,893,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-05T10:38:21Z,,pending
-Babis,babis,Epoca,1525,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
-Backwardhat Goldchain,backwardhat goldchain,Epoca,544,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T12:56:27Z,,pending
+Babis,babis,Epoca,1525,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
+Backwardhat Goldchain,backwardhat goldchain,Epoca,558,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Banderamona,banderamona,Epoca,125,Master Sorcerer,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Barbarzynski Rycerz,barbarzynski rycerz,Epoca,179,Elite Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Bartek Gosc,bartek gosc,Epoca,56,Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-04T16:56:42Z,,pending
@@ -50,7 +50,7 @@ Billy Bludgeon,billy bludgeon,Epoca,371,Elite Knight,,,,,,,,,,2026-11-15T21:01:0
 Biznes Pewna Strzala,biznes pewna strzala,Epoca,130,Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
 Black Gyros,black gyros,Epoca,745,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-29T13:17:49Z,,pending
 Black Kebab,black kebab,Epoca,1145,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-25T21:38:49Z,,pending
-Blot Geos,blot geos,Epoca,744,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
+Blot Geos,blot geos,Epoca,752,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Blurelle,blurelle,Epoca,744,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-07T03:25:09Z,,pending
 Bob Topzera,bob topzera,Epoca,40,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Bombelito Bomb,bombelito bomb,Epoca,528,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
@@ -69,6 +69,7 @@ Burlz Deathstorm,burlz deathstorm,Epoca,443,Master Sorcerer,,,,,,,,,,2026-11-17T
 Burzliwy Lord,burzliwy lord,Epoca,278,Elite Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Bushido Van Damme,bushido van damme,Epoca,124,Master Sorcerer,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Buszumen,buszumen,Epoca,134,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
+Cajren,cajren,Epoca,433,Elder Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Carlos Balboa,carlos balboa,Epoca,134,Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-24T14:49:26Z,,pending
 Caymar,caymar,Epoca,527,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Ceeezar,ceeezar,Epoca,160,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
@@ -81,15 +82,15 @@ Chusx,chusx,Epoca,9,Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pe
 Cinderella Fury,cinderella fury,Epoca,208,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-16T20:25:18Z,,pending
 Cny,cny,Epoca,70,Master Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-25T21:38:49Z,,pending
 Codeye,codeye,Epoca,965,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-23T14:32:01Z,,pending
-Cona Talkarobi,cona talkarobi,Epoca,74,Master Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-06T13:23:28Z,,pending
+Cona Talkarobi,cona talkarobi,Epoca,81,Master Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-08T18:12:42Z,,pending
 Corner,corner,Epoca,261,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Cosimir Drez,cosimir drez,Epoca,9,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:49:38Z,,pending
 Creavite,creavite,Epoca,563,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
 Cromal Zogorem,cromal zogorem,Epoca,62,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-20T09:58:14Z,,pending
 Crosseyed Raccoon,crosseyed raccoon,Epoca,182,Exalted Monk,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-04T16:56:42Z,,pending
 Crosstown Rebel,crosstown rebel,Epoca,351,Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
-Cubaatelas,cubaatelas,Epoca,530,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
-Curitibaiano,curitibaiano,Epoca,1016,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-06T21:49:38Z,,pending
+Cubaatelas,cubaatelas,Epoca,532,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-08T18:12:42Z,,pending
+Curitibaiano,curitibaiano,Epoca,1017,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-08T18:12:42Z,,pending
 Czo pek,czo pek,Epoca,149,Master Sorcerer,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Daltonex,daltonex,Epoca,375,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-05T20:24:23Z,,pending
 Damem Eveno,damem eveno,Epoca,12,Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-26T13:51:10Z,,pending
@@ -98,11 +99,11 @@ Damian Sorcc,damian sorcc,Epoca,21,Sorcerer,,,,,,,,,,2026-11-30T15:18:55Z,2026-1
 Damp jens,damp jens,Epoca,696,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-20T18:35:38Z,,pending
 Darius Fain,darius fain,Epoca,145,Master Sorcerer,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Dark Pirates,dark pirates,Epoca,73,Exalted Monk,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
-Ddi,ddi,Epoca,478,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Ddi,ddi,Epoca,481,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Defekt Muzgo,defekt muzgo,Epoca,1053,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T13:23:28Z,,pending
 Demoolisher,demoolisher,Epoca,1235,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-30T15:18:55Z,,pending
 Dena Koshir,dena koshir,Epoca,50,Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
-Denizik,denizik,Epoca,768,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-05T20:24:23Z,,pending
+Denizik,denizik,Epoca,768,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-08T18:12:42Z,,pending
 Denoft Stormbreaker,denoft stormbreaker,Epoca,765,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Deonda,deonda,Epoca,131,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-12-04T16:56:42Z,,pending
 Devi Kenissy,devi kenissy,Epoca,113,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
@@ -112,11 +113,11 @@ Don Aquaza,don aquaza,Epoca,159,Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06
 Don Bydlon,don bydlon,Epoca,76,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Don Gokuq,don gokuq,Epoca,535,Master Sorcerer,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-04T16:56:42Z,,pending
 Don Shangri La,don shangri la,Epoca,495,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-06T21:49:38Z,,pending
-Don Suraq,don suraq,Epoca,994,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Don Suraq,don suraq,Epoca,997,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Douri,douri,Epoca,924,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Dragol,dragol,Epoca,948,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Drax Black,drax black,Epoca,273,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
-Drdumm,drdumm,Epoca,593,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
+Drdumm,drdumm,Epoca,594,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-08T18:12:42Z,,pending
 Dreaded Lucifer,dreaded lucifer,Epoca,447,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-22T21:45:01Z,,pending
 Druid Dymoslaw,druid dymoslaw,Epoca,19,Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Duriel Zazina,duriel zazina,Epoca,97,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
@@ -127,7 +128,7 @@ Efure Dren,efure dren,Epoca,11,Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T2
 Elderit Meldrith,elderit meldrith,Epoca,250,Master Sorcerer,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Elekt Riko,elekt riko,Epoca,64,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Eleroth,eleroth,Epoca,229,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-06T03:13:04Z,,pending
-Elhokar,elhokar,Epoca,143,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-30T15:18:55Z,,pending
+Elhokar,elhokar,Epoca,145,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-08T18:12:42Z,,pending
 Elintor Kain,elintor kain,Epoca,18,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Ell pistonero,ell pistonero,Epoca,54,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Elott Ardomus,elott ardomus,Epoca,357,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
@@ -139,6 +140,7 @@ Eru me,eru me,Epoca,580,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T1
 Etax Tramyus,etax tramyus,Epoca,43,Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Etnofaraya,etnofaraya,Epoca,75,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-05T20:24:23Z,,pending
 Exorcit,exorcit,Epoca,816,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Ezzel,ezzel,Epoca,22,Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Fabocci Nohands,fabocci nohands,Epoca,634,Royal Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Farbror Jimmy,farbror jimmy,Epoca,349,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Fast,fast,Epoca,329,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
@@ -147,16 +149,16 @@ Fellaan,fellaan,Epoca,389,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T
 Fevekona Sem Carinho,fevekona sem carinho,Epoca,759,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T10:38:21Z,,pending
 Filip Bolsonaro,filip bolsonaro,Epoca,13,Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Filip Drapieznik,filip drapieznik,Epoca,62,Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
-Filip The Monk,filip the monk,Epoca,201,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T13:23:28Z,,pending
+Filip The Monk,filip the monk,Epoca,202,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-08T18:12:42Z,,pending
 Firo Luch,firo luch,Epoca,53,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Fittja Centrum,fittja centrum,Epoca,1409,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
+Fittja Centrum,fittja centrum,Epoca,1412,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Flamming Mia,flamming mia,Epoca,99,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
 Flannagan,flannagan,Epoca,132,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Flre elemenfal,flre elemenfal,Epoca,28,Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Fogrock,fogrock,Epoca,127,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Foten,foten,Epoca,758,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T10:38:21Z,,pending
 Frontline Torturer,frontline torturer,Epoca,742,Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
-Furtinh,furtinh,Epoca,459,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
+Furtinh,furtinh,Epoca,460,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-08T18:12:42Z,,pending
 Fylleristen,fylleristen,Epoca,93,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Fyrra,fyrra,Epoca,262,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Gala Hai,gala hai,Epoca,233,Royal Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-30T15:18:55Z,,pending
@@ -168,7 +170,7 @@ Gitti,gitti,Epoca,433,Elder Druid,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-05T10:38
 Glorfindal,glorfindal,Epoca,668,Elder Druid,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-27T19:27:11Z,,pending
 Goterd,goterd,Epoca,105,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Goulkira Fardon,goulkira fardon,Epoca,280,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-16T20:25:18Z,,pending
-Grefve Grishnackh,grefve grishnackh,Epoca,773,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
+Grefve Grishnackh,grefve grishnackh,Epoca,776,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Gui Start,gui start,Epoca,275,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Guiizera Red Skull,guiizera red skull,Epoca,402,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Guiszao,guiszao,Epoca,359,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-30T15:18:55Z,,pending
@@ -177,12 +179,12 @@ Ha Gadaron,ha gadaron,Epoca,1183,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026
 Ha Gadoran,ha gadoran,Epoca,747,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-14T22:19:43Z,,pending
 Habibiwelcome,habibiwelcome,Epoca,14,Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Haffa Guden,haffa guden,Epoca,310,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
-Hamzzaa,hamzzaa,Epoca,77,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
+Hamzzaa,hamzzaa,Epoca,105,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-08T18:12:42Z,,pending
 Harry Drinker,harry drinker,Epoca,47,Sorcerer,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Haskaczi,haskaczi,Epoca,363,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Hatshot,hatshot,Epoca,401,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
 Haze Lady,haze lady,Epoca,20,Druid,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
-Headhuntair,headhuntair,Epoca,368,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-07T03:25:09Z,,pending
+Headhuntair,headhuntair,Epoca,368,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Hela Vaegen In,hela vaegen in,Epoca,164,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
 Herb,herb,Epoca,1431,Elder Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-30T15:18:55Z,,pending
 Herbata Ziolowa,herbata ziolowa,Epoca,157,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
@@ -191,7 +193,7 @@ Hinpogloss,hinpogloss,Epoca,126,Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-27T1
 Hiux,hiux,Epoca,74,Druid,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-06T13:23:28Z,,pending
 Hjamdall,hjamdall,Epoca,54,Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Hjelpen Gaar,hjelpen gaar,Epoca,166,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T15:18:55Z,,pending
-Holked,holked,Epoca,1721,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Holked,holked,Epoca,1723,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Hope Kryzk,hope kryzk,Epoca,676,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
 Hornkeeper,hornkeeper,Epoca,7,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Hrabia Malokey,hrabia malokey,Epoca,207,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-29T13:17:49Z,,pending
@@ -199,7 +201,7 @@ Hummus,hummus,Epoca,117,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T1
 Hungry Jerry,hungry jerry,Epoca,50,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Hymura Convencido,hymura convencido,Epoca,594,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Iam Am,iam am,Epoca,743,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T03:13:04Z,,pending
-Ikxy,ikxy,Epoca,1436,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
+Ikxy,ikxy,Epoca,1437,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Illidian Stormage,illidian stormage,Epoca,270,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Imperator Zeref,imperator zeref,Epoca,409,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T23:10:05Z,,pending
 Imwithnature,imwithnature,Epoca,1057,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
@@ -208,7 +210,7 @@ Jackson Pyro,jackson pyro,Epoca,590,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,
 Jafuiejavoltei,jafuiejavoltei,Epoca,22,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Jasiek Mlotek,jasiek mlotek,Epoca,60,Royal Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Jason Mayfit,jason mayfit,Epoca,170,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Jeenkaa,jeenkaa,Epoca,692,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-30T03:23:54Z,,pending
+Jeenkaa,jeenkaa,Epoca,698,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-08T18:12:42Z,,pending
 Jenovilis,jenovilis,Epoca,52,Master Sorcerer,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Jeongmi dachaetzu,jeongmi dachaetzu,Epoca,649,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T21:49:38Z,,pending
 Jeroen Kak,jeroen kak,Epoca,73,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-06T21:49:38Z,,pending
@@ -221,7 +223,7 @@ Johherr,johherr,Epoca,583,Royal Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-27
 Jomon Sugi Pekejro,jomon sugi pekejro,Epoca,241,Exalted Monk,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Jonh Bolsonario,jonh bolsonario,Epoca,10,Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Ka an,ka an,Epoca,692,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T23:10:05Z,,pending
-Ka anz,ka anz,Epoca,700,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
+Ka anz,ka anz,Epoca,703,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-08T18:12:42Z,,pending
 Kaan Ed,kaan ed,Epoca,438,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-24T14:49:26Z,,pending
 Kaanxzor,kaanxzor,Epoca,326,Elder Druid,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Kagon Azenus,kagon azenus,Epoca,137,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T13:23:28Z,,pending
@@ -256,7 +258,7 @@ Konstantin Den Storee,konstantin den storee,Epoca,267,Elite Knight,,,,,,,,,,2026
 Kral Kabua,kral kabua,Epoca,20,Monk,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Kralj Josip,kralj josip,Epoca,767,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T13:23:28Z,,pending
 Krii su,krii su,Epoca,414,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
-Krokofant,krokofant,Epoca,490,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T13:23:28Z,,pending
+Krokofant,krokofant,Epoca,492,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-08T18:12:42Z,,pending
 Krulus,krulus,Epoca,137,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T06:40:07Z,,pending
 Krycho,krycho,Epoca,168,Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Kungenick,kungenick,Epoca,484,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-28T21:42:46Z,,pending
@@ -265,10 +267,10 @@ Kyle Sekhar,kyle sekhar,Epoca,36,Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-1
 Lady Chantelle,lady chantelle,Epoca,271,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-20T18:35:38Z,,pending
 Laffi Laffi,laffi laffi,Epoca,894,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Laffi Trashtalker Zjabor,laffi trashtalker zjabor,Epoca,167,Elder Druid,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-07T03:25:09Z,,pending
-Larrde,larrde,Epoca,443,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-27T19:27:11Z,,pending
+Larrde,larrde,Epoca,452,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-08T18:12:42Z,,pending
 Latajaca Glowa,latajaca glowa,Epoca,136,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Lazy Bird,lazy bird,Epoca,147,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
-Legend Rommi,legend rommi,Epoca,813,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Legend Rommi,legend rommi,Epoca,815,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Legodman,legodman,Epoca,8,Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Leias,leias,Epoca,575,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T01:28:19Z,,pending
 Leo Lightleaf,leo lightleaf,Epoca,152,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
@@ -298,7 +300,7 @@ Malrubiuz,malrubiuz,Epoca,683,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12
 Malta Abusado,malta abusado,Epoca,578,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
 Mardensen,mardensen,Epoca,1758,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Marte El Guerreiro,marte el guerreiro,Epoca,161,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
-Master Eric,master eric,Epoca,354,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Master Eric,master eric,Epoca,356,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-08T18:12:42Z,,pending
 Mateusz,mateusz,Epoca,720,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-04T16:56:42Z,,pending
 Max Onleks,max onleks,Epoca,107,Master Sorcerer,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Maximiliano Black,maximiliano black,Epoca,381,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T10:38:21Z,,pending
@@ -307,6 +309,7 @@ Meatbow,meatbow,Epoca,1881,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-0
 Meatshot,meatshot,Epoca,735,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Meissels,meissels,Epoca,579,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-22T16:14:16Z,,pending
 Meisselz,meisselz,Epoca,150,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
+Menige Gruvan,menige gruvan,Epoca,34,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Mete Mert,mete mert,Epoca,816,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-23T14:32:01Z,,pending
 Mexe Martallyn,mexe martallyn,Epoca,354,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-05T20:24:23Z,,pending
 Mexinos,mexinos,Epoca,152,Royal Paladin,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
@@ -314,6 +317,7 @@ Mia Sasorii,mia sasorii,Epoca,15,Monk,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T2
 Mightymenace,mightymenace,Epoca,21,Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Mihah,mihah,Epoca,564,Master Sorcerer,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-05T10:38:21Z,,pending
 Minivolzeri,minivolzeri,Epoca,91,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
+Mirek Lant,mirek lant,Epoca,145,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Miss Shis,miss shis,Epoca,233,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Mister Plumas,mister plumas,Epoca,332,Master Sorcerer,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Mister Schwizter,mister schwizter,Epoca,39,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
@@ -322,14 +326,14 @@ Miwala Shia,miwala shia,Epoca,166,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,
 Mizz Fearbringer,mizz fearbringer,Epoca,79,Elder Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Mlody Pedryl,mlody pedryl,Epoca,51,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Mohaw,mohaw,Epoca,514,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
-Molgar Graukr,molgar graukr,Epoca,1290,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
+Molgar Graukr,molgar graukr,Epoca,1293,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Monja Monge,monja monge,Epoca,13,Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Monk lote,monk lote,Epoca,205,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Monksi,monksi,Epoca,312,Exalted Monk,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Moo Mooo,moo mooo,Epoca,796,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T13:23:28Z,,pending
 Mopala,mopala,Epoca,222,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Mordo dawaj Siatki,mordo dawaj siatki,Epoca,51,Paladin,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
-Morex Deathrage,morex deathrage,Epoca,144,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-26T22:57:57Z,,pending
+Morex Deathrage,morex deathrage,Epoca,152,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-08T18:12:42Z,,pending
 Mortelaria,mortelaria,Epoca,140,Exalted Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Mostafvoz,mostafvoz,Epoca,146,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-27T19:27:11Z,,pending
 Muratz,muratz,Epoca,1385,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
@@ -349,19 +353,19 @@ Nieumarly Umarlak,nieumarly umarlak,Epoca,510,Royal Paladin,,,,,,,,,,2026-11-13T
 Nifrtary,nifrtary,Epoca,356,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T15:18:55Z,,pending
 Night Gangsta,night gangsta,Epoca,683,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Nijoo,nijoo,Epoca,1076,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-07T03:25:09Z,,pending
-Ninja Monk,ninja monk,Epoca,1168,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Ninja Monk,ninja monk,Epoca,1170,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 No Gas,no gas,Epoca,713,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-16T20:25:18Z,,pending
 Nolith,nolith,Epoca,804,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-04T16:56:42Z,,pending
 Noormal,noormal,Epoca,378,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-28T21:42:46Z,,pending
 Noszacy czyste stringi,noszacy czyste stringi,Epoca,181,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Notfix,notfix,Epoca,391,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Novembaoo,novembaoo,Epoca,632,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
-Now,now,Epoca,2341,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-07T03:25:09Z,,pending
+Now,now,Epoca,2342,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Nrober,nrober,Epoca,351,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Nrvana,nrvana,Epoca,365,Master Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
-Numlk,numlk,Epoca,1069,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Numlk,numlk,Epoca,1071,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Nwero,nwero,Epoca,842,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
-Obiwan Jacobi,obiwan jacobi,Epoca,762,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Obiwan Jacobi,obiwan jacobi,Epoca,762,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Opie Zaraz,opie zaraz,Epoca,82,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Osito Pachonsito,osito pachonsito,Epoca,760,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-21T17:27:32Z,,pending
 Osmoo,osmoo,Epoca,494,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-22T16:14:16Z,,pending
@@ -385,6 +389,7 @@ Paul Addin,paul addin,Epoca,51,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-
 Peker Zabojczy Taniec,peker zabojczy taniec,Epoca,628,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-05T20:24:23Z,,pending
 Peppermint Puff,peppermint puff,Epoca,81,Royal Paladin,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Per Cham,per cham,Epoca,401,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-29T13:17:49Z,,pending
+Pets of Inferno,pets of inferno,Epoca,36,Royal Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Pewpewsalots,pewpewsalots,Epoca,350,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-22T06:40:07Z,,pending
 Pgriffin,pgriffin,Epoca,280,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T13:23:28Z,,pending
 Pharolonczo,pharolonczo,Epoca,113,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-22T21:45:01Z,,pending
@@ -395,11 +400,11 @@ Prince of Wind,prince of wind,Epoca,146,Elite Knight,,,,,,,,,,2026-11-14T17:58:0
 Pronto Petter Epoca,pronto petter epoca,Epoca,8,Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Proud Desire,proud desire,Epoca,53,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Przyczlapka do kurczalki,przyczlapka do kurczalki,Epoca,47,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
-Qoaak,qoaak,Epoca,190,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
+Qoaak,qoaak,Epoca,198,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Quackzim,quackzim,Epoca,123,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Queen Impulsive,queen impulsive,Epoca,169,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-05T10:38:21Z,,pending
 Queen Keykey,queen keykey,Epoca,679,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Quiet,quiet,Epoca,1248,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
+Quiet,quiet,Epoca,1249,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Radames Henrique,radames henrique,Epoca,86,Elder Druid,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Raderad,raderad,Epoca,838,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-19T18:59:45Z,,pending
 Rafel Return,rafel return,Epoca,11,Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-26T13:51:10Z,,pending
@@ -409,11 +414,11 @@ Rampage Snonx,rampage snonx,Epoca,159,Master Sorcerer,,,,,,,,,,2026-12-04T16:56:
 Ramqohr,ramqohr,Epoca,262,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-15T21:01:09Z,,pending
 Raznikus,raznikus,Epoca,522,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-30T15:18:55Z,,pending
 Recolector Dra,recolector dra,Epoca,286,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
-Reivajll,reivajll,Epoca,624,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Reivajll,reivajll,Epoca,624,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Republika Gilbartaru,republika gilbartaru,Epoca,101,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Rexvyn Monsterkill,rexvyn monsterkill,Epoca,1435,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-07T03:25:09Z,,pending
 Riczini,riczini,Epoca,221,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
-Rinkeby Krigarn,rinkeby krigarn,Epoca,1019,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T10:38:21Z,,pending
+Rinkeby Krigarn,rinkeby krigarn,Epoca,1020,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Riposta Songokana,riposta songokana,Epoca,47,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Risto Nummi,risto nummi,Epoca,159,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Riv Ed,riv ed,Epoca,674,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-25T21:38:49Z,,pending
@@ -427,7 +432,7 @@ Rose Redwood,rose redwood,Epoca,42,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z
 Royal Magnific,royal magnific,Epoca,125,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-06T21:49:38Z,,pending
 Rozgrzany Talerz,rozgrzany talerz,Epoca,486,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Ruinerad,ruinerad,Epoca,1333,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
-Saam elsafah,saam elsafah,Epoca,936,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-06T21:49:38Z,,pending
+Saam elsafah,saam elsafah,Epoca,937,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-08T18:12:42Z,,pending
 Sali Boom,sali boom,Epoca,425,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Salidex Supibidore,salidex supibidore,Epoca,542,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T13:51:10Z,,pending
 Samy Elbrabo,samy elbrabo,Epoca,192,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -440,14 +445,14 @@ Seid Braulio,seid braulio,Epoca,41,Paladin,,,,,,,,,,2026-11-23T14:32:01Z,2026-11
 Sekond Szot,sekond szot,Epoca,82,Royal Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Sephirot Lokoo,sephirot lokoo,Epoca,253,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Sergeant Rocky,sergeant rocky,Epoca,544,Master Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Seya Krin,seya krin,Epoca,1030,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
+Seya Krin,seya krin,Epoca,1031,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-08T18:12:42Z,,pending
 Shario Zenrix,shario zenrix,Epoca,264,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Sharp Ball,sharp ball,Epoca,32,Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Sherine Theas,sherine theas,Epoca,93,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Shoioo,shoioo,Epoca,71,Exalted Monk,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
-Shomi Shomi,shomi shomi,Epoca,852,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Shomi Shomi,shomi shomi,Epoca,853,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Sidi Mardox,sidi mardox,Epoca,121,Knight,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
-Sir Flaa,sir flaa,Epoca,278,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
+Sir Flaa,sir flaa,Epoca,280,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-08T18:12:42Z,,pending
 Sirr Flaa,sirr flaa,Epoca,90,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Skadi Skullsplitter,skadi skullsplitter,Epoca,680,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-28T12:56:27Z,,pending
 Sklej,sklej,Epoca,69,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
@@ -465,17 +470,17 @@ Sorc Fullcharllover,sorc fullcharllover,Epoca,1270,Master Sorcerer,,,,,,,,,,2026
 Sorcen Leffe,sorcen leffe,Epoca,5,Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Sorken Leffe,sorken leffe,Epoca,43,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-25T21:38:49Z,,pending
 Soultrane,soultrane,Epoca,75,Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
-Star Five,star five,Epoca,404,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T20:24:23Z,,pending
+Star Five,star five,Epoca,406,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-08T18:12:42Z,,pending
 Stefan Cai Overvallers,stefan cai overvallers,Epoca,685,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
 Storsnasen,storsnasen,Epoca,49,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Super Shadras,super shadras,Epoca,787,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T17:27:32Z,,pending
 Svein Leaf,svein leaf,Epoca,85,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Szatanello Furioza,szatanello furioza,Epoca,151,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-20T09:58:14Z,,pending
-Szczwany Patras,szczwany patras,Epoca,110,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T13:23:28Z,,pending
+Szczwany Patras,szczwany patras,Epoca,114,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-08T18:12:42Z,,pending
 Szkwau,szkwau,Epoca,38,Master Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Szyjaa,szyjaa,Epoca,340,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-19T18:59:45Z,,pending
 Taja Frola,taja frola,Epoca,8,Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
-Takawittu Viski,takawittu viski,Epoca,569,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
+Takawittu Viski,takawittu viski,Epoca,571,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Taleos,taleos,Epoca,677,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Taleus,taleus,Epoca,1277,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
 Tankulf,tankulf,Epoca,257,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T13:23:28Z,,pending
@@ -484,7 +489,7 @@ Tdoongie,tdoongie,Epoca,874,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-
 Teemeq,teemeq,Epoca,260,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-17T15:55:55Z,,pending
 Teh Jimmy,teh jimmy,Epoca,62,Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-15T21:01:09Z,,pending
 Teramox,teramox,Epoca,1067,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
-The Aged Druid,the aged druid,Epoca,472,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
+The Aged Druid,the aged druid,Epoca,477,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Therwil Mirel,therwil mirel,Epoca,8,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T21:49:38Z,,pending
 Thom Paralyzerr,thom paralyzerr,Epoca,582,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Thor Ghor,thor ghor,Epoca,34,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-23T02:43:04Z,,pending
@@ -495,17 +500,18 @@ Timee off,timee off,Epoca,154,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-1
 Timmy Late,timmy late,Epoca,1023,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T13:23:28Z,,pending
 Timpzorr,timpzorr,Epoca,411,Master Sorcerer,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Tinula,tinula,Epoca,218,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
-Todd Thar,todd thar,Epoca,500,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
+Titra Arcor,titra arcor,Epoca,126,Elder Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
+Todd Thar,todd thar,Epoca,502,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Toko Toko,toko toko,Epoca,916,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T13:23:28Z,,pending
 Tonhoo Lokoo,tonhoo lokoo,Epoca,60,Master Sorcerer,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
 Train,train,Epoca,1272,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-14T17:58:01Z,,pending
 True Hozek,true hozek,Epoca,530,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-13T16:16:56Z,,pending
-Tucket Landiaa,tucket landiaa,Epoca,666,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
+Tucket Landiaa,tucket landiaa,Epoca,666,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-08T18:12:42Z,,pending
 Turbi,turbi,Epoca,78,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Twardy Tank,twardy tank,Epoca,747,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-23T02:43:04Z,,pending
 Tyconn,tyconn,Epoca,69,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Tyfee,tyfee,Epoca,8,Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
-Uhan,uhan,Epoca,1005,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T10:38:21Z,,pending
+Uhan,uhan,Epoca,1005,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Umbraculo,umbraculo,Epoca,12,Sorcerer,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Uwedzony Kurczak,uwedzony kurczak,Epoca,1007,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Uwusu Abeyie,uwusu abeyie,Epoca,293,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T21:49:38Z,,pending
@@ -513,6 +519,7 @@ Vaman Amra,vaman amra,Epoca,131,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-
 Van Floki,van floki,Epoca,507,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Vandene Namelle,vandene namelle,Epoca,117,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Varja Greypelt,varja greypelt,Epoca,780,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Veerad,veerad,Epoca,93,Royal Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Veigar Blue,veigar blue,Epoca,8,Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Venatris,venatris,Epoca,90,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Verokarhu,verokarhu,Epoca,160,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-22T16:14:16Z,,pending
@@ -520,7 +527,7 @@ Viadrus pall,viadrus pall,Epoca,136,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,
 Vivi Elle,vivi elle,Epoca,64,Royal Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Vladimir Nihuya,vladimir nihuya,Epoca,127,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Vodicus,vodicus,Epoca,191,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-20T18:35:38Z,,pending
-Vol Eagle,vol eagle,Epoca,680,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
+Vol Eagle,vol eagle,Epoca,692,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Vol Tank,vol tank,Epoca,693,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-21T17:27:32Z,,pending
 Volas Charionfis,volas charionfis,Epoca,61,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-20T18:35:38Z,,pending
 Wakaman,wakaman,Epoca,270,Elder Druid,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
@@ -528,6 +535,7 @@ Walruswigglr,walruswigglr,Epoca,232,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2
 Wastechar Dominando,wastechar dominando,Epoca,35,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Wee No,wee no,Epoca,481,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Werber,werber,Epoca,490,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
+Wiatt Winchester,wiatt winchester,Epoca,86,Master Sorcerer,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Wicked Wi Ki,wicked wi ki,Epoca,669,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-06T21:49:38Z,,pending
 Wielkadzida,wielkadzida,Epoca,269,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Wisnievski,wisnievski,Epoca,9,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
@@ -535,8 +543,8 @@ Wojownik Krympla,wojownik krympla,Epoca,41,Paladin,,,,,,,,,,2026-11-13T16:16:56Z
 Wolon Darys,wolon darys,Epoca,137,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-21T09:43:17Z,,pending
 Wope Lare,wope lare,Epoca,33,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Worldclass Fistfighter,worldclass fistfighter,Epoca,385,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
-Wszak,wszak,Epoca,20,Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
-Wujo Arczi,wujo arczi,Epoca,781,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
+Wszak,wszak,Epoca,25,Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-12-08T18:12:42Z,,pending
+Wujo Arczi,wujo arczi,Epoca,782,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Wunder Ploetze,wunder ploetze,Epoca,69,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Wyborny Panczenista,wyborny panczenista,Epoca,167,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T23:10:05Z,,pending
 Wyrwigruszka,wyrwigruszka,Epoca,1394,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
@@ -552,10 +560,10 @@ Ximpi,ximpi,Epoca,105,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T1
 Xolidarth,xolidarth,Epoca,917,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-29T13:17:49Z,,pending
 Xuviendeus Razengton,xuviendeus razengton,Epoca,128,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T13:23:28Z,,pending
 Yarqo,yarqo,Epoca,286,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
-Yathwielth,yathwielth,Epoca,256,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-04T16:56:42Z,,pending
+Yathwielth,yathwielth,Epoca,260,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Yebiesuke Nabosaka,yebiesuke nabosaka,Epoca,19,Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Yhuz Da Hussar,yhuz da hussar,Epoca,471,Elder Druid,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
-Yokishima,yokishima,Epoca,332,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
+Yokishima,yokishima,Epoca,336,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 You The,you the,Epoca,774,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Yuritom,yuritom,Epoca,398,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T13:51:10Z,,pending
 Zagmardode Weniderron,zagmardode weniderron,Epoca,714,Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
@@ -565,16 +573,16 @@ Zegalo,zegalo,Epoca,359,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:
 Zeiitoc,zeiitoc,Epoca,233,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-29T21:43:41Z,,pending
 Zella Odiraza,zella odiraza,Epoca,62,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Zepoaka,zepoaka,Epoca,109,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-22T16:14:16Z,,pending
-Zeroxkess,zeroxkess,Epoca,75,Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-06T21:49:38Z,,pending
+Zeroxkess,zeroxkess,Epoca,78,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-08T18:12:42Z,,pending
 Zeyixia Xyirlile Gone,zeyixia xyirlile gone,Epoca,198,Elder Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
-Zfaraa,zfaraa,Epoca,771,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-20T18:35:38Z,,pending
+Zfaraa,zfaraa,Epoca,780,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-08T18:12:42Z,,pending
 Zibi King,zibi king,Epoca,128,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-06T21:49:38Z,,pending
 Zielony Fullcharlover,zielony fullcharlover,Epoca,1185,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-30T15:18:55Z,,pending
 Zlin,zlin,Epoca,1161,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 Zoey Zayn,zoey zayn,Epoca,36,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Zohan Monk,zohan monk,Epoca,683,Exalted Monk,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-23T02:43:04Z,,pending
 Zorczi,zorczi,Epoca,578,Royal Paladin,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-21T09:43:17Z,,pending
-Zordan Storm,zordan storm,Epoca,458,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
+Zordan Storm,zordan storm,Epoca,461,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-08T18:12:42Z,,pending
 Zoujo Arawe,zoujo arawe,Epoca,9,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-07T03:25:09Z,,pending
 Zumon,zumon,Epoca,75,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Zumply,zumply,Epoca,25,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
