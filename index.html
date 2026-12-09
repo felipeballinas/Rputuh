@@ -77,50 +77,13 @@ nav button[aria-selected=true]{color:#1a1007;background:linear-gradient(180deg,#
 .site-footer nav{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;margin:0}
 .site-footer nav a,.site-footer-top{color:var(--muted)}
 .site-footer nav a:hover,.site-footer-top:hover{color:var(--gold)}
-.landing-hero{position:relative;isolation:isolate;height:calc(100vh - 74px);min-height:650px;max-height:900px;overflow:hidden;display:block;margin:0 0 1rem;padding:0;border:0;border-radius:0;background-color:#120b08;background-image:linear-gradient(90deg,#090706de 0%,#0b0805a8 32%,#100a0640 60%,#09070612 100%),linear-gradient(0deg,#070605d9 0%,transparent 34%),url("heroi-fortaleza.jpg");background-image:linear-gradient(90deg,#090706de 0%,#0b0805a8 32%,#100a0640 60%,#09070612 100%),linear-gradient(0deg,#070605d9 0%,transparent 34%),image-set(url("heroi-fortaleza.webp") type("image/webp"),url("heroi-fortaleza.jpg") type("image/jpeg"));background-size:cover,cover,cover;background-position:center,center,center 42%;background-repeat:no-repeat;box-shadow:none}
-.landing-hero{display:none}
-body.home-mode .landing-hero{display:block}
-.landing-hero:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 45% 42%,transparent 12%,#08060536 66%),linear-gradient(0deg,#070605b8 0%,transparent 28%)}
 .castle-silhouette{display:none}
-.carousel-panel{position:absolute;z-index:2;left:56%;top:5%;transform:translateX(-50%);width:min(1240px,88vw);height:min(52vh,500px);min-height:410px;display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;padding:1rem;border:1px solid #e87b22;border-radius:12px;background:linear-gradient(135deg,#100c09d9,#0b0806d6);box-shadow:0 18px 55px #0009,inset 0 1px #ffe0b51c;backdrop-filter:blur(4px)}
-.carousel-panel.has-player{grid-template-columns:minmax(250px,.78fr) minmax(400px,1.22fr)}
-.carousel-panel.has-youtube-player{grid-template-columns:minmax(250px,.78fr) minmax(0,1.22fr)}
-.landing-copy{position:relative;z-index:2;left:auto;top:auto;width:min(100%,52rem);max-width:none;align-self:stretch;justify-self:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.15rem 1.4rem;text-align:center;text-shadow:0 2px 12px #000}
-.carousel-panel.has-player .landing-copy{width:auto;justify-self:stretch;align-items:flex-start;text-align:left}
-.carousel-panel.has-youtube-player .landing-copy{padding:.5rem 1rem}
-.carousel-panel.has-youtube-player .landing-copy h2{font-size:clamp(2.6rem,5vw,4.5rem)}
-.carousel-panel.has-youtube-player .landing-copy p{margin:.4rem 0 .65rem}
-.landing-copy .eyebrow{font-size:clamp(1.05rem,2vw,1.45rem);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#f4eee6}
-.landing-copy h2{margin:.12rem 0;color:#ffad19;font:700 clamp(3rem,6vw,5.8rem)/.94 var(--display);letter-spacing:.015em;-webkit-text-stroke:1px #b84208;text-shadow:3px 5px 0 #642300,0 0 2px #ffe066,0 0 30px #ff6a1c75;overflow-wrap:anywhere}
-.landing-copy .tagline{margin:.25rem 0 .7rem;font-size:clamp(1.25rem,2.4vw,2rem);font-weight:700;color:#f4eee6}
-.landing-copy p{max-width:27rem;margin:.65rem 0 1.3rem;font-size:clamp(1rem,1.7vw,1.3rem);color:#e6ddd3}
-.landing-copy[hidden]{display:none}
-.landing-copy#live-slide{cursor:pointer}
-.landing-cta{display:inline-block;align-self:center;padding:.7rem 1.1rem;border:1px solid #ffb34f;border-radius:8px;background:linear-gradient(#ff9b27,#f46b09);color:#1b1007;font:700 1rem var(--body);cursor:pointer;box-shadow:0 5px 20px #e95c1650}
-.carousel-panel.has-player .landing-cta{align-self:flex-start}
-.landing-cta:hover{background:#ffb340;text-decoration:none}
 .streamer-art{display:none}
-.stream-widget{position:absolute;z-index:3;top:50%;right:1rem;transform:translateY(-50%);width:calc(58% - 1rem);min-width:0;padding:.35rem;border:0;border-radius:9px;background:#0908079c;box-shadow:0 8px 26px #0008;visibility:hidden;opacity:0;pointer-events:none}
-.carousel-panel.has-live-player .stream-widget{position:relative;top:auto;right:auto;transform:none;align-self:center;width:100%;visibility:visible;opacity:1;pointer-events:auto}
-.youtube-widget{position:absolute;z-index:3;top:50%;right:1rem;transform:translateY(-50%);width:min(100%,560px);min-width:0;padding:.55rem;border-radius:9px;background:#0908079c;box-shadow:0 8px 26px #0008;visibility:hidden;opacity:0;pointer-events:none}
-.carousel-panel.has-youtube-player .youtube-widget{position:relative;top:auto;right:auto;transform:none;align-self:center;justify-self:center;width:min(100%,560px);visibility:visible;opacity:1;pointer-events:auto}
-.youtube-widget-head{margin:0 0 .45rem;color:#f6ece1;font-weight:700}
-.youtube-widget-head span{display:block;margin-top:.1rem;color:var(--muted);font-size:.9rem;font-weight:500}
 #youtube-player{width:100%;aspect-ratio:16/9;background:#050505}
 #youtube-player iframe{display:block;width:100%;height:100%;border:0}
-.stream-widget-head{display:flex;align-items:center;gap:.5rem;margin:0 0 .45rem;padding:0 .15rem;color:#f6ece1;font-weight:700}
 .stream-status-dot{width:.6rem;height:.6rem;border-radius:50%;background:#8e8177;box-shadow:0 0 0 3px #8e817722}
-.stream-widget.is-live .stream-status-dot{background:#f04435;box-shadow:0 0 0 3px #f0443533;animation:livePulse 1.5s infinite}
 .stream-status{margin-left:auto;color:var(--muted);font-size:.9rem;font-weight:500}
 #twitch-player{width:100%;height:378px;min-width:400px;min-height:300px;background:#050505}
-.stream-frame-clip{max-width:100%;overflow-x:auto}
-#twitch-player .embed-help{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.45rem;min-width:400px;min-height:300px;padding:1.25rem;background:linear-gradient(145deg,#1b1714,#080706);color:#d7c7b7;text-align:center}
-#twitch-player .embed-help b{color:var(--gold);font-size:1.35rem}
-#twitch-player .embed-help small{color:var(--muted)}
-.carousel-controls{position:absolute;z-index:4;right:1rem;top:.8rem;display:flex;align-items:center;gap:.45rem;color:#f4eee6}
-.carousel-controls button{border:1px solid #e78128;border-radius:50%;width:2.15rem;height:2.15rem;background:#120e0bdc;color:var(--text);cursor:pointer;font:700 1rem var(--body)}
-.carousel-controls button:hover{background:#f47a17;color:#160d06}
-.slide-count{min-width:3.2rem;text-align:center;font-size:.85rem;text-shadow:0 2px 6px #000}
 .live-page-head{display:flex;align-items:center;gap:.7rem;margin-bottom:.8rem}
 .live-page-head h2{margin:0;color:var(--gold);font:700 1.6rem var(--display)}
 .live-page-head p{margin:.1rem 0 0;color:var(--muted)}
@@ -166,9 +129,9 @@ input{flex:1 1 14rem;min-width:0}
 .hidden{display:none}
 .hero{display:grid;grid-template-columns:auto 1fr;gap:1.25rem;align-items:center;margin-bottom:1.25rem}
 .plate{min-width:7.5rem;text-align:center;padding:.6rem .8rem;background:var(--panel2);border:1px solid #a65a20;border-radius:9px;box-shadow:inset 0 0 20px #ff86180d}
-.plate b{display:block;font:700 3.2rem/1 var(--display);color:var(--gold)}
+.plate b{display:block;font:800 3rem/1 var(--body);font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:var(--gold)}
 .plate span{color:var(--muted);font-size:.9rem}
-.hero h2{font:700 1.8rem var(--display);margin:0;word-break:break-word}
+.hero h2{font:700 1.75rem/1.2 var(--body);letter-spacing:-.01em;margin:0;word-break:break-word}
 .hero p{margin:.15rem 0;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.6rem;margin-bottom:1.25rem}
 .stat{background:var(--panel2);padding:.55rem .75rem}
@@ -260,7 +223,7 @@ textarea{width:100%;min-height:14rem;resize:vertical;font:500 .95rem/1.45 ui-mon
 @media (max-width:60rem){.party-columns{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:60rem){.quest-intro-grid{grid-template-columns:minmax(0,1fr)}.quest-layout{grid-template-columns:minmax(0,1fr);gap:.75rem}.quest-guide-content{grid-column:1;grid-row:1}.quest-infobox{grid-column:1;grid-row:2}}
 @media (max-width:75rem){.top-links{gap:.1rem}.top-links a{padding:.22rem .24rem;font-size:.84rem}.top-links .live-nav-link{padding:.22rem .24rem;font-size:.84rem}.channel-links{font-size:.82rem;gap:0}.channel-links a{padding:.2rem .2rem}}
-@media (max-width:60rem){.carousel-panel{width:min(92vw,920px);gap:.5rem;padding:.7rem}.carousel-panel.has-player{grid-template-columns:minmax(200px,.75fr) minmax(400px,1.25fr)}.carousel-panel.has-youtube-player{grid-template-columns:minmax(200px,.75fr) minmax(0,1.25fr)}.landing-copy{padding:.6rem}.landing-copy h2{font-size:clamp(2.6rem,6vw,4.2rem)}.stream-widget{padding:.2rem}}
+
 @media (max-width:60rem){header{justify-content:center;padding-top:.4rem}.site-logo{margin-right:auto}.header-clock{margin-left:auto}.header-navigation{position:static;left:auto;transform:none;width:100%;max-width:100%;justify-content:center;flex-wrap:wrap;margin:0}.top-links{max-width:100%;overflow-x:auto}.channel-links{flex-basis:auto;padding-bottom:0}.live-page-grid{grid-template-columns:minmax(400px,1fr) minmax(240px,300px)}}
  @media (max-width:44rem){
    html,body{max-width:100%;overflow-x:hidden}
@@ -280,25 +243,8 @@ textarea{width:100%;min-height:14rem;resize:vertical;font:500 .95rem/1.45 ui-mon
    .channel-links{justify-content:center;flex-wrap:wrap;white-space:normal;padding:.25rem 0 0;font-size:.9rem}
    .channel-links:before{content:none}
    .channel-links a{flex:0 0 auto;padding:.3rem .45rem}
-   .landing-hero{height:auto;min-height:0;max-height:none;margin-bottom:.6rem;padding:.65rem 0 1rem;background-position:center,center,58% center}
-   .carousel-panel{position:relative;left:auto;top:auto;transform:none;width:calc(100% - 1rem);height:auto;min-height:25rem;margin:0 auto;grid-template-columns:minmax(0,1fr);gap:.25rem;padding:.65rem}
-   .carousel-panel.has-player,.carousel-panel.has-youtube-player{grid-template-columns:minmax(0,1fr)}
-   .landing-copy{min-height:23rem;padding:3rem .65rem 1rem}
-   .landing-copy h2{font-size:clamp(2.7rem,13vw,4rem)}
-   .landing-copy .tagline{margin:.3rem 0 .55rem}
-   .landing-copy p{max-width:23rem;margin:.45rem 0 .9rem;font-size:1.05rem}
-   .landing-cta{align-self:center;max-width:100%;text-align:center}
-   .carousel-panel.has-player .landing-copy,.carousel-panel.has-youtube-player .landing-copy{min-height:0;padding:3rem .35rem .5rem;align-items:center;text-align:center}
-   .carousel-panel.has-player .landing-copy h2,.carousel-panel.has-youtube-player .landing-copy h2{font-size:clamp(2.4rem,11vw,3.4rem)}
-   .carousel-panel.has-player .landing-cta{align-self:center}
-   .stream-widget,.youtube-widget,.carousel-panel.has-live-player .stream-widget,.carousel-panel.has-youtube-player .youtube-widget{position:relative;top:auto;right:auto;transform:none;width:100%;min-width:0;padding:.2rem;align-self:start}
    #twitch-player{width:100%;min-width:0;height:auto!important;min-height:0;aspect-ratio:16/9}
    #twitch-player iframe{display:block;width:100%;height:100%!important;min-width:0}
-   #twitch-player .embed-help{min-width:0;min-height:0;aspect-ratio:16/9;padding:.65rem;font-size:.9rem}
-   .stream-frame-clip{width:100%;overflow:hidden}
-   .carousel-controls{top:.55rem;right:.55rem;gap:.25rem}
-   .carousel-controls button{width:1.9rem;height:1.9rem}
-   .slide-count{min-width:2.7rem;font-size:.78rem}
    .panel{padding:.8rem;border-radius:9px}
    .row{align-items:stretch;gap:.45rem}
    .row input{flex:1 1 100%;width:100%;font-size:1rem}
@@ -321,7 +267,7 @@ textarea{width:100%;min-height:14rem;resize:vertical;font:500 .95rem/1.45 ui-mon
  }
  @media (max-width:44rem){.quest-intro{padding:.55rem}.quest-intro-grid{grid-template-columns:minmax(0,1fr)}.quest-intro-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.quest-detail-head .btn{flex:1 1 auto;text-align:center}}
  @media (min-width:44.01rem) and (max-width:60rem){.header-navigation{flex-direction:column;align-items:stretch}.mobile-menu-toggle{display:flex;align-items:center;justify-content:center;gap:.55rem;width:100%;min-height:2.8rem;padding:.55rem .8rem;border:1px solid #70401b;border-radius:8px;background:linear-gradient(180deg,#201812,#100c09);color:var(--text);font:700 1rem var(--body);cursor:pointer}.mobile-menu-content{display:none;flex-direction:column;align-items:stretch;gap:.35rem;padding:.55rem;border:1px solid #50331f;border-radius:8px;background:#100c09f5;box-shadow:0 10px 28px #0008}.header-navigation.is-open .mobile-menu-content{display:flex}.top-links{width:100%;max-width:100%;justify-content:flex-start;overflow:visible;flex-wrap:wrap;gap:.25rem;padding:0}.top-links a,.top-links .live-nav-link{flex:1 1 auto;justify-content:center;padding:.5rem .45rem;font-size:.92rem;text-align:center}.channel-links{justify-content:center;flex-wrap:wrap;white-space:normal;padding:.25rem 0 0;font-size:.9rem}.channel-links:before{content:none}.channel-links a{flex:0 0 auto;padding:.3rem .45rem}}
- @media (max-width:22rem){.header-clock{gap:.25rem;padding:.3rem .4rem}.header-clock time{font-size:.78rem}.landing-copy h2{font-size:2.5rem}.grid{grid-template-columns:1fr}.carousel-controls{gap:.15rem}.carousel-controls button{width:1.7rem;height:1.7rem}}
+ @media (max-width:22rem){.header-clock{gap:.25rem;padding:.3rem .4rem}.header-clock time{font-size:.78rem}.grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:no-preference){.panel{animation:in .25s ease-out}@keyframes in{from{opacity:0}}}
 /* Yasir / Oriental Trader shortcut */
 .yasir-shortcut{position:fixed;z-index:80;right:1rem;bottom:1rem;display:flex;flex-direction:column;align-items:center;gap:.15rem;min-width:5.2rem;padding:.5rem .65rem;border:1px solid #8a572a;border-radius:10px;background:#130f0df2;color:var(--text);font:700 .82rem/1.15 var(--body);box-shadow:0 8px 24px #0009;cursor:pointer;transition:transform .15s ease,border-color .15s ease,background .15s ease}
@@ -408,9 +354,6 @@ header{position:relative;z-index:100;overflow:visible}
 /* Ajuste fino: relógio e Yasir um pouco mais à esquerda */
 .header-utilities{transform:translateX(-3.25rem)}
 @media(max-width:44rem){.header-utilities{transform:translateX(-1rem)}}
-.landing-copy#news-slide .tagline{max-width:38rem;font-size:clamp(1.05rem,1.8vw,1.55rem);line-height:1.25;overflow-wrap:anywhere}
-.landing-copy#news-slide .news-translation-note{display:block;margin:-.7rem 0 1rem;color:var(--muted)}
-.landing-copy#news-slide .landing-cta[hidden]{display:none}
 /* Mapa interativo das coordenadas dos guias */
 .quest-map-coordinate{display:inline;padding:0 .08rem;border:0;border-radius:3px;background:transparent;color:#ffad43;font:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;cursor:pointer}
 .quest-map-coordinate:hover{background:#ff861822;color:#ffd08a}
@@ -452,6 +395,7 @@ body{font-size:1rem;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothin
 :focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
 a{transition:color .15s var(--ease)}
 h3{font-weight:700;letter-spacing:.01em}
+#out-char h3{font-family:var(--body);font-size:1.1rem;letter-spacing:0}
 
 /* Cabeçalho em vidro */
 header{background:#0c0a09b8;-webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--border);box-shadow:0 8px 30px -18px #000}
@@ -496,10 +440,10 @@ input:hover,select:hover,textarea:hover{border-color:#ffffff2e}
 input:focus,select:focus,textarea:focus{outline:2px solid transparent;border-color:var(--gold);box-shadow:0 0 0 4px #ff8a1f26}
 input::placeholder{color:#8a7f75}
 select option{background:#16120f}
-.btn,.landing-cta{border:0;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,#f2600a);color:#1a0f05;font-family:var(--body);font-weight:700;box-shadow:0 1px 0 #ffffff59 inset,0 8px 20px -8px #ff7a1499;transition:transform .15s var(--ease),box-shadow .15s var(--ease),filter .15s var(--ease)}
+.btn{border:0;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,#f2600a);color:#1a0f05;font-family:var(--body);font-weight:700;box-shadow:0 1px 0 #ffffff59 inset,0 8px 20px -8px #ff7a1499;transition:transform .15s var(--ease),box-shadow .15s var(--ease),filter .15s var(--ease)}
 .btn{padding:.65rem 1.1rem}
-.btn:hover,.landing-cta:hover{background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,#f2600a);filter:brightness(1.08);transform:translateY(-1px);box-shadow:0 1px 0 #ffffff59 inset,0 12px 26px -8px #ff7a14b3}
-.btn:active,.landing-cta:active{transform:translateY(0)}
+.btn:hover{background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,#f2600a);filter:brightness(1.08);transform:translateY(-1px);box-shadow:0 1px 0 #ffffff59 inset,0 12px 26px -8px #ff7a14b3}
+.btn:active{transform:translateY(0)}
 .btn:disabled{transform:none;filter:none}
 nav button{border-color:var(--border);border-radius:999px;background:#ffffff08}
 nav button:hover{border-color:#ffffff2e}
@@ -511,15 +455,6 @@ nav button[aria-selected=true]{background:linear-gradient(135deg,var(--gold-2),v
 .tbl th,.tbl td{padding:.6rem .8rem;border-bottom:1px solid #ffffff0a}
 .tbl tbody tr{transition:background .12s var(--ease)}
 .tbl tbody tr:hover td{background:#ffffff07}
-
-/* Destaque da página inicial */
-.carousel-panel{border:1px solid #ffffff1f;border-radius:20px;background:linear-gradient(135deg,#0c0a09b3,#0c0a0980);-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%);box-shadow:0 30px 80px -20px #000e,0 0 0 1px #ff8a1f1a,inset 0 1px #ffffff14}
-.landing-copy .eyebrow{display:inline-block;padding:.3rem .8rem;border:1px solid #ffffff24;border-radius:999px;background:#ffffff0d;font-size:clamp(.78rem,1.3vw,.92rem);letter-spacing:.14em}
-.landing-copy p{color:#ddd3c8}
-.landing-cta{padding:.8rem 1.4rem}
-.carousel-controls button{border:1px solid #ffffff2e;background:#0c0a0999;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .15s var(--ease),border-color .15s var(--ease)}
-.carousel-controls button:hover{border-color:var(--gold);background:var(--gold)}
-.stream-widget,.youtube-widget{border-radius:var(--radius-sm)}
 .live-page-video,.live-page-chat{border-color:var(--border);border-radius:var(--radius-sm)}
 
 /* Rodapé */
@@ -819,6 +754,89 @@ nav button[aria-selected=true]{background:linear-gradient(135deg,var(--gold-2),v
 .dmg-compare-total strong{font-size:2.6rem;line-height:1}
 .dmg-turn b{font-size:2rem}
 .dmg-compare-total span{font-size:.92rem;color:#c9bfb5}
+
+/* ---------- Página inicial (2026-12-09) ---------- */
+.landing-hero{display:none;padding:0 0 1rem}
+body.home-mode .landing-hero{display:block}
+.home-top{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:min(calc(100svh - 74px),900px);padding:3rem 1.4rem 3.2rem;background-color:var(--bg);background-image:linear-gradient(180deg,#0c0a0900 30%,#0c0a09b8 58%,var(--bg) 84%),image-set(url("heroi-fortaleza.webp") type("image/webp"),url("heroi-fortaleza.jpg") type("image/jpeg"));background-size:cover;background-position:center 30%;background-repeat:no-repeat}
+.home-intro{max-width:56rem}
+.home-intro h1{margin:0;font:700 clamp(2.1rem,3.9vw,3.4rem)/1.06 var(--display);letter-spacing:.005em;color:#fff6ea;text-wrap:balance;text-shadow:0 2px 14px #000c}
+.home-sub{margin:1rem 0 1.6rem;max-width:32rem;font-size:clamp(1.05rem,1.5vw,1.2rem);line-height:1.5;color:#e7dccf;text-shadow:0 1px 10px #000c}
+.home-search{display:flex;gap:.5rem;max-width:34rem}
+.home-search input{flex:1;min-width:0;min-height:3.1rem;padding:0 1rem;border:1px solid #ffffff2b;border-radius:var(--radius-sm);background:#0c0a09e6;color:var(--text);font:500 1.05rem var(--body);transition:border-color .15s var(--ease),box-shadow .15s var(--ease)}
+.home-search input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px #ff8a1f33}
+.home-search .btn{min-height:3.1rem;padding:0 1.4rem;font-size:1rem}
+.home-stat{margin:1.1rem 0 0;color:#d9cdbf;font-size:1rem}
+.home-stat b{color:var(--gold-2);font-variant-numeric:tabular-nums}
+.home-block{padding:3.5rem 1.4rem 0}
+.home-block>h2{margin:0 0 1.25rem;font:700 clamp(1.5rem,2.4vw,2rem)/1.1 var(--display);color:var(--text)}
+.home-tools{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.home-tool{display:flex;align-items:center;gap:.9rem;height:100%;padding:.9rem 1rem;border:1px solid var(--border);border-radius:var(--radius-sm);background:#16120f;color:var(--text);text-decoration:none;transition:transform .18s var(--ease),border-color .18s var(--ease),background .18s var(--ease)}
+.home-tool:hover{transform:translateY(-2px);border-color:var(--border-hi);background:#1c1612;text-decoration:none}
+.home-tool:active{transform:translateY(0)}
+.home-tool-sprite{flex:none;display:grid;place-items:center;width:3rem;height:3rem;border-radius:8px;background:#0c0a09}
+.home-tool-sprite img{width:32px;height:32px;image-rendering:pixelated;transition:transform .25s var(--ease)}
+.home-tool:hover .home-tool-sprite img{animation:spriteHop .5s steps(4) 1}
+.home-tool-text{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+.home-tool-text b{font-size:1rem}
+.home-tool-text small{color:var(--muted);font-size:.88rem;line-height:1.35}
+.home-tool-arrow{margin-left:auto;color:var(--muted);transition:transform .18s var(--ease),color .18s var(--ease)}
+.home-tool:hover .home-tool-arrow{transform:translateX(3px);color:var(--gold)}
+.home-media{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) minmax(0,1fr);gap:.75rem;align-items:stretch}
+.home-card{display:flex;flex-direction:column;gap:.6rem;min-width:0;padding:1rem;border:1px solid var(--border);border-radius:var(--radius-sm);background:#16120f}
+.home-card-head{display:flex;align-items:center;gap:.55rem}
+.home-card-head h3{margin:0;font:700 1rem var(--body);letter-spacing:0;color:var(--text)}
+.stream-status-dot{width:.6rem;height:.6rem;border-radius:50%;background:#8e8177}
+.stream-widget.is-live .stream-status-dot{background:#f04435;animation:livePulse 1.5s infinite}
+.stream-status{margin-left:auto;color:var(--muted);font-size:.88rem}
+.stream-widget.is-live .stream-status{color:#ff8a7f;font-weight:700}
+.stream-frame-clip{overflow:hidden;border-radius:8px;background:#0c0a09}
+.stream-frame-clip iframe{display:block;width:100%!important;height:auto!important;aspect-ratio:16/9;border:0}
+#twitch-player .embed-help{display:flex;flex-direction:column;justify-content:center;gap:.4rem;aspect-ratio:16/9;padding:1.25rem;color:#d7c7b8}
+#twitch-player .embed-help b{color:var(--gold)}
+#twitch-player .embed-help small{color:var(--muted)}
+.news-title{margin:0;font-size:1.1rem;font-weight:700;line-height:1.3;color:var(--text)}
+.news-summary{margin:0;color:#d8ccbf;line-height:1.5;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.news-date{margin:0;color:var(--muted);font-size:.85rem}
+.home-link{margin-top:auto;align-self:flex-start;color:var(--gold);font-weight:600;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .2s var(--ease)}
+.home-link:hover{text-decoration:none;background-size:100% 1px}
+.home-link[hidden]{display:none}
+.youtube-player{overflow:hidden;border-radius:8px;background:#0c0a09;aspect-ratio:16/9}
+.youtube-player iframe{display:block;width:100%;height:100%;border:0}
+.youtube-thumb{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:#0c0a09;cursor:pointer;overflow:hidden}
+.youtube-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s var(--ease)}
+.youtube-thumb:hover img{transform:scale(1.03)}
+.youtube-play{position:absolute;left:50%;top:50%;width:3.5rem;height:2.5rem;margin:-1.25rem 0 0 -1.75rem;border-radius:10px;background:#e8261b;transition:transform .18s var(--ease)}
+.youtube-play:after{content:"";position:absolute;left:1.4rem;top:.75rem;border:.5rem solid transparent;border-left:.8rem solid #fff;border-right:0}
+.youtube-thumb:hover .youtube-play{transform:scale(1.08)}
+.youtube-thumb:active .youtube-play{transform:scale(.97)}
+.youtube-title{margin:0;font-weight:600;color:var(--text)}
+@keyframes spriteHop{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes homeEnter{from{opacity:0;transform:translateY(14px)}}
+@keyframes toolEnter{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion:no-preference){
+  body.home-mode .home-enter{animation:homeEnter .6s var(--ease) both;animation-delay:calc(var(--d) * 90ms + 80ms)}
+  body.home-mode .home-tools li{animation:toolEnter .45s var(--ease) both;animation-delay:calc(var(--i) * 45ms + 350ms)}
+}
+.btn{background:var(--gold);box-shadow:none;filter:none;color:#1a0f05;transition:background .15s var(--ease),transform .12s var(--ease)}
+.btn:hover{background:var(--gold-2);filter:none;transform:translateY(-1px)}
+.btn:active{transform:translateY(1px)}
+@media (max-width:75rem){
+  .home-media{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-card.stream-widget{grid-column:1/-1}
+}
+@media (max-width:52rem){
+  .home-tools{grid-template-columns:minmax(0,1fr)}
+  .home-top{min-height:0;padding:12rem 1rem 2rem;background-position:22% 0}
+  .home-intro h1{font-size:clamp(1.75rem,7.4vw,2.4rem)}
+  .home-sub{margin:.7rem 0 1.1rem;font-size:1rem}
+  .home-block{padding:2.5rem 1rem 0}
+  .home-media{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:30rem){
+  .home-search{flex-direction:column}
+  .home-search .btn{width:100%}
+}
 </style>
 </head>
 <body>
@@ -835,18 +853,18 @@ nav button[aria-selected=true]{background:linear-gradient(135deg,var(--gold-2),v
       <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu-content"><span aria-hidden="true">☰</span><span>Menu</span></button>
       <div class="mobile-menu-content" id="mobile-menu-content">
         <nav class="top-links" aria-label="Navegação principal">
-          <a href="#home" data-route="home">⌂ Início</a>
+          <a href="#home" data-route="home">Início</a>
           <details class="community-dropdown" id="community-dropdown">
             <summary>Comunidade Tibia</summary>
             <div class="community-menu">
-              <a href="#char" data-route="char">🔎 Consulta Personagem</a>
-              <a href="#world" data-route="world">🌐 Mundo</a>
-              <a href="#scores" data-route="scores">💪 Highscores</a>
-              <a href="#guild" data-route="guild">⚔️ Guilds</a>
-              <a href="#war" data-route="war">🛡️ War - Guilds</a>
+              <a href="#char" data-route="char">Consulta de personagem</a>
+              <a href="#world" data-route="world">Mundos</a>
+              <a href="#scores" data-route="scores">Highscores</a>
+              <a href="#guild" data-route="guild">Guilds</a>
+              <a href="#war" data-route="war">War de guilds</a>
             </div>
           </details>
-          <a href="#quests" data-route="quests">⚔ Quests</a><a href="#party" data-route="party">XP compartilhada / PT</a><a href="#loot" data-route="loot">Dividir loot</a><a href="#damage" data-route="damage">⚔ Dano / Builds</a><a href="#about" data-route="about">Sobre</a><a href="#live" class="live-nav-link is-checking" id="nav-live" data-route="live" aria-label="Live: verificando"><span class="live-nav-dot" aria-hidden="true"></span><span id="nav-live-label">Verificando…</span></a>
+          <a href="#quests" data-route="quests">Quests</a><a href="#party" data-route="party">XP compartilhada</a><a href="#loot" data-route="loot">Dividir loot</a><a href="#damage" data-route="damage">Dano e builds</a><a href="#about" data-route="about">Sobre</a><a href="#live" class="live-nav-link is-checking" id="nav-live" data-route="live" aria-label="Live: verificando"><span class="live-nav-dot" aria-hidden="true"></span><span id="nav-live-label">Live…</span></a>
         </nav>
         <div class="channel-links" aria-label="Canais do RPUTUH"><b>Canais:</b><a href="https://www.youtube.com/@rputuh" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.twitch.tv/rputuh" target="_blank" rel="noopener noreferrer">Twitch</a><a href="https://www.instagram.com/rputuh" target="_blank" rel="noopener noreferrer">Instagram</a></div>
       </div>
@@ -873,26 +891,54 @@ nav button[aria-selected=true]{background:linear-gradient(135deg,var(--gold-2),v
     </div>
   </dialog>
 
-  <section class="landing-hero" aria-label="Apresentação do portal RPUTUH">
-    <div class="carousel-panel" aria-roledescription="carrossel" aria-label="Boas-vindas e transmissão RPUTUH">
-    <div class="landing-copy" id="welcome-slide"><span class="eyebrow">Bem-vindo ao</span><h2>RPUTUH</h2><div class="tagline">O seu portal Tibia!</div><p>Consultas, rankings, guilds e muito mais<br>para a comunidade Tibiana.</p><a class="landing-cta" href="#char">Começar Agora&nbsp; →</a></div>
-    <div class="landing-copy" id="news-slide" hidden aria-hidden="true"><span class="eyebrow">Notícia mais recente</span><h2>NOTÍCIAS</h2><div class="tagline" id="news-title">Carregando notícia em português…</div><p id="news-summary">Buscando a publicação mais recente e preparando a versão em português.</p><small class="news-translation-note" id="news-date">Tradução automática para português.</small><a class="landing-cta" id="news-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Ler notícia ↗</a></div>
-    <div class="landing-copy" id="youtube-slide" hidden aria-hidden="true"><span class="eyebrow">Conteúdo Tibiano</span><h2>HUNTS &amp; QUESTS</h2><div class="tagline">Procurando sua próxima aventura?</div><p>Acompanhe hunts, quests e novidades de Tibia no canal do RPUTUH.</p><a class="landing-cta" href="https://www.youtube.com/@rputuh" target="_blank" rel="noopener noreferrer">Assistir no YouTube&nbsp; ↗</a></div>
-    <div class="landing-copy" id="live-slide" hidden aria-hidden="true" title="Clique para abrir a live com chat"><span class="eyebrow">RPUTUH está</span><h2>AO VIVO</h2><div class="tagline">Na Twitch agora!</div><p>Entre na transmissão e acompanhe a live.</p><button class="landing-cta" type="button" id="live-open">Assistir ao vivo com chat&nbsp; ↗</button></div>
-    <div class="stream-widget" id="stream-widget" aria-label="Transmissão da Twitch">
-      <div class="stream-widget-head"><span class="stream-status-dot" aria-hidden="true"></span><span>RPUTUH na Twitch</span><span id="stream-status" class="stream-status" aria-live="polite">Conectando…</span></div>
-      <div class="stream-frame-clip"><div id="twitch-player"></div></div>
+  <section class="landing-hero" aria-labelledby="home-title">
+    <div class="home-top">
+      <div class="home-intro">
+        <h1 id="home-title" class="home-enter" style="--d:0">Consulte personagens, mundos e guilds de Tibia</h1>
+        <p class="home-sub home-enter" style="--d:1">Nível, mortes, histórico de XP e quem está online em cada mundo.</p>
+        <div class="home-search home-enter" style="--d:2" data-form="char">
+          <label class="sr-only" for="home-char-input">Nome do personagem</label>
+          <input id="home-char-input" placeholder="Nome do personagem" autocomplete="off" enterkeyhint="search">
+          <button type="button" class="btn">Consultar</button>
+        </div>
+        <p class="home-stat home-enter" style="--d:3" aria-live="polite"><b id="home-online">—</b> jogadores online agora em <b id="home-worlds">—</b> mundos</p>
+      </div>
     </div>
-    <div class="youtube-widget" id="youtube-widget" aria-label="Vídeo do canal RPUTUH no YouTube">
-      <div class="youtube-widget-head">Vídeo do canal RPUTUH<span id="youtube-video-title">Escolhendo um vídeo…</span></div>
-      <div id="youtube-player"></div>
+    <div class="home-block">
+      <h2>Ferramentas</h2>
+      <ul class="home-tools">
+        <li style="--i:0"><a class="home-tool" href="#char"><span class="home-tool-sprite"><img src="https://static.wikia.nocookie.net/tibia/images/d/de/Outfit_Citizen_Male_Addon_3.gif/revision/latest?path-prefix=en" alt="" width="32" height="32" loading="lazy" decoding="async"></span><span class="home-tool-text"><b>Consulta de personagem</b><small>Nível, mortes e os outros personagens da conta</small></span><span class="home-tool-arrow" aria-hidden="true">→</span></a></li>
+        <li style="--i:1"><a class="home-tool" href="#world"><span class="home-tool-sprite"><img src="https://static.wikia.nocookie.net/tibia/images/6/6f/Globe.gif/revision/latest?path-prefix=en" alt="" width="32" height="32" loading="lazy" decoding="async"></span><span class="home-tool-text"><b>Mundos</b><small>Quem está online agora em cada mundo</small></span><span class="home-tool-arrow" aria-hidden="true">→</span></a></li>
+        <li style="--i:2"><a class="home-tool" href="#scores"><span class="home-tool-sprite"><img src="https://static.wikia.nocookie.net/tibia/images/d/d2/Golden_Warrior_Trophy.gif/revision/latest?path-prefix=en" alt="" width="32" height="32" loading="lazy" decoding="async"></span><span class="home-tool-text"><b>Highscores</b><small>Ranking de experiência e de skills</small></span><span class="home-tool-arrow" aria-hidden="true">→</span></a></li>
+        <li style="--i:3"><a class="home-tool" href="#guild"><span class="home-tool-sprite"><img src="https://static.wikia.nocookie.net/tibia/images/4/4f/Demon_Shield.gif/revision/latest?path-prefix=en" alt="" width="32" height="32" loading="lazy" decoding="async"></span><span class="home-tool-text"><b>Guilds</b><small>Membros, cargos e quem está online</small></span><span class="home-tool-arrow" aria-hidden="true">→</span></a></li>
+        <li style="--i:4"><a class="home-tool" href="#war"><span class="home-tool-sprite"><img src="https://static.wikia.nocookie.net/tibia/images/4/40/Battle_Axe.gif/revision/latest?path-prefix=en" alt="" width="32" height="32" loading="lazy" decoding="async"></span><span class="home-tool-text"><b>War de guilds</b><small>Duas guilds frente a frente, online agora</small></span><span class="home-tool-arrow" aria-hidden="true">→</span></a></li>
+        <li style="--i:5"><a class="home-tool" href="#quests"><span class="home-tool-sprite"><img src="https://static.wikia.nocookie.net/tibia/images/9/9c/Treasure_Map.gif/revision/latest?path-prefix=en" alt="" width="32" height="32" loading="lazy" decoding="async"></span><span class="home-tool-text"><b>Quests</b><small>Guias e spoilers da TibiaWiki</small></span><span class="home-tool-arrow" aria-hidden="true">→</span></a></li>
+        <li style="--i:6"><a class="home-tool" href="#party"><span class="home-tool-sprite"><img src="https://static.wikia.nocookie.net/tibia/images/4/42/Party_Hat.gif/revision/latest?path-prefix=en" alt="" width="32" height="32" loading="lazy" decoding="async"></span><span class="home-tool-text"><b>XP compartilhada</b><small>Faixa de nível da party e jogadores compatíveis</small></span><span class="home-tool-arrow" aria-hidden="true">→</span></a></li>
+        <li style="--i:7"><a class="home-tool" href="#loot"><span class="home-tool-sprite"><img src="https://static.wikia.nocookie.net/tibia/images/5/55/Crystal_Coin.gif/revision/latest?path-prefix=en" alt="" width="32" height="32" loading="lazy" decoding="async"></span><span class="home-tool-text"><b>Dividir loot</b><small>Quem paga e quem recebe depois da hunt</small></span><span class="home-tool-arrow" aria-hidden="true">→</span></a></li>
+        <li style="--i:8"><a class="home-tool" href="#damage"><span class="home-tool-sprite"><img src="https://static.wikia.nocookie.net/tibia/images/1/1b/Giant_Sword.gif/revision/latest?path-prefix=en" alt="" width="32" height="32" loading="lazy" decoding="async"></span><span class="home-tool-text"><b>Dano e builds</b><small>Duas builds da mesma vocação, lado a lado</small></span><span class="home-tool-arrow" aria-hidden="true">→</span></a></li>
+      </ul>
     </div>
-    <div class="carousel-controls" aria-label="Controles do carrossel">
-      <button type="button" id="slide-prev" aria-label="Tela anterior">‹</button>
-      <span id="slide-count" class="slide-count" aria-live="polite">01 / 01</span>
-      <button type="button" id="slide-pause" aria-label="Pausar rotação" aria-pressed="false">Ⅱ</button>
-      <button type="button" id="slide-next" aria-label="Próxima tela">›</button>
-    </div>
+    <div class="home-block">
+      <h2>No canal RPUTUH</h2>
+      <div class="home-media">
+        <article class="home-card stream-widget" id="stream-widget" aria-label="Transmissão da Twitch">
+          <div class="home-card-head"><span class="stream-status-dot" aria-hidden="true"></span><h3>Live na Twitch</h3><span id="stream-status" class="stream-status" aria-live="polite">Conectando…</span></div>
+          <div class="stream-frame-clip"><div id="twitch-player"></div></div>
+        </article>
+        <article class="home-card" id="news-slide" aria-labelledby="news-heading">
+          <div class="home-card-head"><h3 id="news-heading">Notícia do Tibia.com</h3></div>
+          <p class="news-title" id="news-title">Carregando a notícia mais recente…</p>
+          <p class="news-summary" id="news-summary"></p>
+          <p class="news-date" id="news-date"></p>
+          <a class="home-link" id="news-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Ler no Tibia.com ↗</a>
+        </article>
+        <article class="home-card youtube-widget" id="youtube-widget" aria-labelledby="youtube-heading">
+          <div class="home-card-head"><h3 id="youtube-heading">Vídeo do canal</h3></div>
+          <div id="youtube-player" class="youtube-player"></div>
+          <p class="youtube-title" id="youtube-video-title"></p>
+          <a class="home-link" href="https://www.youtube.com/@rputuh" target="_blank" rel="noopener noreferrer">Ver todos no YouTube ↗</a>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -1161,11 +1207,8 @@ const questPageCache = new Map();
 const questTranslationCache = new Map();
 let questPreservedTerms = [];
 let streamLive = false;
-let activeSlide = 0;
 let lastYoutubeVideoId = '';
-let rotationPaused = false;
 let livePlayerMovedToPage = false;
-let slideTimer = null;
 const CATS = {experience:'Experiência', magiclevel:'Magic level', swordfighting:'Sword', axefighting:'Axe', clubfighting:'Club',
   distancefighting:'Distance', shielding:'Shielding', fishing:'Fishing', fistfighting:'Fist', achievements:'Conquistas',
   charmpoints:'Charm points', loyaltypoints:'Loyalty points'};
@@ -1180,8 +1223,6 @@ function renderClock() {
   const gameMinute = Math.floor((tibiaSeconds % 3600) / 60);
   $('#corner-tibia-time').textContent = `${pad(gameHour)}:${pad(gameMinute)}`;
 }
-function slideOrder() { return streamLive ? ['live', 'welcome', 'news', 'youtube'] : ['welcome', 'news', 'youtube']; }
-function slideCount() { return slideOrder().length; }
 async function loadLatestNewsSlide() {
   const title = $('#news-title');
   const summary = $('#news-summary');
@@ -1220,47 +1261,46 @@ function loadRandomYoutubeVideo() {
   const choices = YOUTUBE_VIDEOS.filter((video) => video.id !== lastYoutubeVideoId);
   const video = choices[Math.floor(Math.random() * choices.length)] || YOUTUBE_VIDEOS[0];
   lastYoutubeVideoId = video.id;
-  const frame = document.createElement('iframe');
-  frame.src = `https://www.youtube.com/embed/${video.id}?rel=0`;
-  frame.title = video.title;
-  frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-  frame.referrerPolicy = 'strict-origin-when-cross-origin';
-  frame.allowFullscreen = true;
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'youtube-thumb';
+  button.setAttribute('aria-label', `Assistir: ${video.title}`);
+  button.innerHTML = `<img src="https://i.ytimg.com/vi/${encodeURIComponent(video.id)}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="youtube-play" aria-hidden="true"></span>`;
+  button.addEventListener('click', () => {
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube.com/embed/${encodeURIComponent(video.id)}?rel=0&autoplay=1`;
+    frame.title = video.title;
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allowFullscreen = true;
+    $('#youtube-player').replaceChildren(frame);
+  }, { once: true });
   $('#youtube-video-title').textContent = video.title;
-  $('#youtube-player').replaceChildren(frame);
+  $('#youtube-player').replaceChildren(button);
 }
 function stopYoutubeVideo() { $('#youtube-player').replaceChildren(); }
-function renderSlide(index) {
-  const order = slideOrder();
-  const previousSlide = order[activeSlide];
-  const count = order.length;
-  activeSlide = ((index % count) + count) % count;
-  const currentSlide = order[activeSlide];
-  $('#welcome-slide').hidden = currentSlide !== 'welcome';
-  $('#news-slide').hidden = currentSlide !== 'news';
-  $('#youtube-slide').hidden = currentSlide !== 'youtube';
-  $('#live-slide').hidden = currentSlide !== 'live';
-  const panel = document.querySelector('.carousel-panel');
-  const showYoutube = currentSlide === 'youtube';
-  const showTwitch = currentSlide === 'live';
-  panel.classList.toggle('has-player', showYoutube || showTwitch);
-  panel.classList.toggle('has-youtube-player', showYoutube);
-  panel.classList.toggle('has-live-player', showTwitch);
-  if (showYoutube && (previousSlide !== 'youtube' || !$('#youtube-player').firstElementChild)) loadRandomYoutubeVideo();
-  else if (!showYoutube) stopYoutubeVideo();
-  $('#news-slide').setAttribute('aria-hidden', currentSlide === 'news' ? 'false' : 'true');
-  $('#youtube-slide').setAttribute('aria-hidden', showYoutube ? 'false' : 'true');
-  $('#live-slide').setAttribute('aria-hidden', showTwitch ? 'false' : 'true');
-  $('#slide-count').textContent = `0${activeSlide + 1} / 0${count}`;
-  $('#slide-prev').disabled = count < 2;
-  $('#slide-next').disabled = count < 2;
-  $('#slide-pause').disabled = count < 2;
+// Página inicial: jogadores online agora (TibiaData /worlds), com contagem animada.
+let homeStatsAt = 0;
+function countUp(el, target) {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !Number.isFinite(target)) { el.textContent = Number(target).toLocaleString('pt-BR'); return; }
+  const from = Number(el.dataset.value) || 0, start = performance.now(), dur = 900;
+  const step = (now) => {
+    const t = Math.min(1, (now - start) / dur), e = 1 - Math.pow(1 - t, 3);
+    el.textContent = Math.round(from + (target - from) * e).toLocaleString('pt-BR');
+    if (t < 1) requestAnimationFrame(step); else el.dataset.value = target;
+  };
+  requestAnimationFrame(step);
 }
-function startSlideRotation() {
-  clearInterval(slideTimer);
-  if (!rotationPaused && document.body.classList.contains('home-mode')) {
-    slideTimer = setInterval(() => renderSlide((activeSlide + 1) % slideCount()), 9000);
-  }
+async function loadHomeStats() {
+  if (Date.now() - homeStatsAt < 5 * 60 * 1000) return;
+  try {
+    const { worlds } = await api('/worlds');
+    const online = (worlds.regular_worlds || []).filter((w) => w.status === 'online');
+    homeStatsAt = Date.now();
+    countUp($('#home-online'), Number(worlds.players_online) || online.reduce((n, w) => n + (Number(w.players_online) || 0), 0));
+    countUp($('#home-worlds'), online.length);
+  } catch { $('.home-stat').hidden = true; }
 }
 function setLiveNavStatus(live, checking = false) {
   const label = checking ? 'Verificando…' : live ? 'Online' : 'Offline';
@@ -1269,21 +1309,15 @@ function setLiveNavStatus(live, checking = false) {
   link.classList.toggle('is-checking', checking);
   link.setAttribute('aria-label', `Live: ${label}`);
   link.title = live ? 'Assistir à live e abrir o chat' : `Canal ${label.toLowerCase()}`;
-  $('#nav-live-label').textContent = label;
+  $('#nav-live-label').textContent = checking ? 'Live…' : live ? 'Ao vivo' : 'Live offline';
 }
 function setStreamLive(live) {
-  const wasLive = streamLive;
-  const currentSlide = slideOrder()[activeSlide];
   streamLive = live;
   setLiveNavStatus(live);
   $('#stream-widget').classList.toggle('is-live', live);
   $('#stream-status').textContent = live ? 'AO VIVO' : 'Offline';
-  if (!live) { rotationPaused = false; $('#slide-pause').textContent = 'Ⅱ'; $('#slide-pause').setAttribute('aria-label', 'Pausar rotação'); }
-  const nextIndex = live && !wasLive ? 0 : (!live && wasLive ? Math.max(0, slideOrder().indexOf(currentSlide)) : activeSlide);
-  renderSlide(nextIndex);
   if (!live && livePlayerMovedToPage) returnLivePlayerToCarousel();
   if (!$('#p-live').classList.contains('hidden')) renderLivePage();
-  startSlideRotation();
 }
 function returnLivePlayerToCarousel() {
   if (livePlayerMovedToPage) {
@@ -1332,7 +1366,6 @@ function renderLivePage() {
   $('#live-page-chat').src = `https://www.twitch.tv/embed/${TWITCH_CHANNEL}/chat?parent=${encodeURIComponent(host)}&darkpopout`;
   try { twitchPlayer?.play(); } catch {}
 }
-$('#live-slide').addEventListener('click', () => go('live'));
 let twitchScriptState = 'ocioso';
 function initTwitchEmbed() {
   if (twitchPlayer) return;
@@ -1371,15 +1404,6 @@ function initTwitchEmbed() {
   twitchPlayer.addEventListener(Twitch.Player.ONLINE, () => setStreamLive(true));
   twitchPlayer.addEventListener(Twitch.Player.OFFLINE, () => setStreamLive(false));
 }
-$('#slide-prev').addEventListener('click', () => { renderSlide(activeSlide - 1); startSlideRotation(); });
-$('#slide-next').addEventListener('click', () => { renderSlide(activeSlide + 1); startSlideRotation(); });
-$('#slide-pause').addEventListener('click', () => {
-  rotationPaused = !rotationPaused;
-  $('#slide-pause').textContent = rotationPaused ? '▶' : 'Ⅱ';
-  $('#slide-pause').setAttribute('aria-label', rotationPaused ? 'Retomar rotação' : 'Pausar rotação');
-  startSlideRotation();
-});
-
 const cache = new Map();
 async function api(path) {
   if (cache.has(path)) return cache.get(path);
@@ -1466,23 +1490,21 @@ async function go(h, remember = true) {
     returnLivePlayerToCarousel();
     document.body.classList.add('home-mode');
     showTab('char');
-    renderSlide(activeSlide);
+    if (!$('#youtube-player').firstElementChild) loadRandomYoutubeVideo();
+    loadHomeStats();
     document.querySelectorAll('.top-links [data-route]').forEach((a) => {
       if (a.dataset.route === 'home') a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
     document.querySelector('#community-dropdown')?.classList.remove('has-current');
     if (remember) setHash('home');
-    startSlideRotation();
     initTwitchEmbed();
     return;
   }
   returnLivePlayerToCarousel();
   document.body.classList.remove('home-mode');
-  clearInterval(slideTimer);
 
   stopYoutubeVideo();
-  document.querySelector('.carousel-panel').classList.remove('has-player', 'has-youtube-player', 'has-live-player');
   const t = ['char', 'world', 'scores', 'guild', 'war', 'quests', 'party', 'loot', 'damage', 'about', 'live'].includes(tab) ? tab : 'char';
   const safeDecode = (s) => { try { return decodeURIComponent(s); } catch { return s; } };
   const val = arg ? safeDecode(arg) : '';
@@ -1491,7 +1513,7 @@ async function go(h, remember = true) {
   try {
     if (t === 'live') { initTwitchEmbed(); renderLivePage(); }
     if (t === 'damage' && !damageVocationConfirmed) openDamageVocationPicker();
-    if (t === 'char' && val) { document.querySelector('[data-form=char] input').value = val; await loadChar(val); }
+    if (t === 'char' && val) { document.querySelector('#p-char [data-form=char] input').value = val; await loadChar(val); }
     if (t === 'guild' && val) { document.querySelector('[data-form=guild] input').value = val; await loadGuild(val); }
     if (t === 'war') { const [, w, gs] = h.split('/'); await openWar(w ? safeDecode(w) : '', gs ? gs.split('|').map(safeDecode).filter(Boolean) : []); }
     if (t === 'party' && val) { document.querySelector('[data-form=party] input').value = val; await findParty(val); }
