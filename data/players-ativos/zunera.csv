@@ -1,6 +1,6 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Abysmalsk,abysmalsk,Zunera,51,Master Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-20T09:58:14Z,,pending
-Ace Carlin Vraku,ace carlin vraku,Zunera,8,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
+Ace Carlin Vraku,ace carlin vraku,Zunera,8,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-17T17:53:56Z,,pending
 Adaligrith Nobasteyel,adaligrith nobasteyel,Zunera,19,Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Ados Trokin,ados trokin,Zunera,36,Elder Druid,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
 Ael Rain,ael rain,Zunera,26,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
@@ -62,7 +62,7 @@ Draxler Nightbane,draxler nightbane,Zunera,693,Royal Paladin,,,,,,,,,,2026-12-07
 Draxler Unknow,draxler unknow,Zunera,1103,Royal Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Druid Penguin,druid penguin,Zunera,30,Elder Druid,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Duduzeiirah,duduzeiirah,Zunera,328,Royal Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
-Dustedy,dustedy,Zunera,1201,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-16T13:28:33Z,,pending
+Dustedy,dustedy,Zunera,1201,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-17T17:53:56Z,,pending
 Edthur Zath,edthur zath,Zunera,50,Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Eir Healer,eir healer,Zunera,1142,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T06:40:07Z,,pending
 Elcisarro,elcisarro,Zunera,92,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
@@ -95,7 +95,7 @@ Gothrulk,gothrulk,Zunera,702,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-
 Guel Sard,guel sard,Zunera,25,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Heif Daron,heif daron,Zunera,1174,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-23T02:43:04Z,,pending
 Hunteman Knight,hunteman knight,Zunera,775,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-05T10:38:21Z,,pending
-Hustoo,hustoo,Zunera,121,Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
+Hustoo,hustoo,Zunera,121,Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-17T17:53:56Z,,pending
 Ibiza Capone,ibiza capone,Zunera,46,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Ilbor Assoprando,ilbor assoprando,Zunera,82,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Itin,itin,Zunera,950,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-04T16:56:42Z,,pending
@@ -116,7 +116,7 @@ Konan Mood,konan mood,Zunera,7,Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-08T1
 Kratos Wrath,kratos wrath,Zunera,376,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
 Krawk Sider,krawk sider,Zunera,510,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-08T18:12:42Z,,pending
 Kuarlito Insanu,kuarlito insanu,Zunera,368,Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
-Lepookie,lepookie,Zunera,1120,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-08T18:12:42Z,,pending
+Lepookie,lepookie,Zunera,1122,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
 Leri Aurera,leri aurera,Zunera,22,Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Lil Beard,lil beard,Zunera,66,Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Lilikazinha Lika,lilikazinha lika,Zunera,25,Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-14T22:19:43Z,,pending
@@ -166,6 +166,7 @@ Pumotank,pumotank,Zunera,301,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-
 Rafael Covre,rafael covre,Zunera,164,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Ray Palace,ray palace,Zunera,6,None,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Reicorreios,reicorreios,Zunera,8,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
+Reienviou,reienviou,Zunera,8,Knight,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Reinaarea,reinaarea,Zunera,8,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 Reinojogo,reinojogo,Zunera,8,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-13T15:55:28Z,,pending
 Reitudo,reitudo,Zunera,8,Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-29T13:17:49Z,,pending
@@ -232,6 +233,7 @@ Xytz Legendary,xytz legendary,Zunera,48,Royal Paladin,,,,,,,,,,2026-11-21T01:28:
 Zankzkov Flei,zankzkov flei,Zunera,1672,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-16T13:28:33Z,,pending
 Zath Ehlor,zath ehlor,Zunera,9,Sorcerer,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Zely Fox,zely fox,Zunera,26,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
+Zero Bluur,zero bluur,Zunera,18,Druid,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Zero Skillz,zero skillz,Zunera,31,Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Zex on Aurera,zex on aurera,Zunera,20,Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Zinho Rook,zinho rook,Zunera,8,None,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
