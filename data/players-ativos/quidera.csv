@@ -1,7 +1,7 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Aaletz,aaletz,Quidera,610,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-09T03:43:18Z,,pending
 Aasta,aasta,Quidera,41,Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Abbess Alexa,abbess alexa,Quidera,734,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T18:04:39Z,,pending
+Abbess Alexa,abbess alexa,Quidera,738,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Abel Eduardo Wizeriano,abel eduardo wizeriano,Quidera,162,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Abra Malty,abra malty,Quidera,150,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-08T18:12:42Z,,pending
 Abratoss,abratoss,Quidera,1038,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
@@ -42,7 +42,7 @@ Akumil Anary,akumil anary,Quidera,99,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z
 Akune Saint,akune saint,Quidera,707,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T18:04:39Z,,pending
 Akurionat Merya,akurionat merya,Quidera,171,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-27T19:27:11Z,,pending
 Alannos Aleo,alannos aleo,Quidera,8,Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-30T03:23:54Z,,pending
-Alapaldin,alapaldin,Quidera,165,Royal Paladin,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-16T13:28:33Z,,pending
+Alapaldin,alapaldin,Quidera,166,Royal Paladin,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-17T21:59:48Z,,pending
 Alazyesan,alazyesan,Quidera,128,Elder Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T21:49:38Z,,pending
 Albondiguitha,albondiguitha,Quidera,199,Master Sorcerer,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
 Aldonil Kharien,aldonil kharien,Quidera,100,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
@@ -64,7 +64,7 @@ Alex The Blessed,alex the blessed,Quidera,844,Elite Knight,,,,,,,,,,2026-11-11T1
 Alex xepnat,alex xepnat,Quidera,22,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Alexander Wiz,alexander wiz,Quidera,151,Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Alexandra Sun,alexandra sun,Quidera,751,Elder Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-05T10:38:21Z,,pending
-Alexito Frigo Hur,alexito frigo hur,Quidera,260,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-15T05:00:22Z,,pending
+Alexito Frigo Hur,alexito frigo hur,Quidera,260,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Aleya Silakaldu,aleya silakaldu,Quidera,345,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T22:57:57Z,,pending
 Alezandehr,alezandehr,Quidera,292,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T01:30:35Z,,pending
 Alfa Urus,alfa urus,Quidera,8,Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
@@ -85,7 +85,7 @@ Amanda Fortalece,amanda fortalece,Quidera,409,Elite Knight,,,,,,,,,,2026-11-14T0
 Amentis,amentis,Quidera,10,Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Amjz,amjz,Quidera,1041,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T13:23:28Z,,pending
 Anaisha,anaisha,Quidera,131,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
-Anao Ignorante,anao ignorante,Quidera,609,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
+Anao Ignorante,anao ignorante,Quidera,622,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Anarky Dhez,anarky dhez,Quidera,124,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Ancient Deer,ancient deer,Quidera,202,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-16T13:28:33Z,,pending
 Ancient Jeras,ancient jeras,Quidera,239,Exalted Monk,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-17T17:53:56Z,,pending
@@ -106,6 +106,7 @@ Anji Fallen Monk,anji fallen monk,Quidera,93,Exalted Monk,,,,,,,,,,2026-11-14T17
 Anka Mara,anka mara,Quidera,375,Exalted Monk,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Anne Nielit,anne nielit,Quidera,25,Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Anny Farbel,anny farbel,Quidera,67,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-22T16:14:16Z,,pending
+Anomia,anomia,Quidera,150,Elder Druid,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Anonymous Saint,anonymous saint,Quidera,698,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:49:38Z,,pending
 Ant king Beru,ant king beru,Quidera,235,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
 Anthonys Tiempos,anthonys tiempos,Quidera,7,Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -121,7 +122,7 @@ Apolo Von Ndrangheta,apolo von ndrangheta,Quidera,330,Elder Druid,,,,,,,,,,2026-
 Ar Eye El,ar eye el,Quidera,835,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-13T15:55:28Z,,pending
 Araana Nallan,araana nallan,Quidera,110,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-10T07:35:59Z,,pending
 Arack The Wizard,arack the wizard,Quidera,469,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
-Arakxis,arakxis,Quidera,889,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T21:43:41Z,,pending
+Arakxis,arakxis,Quidera,910,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Araneaeh,araneaeh,Quidera,136,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
 Aranwi,aranwi,Quidera,1326,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T01:30:35Z,,pending
 Arcai,arcai,Quidera,1123,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T01:30:35Z,,pending
@@ -147,7 +148,7 @@ Armack Bael,armack bael,Quidera,516,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2
 Armando Waka,armando waka,Quidera,921,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-06T21:49:38Z,,pending
 Aron darkness,aron darkness,Quidera,162,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T06:40:07Z,,pending
 Arriih,arriih,Quidera,254,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-10T07:35:59Z,,pending
-Arth Grindelwald,arth grindelwald,Quidera,1271,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-11T01:30:35Z,,pending
+Arth Grindelwald,arth grindelwald,Quidera,1274,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-17T21:59:48Z,,pending
 Arthos Dagih,arthos dagih,Quidera,240,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Arturo the Emperor,arturo the emperor,Quidera,103,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Aruam,aruam,Quidera,69,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
@@ -159,7 +160,7 @@ Asassin batoosia,asassin batoosia,Quidera,287,Elite Knight,,,,,,,,,,2026-11-21T0
 Ascendant Skyline,ascendant skyline,Quidera,8,Monk,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Asellyox,asellyox,Quidera,10,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-26T13:51:10Z,,pending
 Asesina Nocturna,asesina nocturna,Quidera,91,Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-26T22:57:57Z,,pending
-Asgaard Amarth,asgaard amarth,Quidera,793,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
+Asgaard Amarth,asgaard amarth,Quidera,794,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Ashersitow,ashersitow,Quidera,80,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Aspion Anto,aspion anto,Quidera,101,Master Sorcerer,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Asrafell,asrafell,Quidera,320,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-17T17:53:56Z,,pending
@@ -167,7 +168,7 @@ Assasin of Sucre,assasin of sucre,Quidera,228,Elder Druid,,,,,,,,,,2026-11-17T15
 Assassin Panda,assassin panda,Quidera,714,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-10T07:35:59Z,,pending
 Assassin Stylex,assassin stylex,Quidera,214,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Asta Sem Magia,asta sem magia,Quidera,624,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-13T15:55:28Z,,pending
-Astaniel Huwenry,astaniel huwenry,Quidera,467,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Astaniel Huwenry,astaniel huwenry,Quidera,468,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Asten Shaogar,asten shaogar,Quidera,86,Royal Paladin,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Asthyn,asthyn,Quidera,34,Master Sorcerer,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-11T01:30:35Z,,pending
 Astoek,astoek,Quidera,215,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-26T22:57:57Z,,pending
@@ -212,7 +213,7 @@ Baby Ade,baby ade,Quidera,155,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-
 Baby Errepe,baby errepe,Quidera,8,Monk,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
 Baby Ice,baby ice,Quidera,113,Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Bacteryy,bacteryy,Quidera,239,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
-Bad Bernice,bad bernice,Quidera,1317,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
+Bad Bernice,bad bernice,Quidera,1323,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Bad Conejo,bad conejo,Quidera,221,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Badjack,badjack,Quidera,47,Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Bag Of Potatoes,bag of potatoes,Quidera,142,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-20T01:45:50Z,,pending
@@ -247,9 +248,9 @@ Beesito,beesito,Quidera,481,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-
 Belico Sio Retired,belico sio retired,Quidera,228,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Bellozi,bellozi,Quidera,496,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
 Belse Sio,belse sio,Quidera,134,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
-Bemjamin,bemjamin,Quidera,689,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-16T13:28:33Z,,pending
+Bemjamin,bemjamin,Quidera,690,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-17T21:59:48Z,,pending
 Ben Tezampo,ben tezampo,Quidera,524,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-24T02:53:54Z,,pending
-Benfork,benfork,Quidera,1186,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-09T03:43:18Z,,pending
+Benfork,benfork,Quidera,1195,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Beniut Pall,beniut pall,Quidera,317,Royal Paladin,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Berraconiense,berraconiense,Quidera,106,Master Sorcerer,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Berrinchitoos,berrinchitoos,Quidera,559,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-28T21:42:46Z,,pending
@@ -270,7 +271,7 @@ Blackkjack,blackkjack,Quidera,727,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,20
 Blackzivall,blackzivall,Quidera,668,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Blade Zik,blade zik,Quidera,10,Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Blak Asaka,blak asaka,Quidera,1088,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-11T01:30:35Z,,pending
-Blanxxx,blanxxx,Quidera,145,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
+Blanxxx,blanxxx,Quidera,163,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-17T21:59:48Z,,pending
 Blas Shye,blas shye,Quidera,9,Sorcerer,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Blasstir,blasstir,Quidera,61,Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-26T04:08:20Z,,pending
 Blaze Face,blaze face,Quidera,53,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
@@ -283,7 +284,7 @@ Blokii Mamonk,blokii mamonk,Quidera,310,Exalted Monk,,,,,,,,,,2026-11-11T18:41:3
 Bloody Murderers,bloody murderers,Quidera,195,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-29T21:43:41Z,,pending
 Bloody Nameless,bloody nameless,Quidera,761,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Blu Cross,blu cross,Quidera,231,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-05T20:24:23Z,,pending
-Blue Asessin,blue asessin,Quidera,298,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-15T05:00:22Z,,pending
+Blue Asessin,blue asessin,Quidera,307,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-17T21:59:48Z,,pending
 Blue Pulaski,blue pulaski,Quidera,267,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Bo Egill,bo egill,Quidera,198,Royal Paladin,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 Bodoqueiro caolho,bodoqueiro caolho,Quidera,516,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-27T19:27:11Z,,pending
@@ -302,7 +303,7 @@ Borggesz,borggesz,Quidera,520,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026
 Borreguero,borreguero,Quidera,81,Elite Knight,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Boss Smug,boss smug,Quidera,8,Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Bosy Akrobata,bosy akrobata,Quidera,518,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
-Bouncing Soul,bouncing soul,Quidera,84,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
+Bouncing Soul,bouncing soul,Quidera,85,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Boxiing Bala,boxiing bala,Quidera,919,Master Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-16T13:28:33Z,,pending
 Boy Fiit,boy fiit,Quidera,72,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-17T17:53:56Z,,pending
 Braba de Trinta,braba de trinta,Quidera,345,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-30T03:23:54Z,,pending
@@ -363,7 +364,7 @@ Capitan Mike,capitan mike,Quidera,913,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z
 Capitao Gangplank,capitao gangplank,Quidera,516,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T01:30:35Z,,pending
 Caprichosito,caprichosito,Quidera,120,Elder Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Capricor Nio,capricor nio,Quidera,23,Knight,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
-Captain Chunk Xilitla,captain chunk xilitla,Quidera,70,Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-28T21:42:46Z,,pending
+Captain Chunk Xilitla,captain chunk xilitla,Quidera,80,Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-17T21:59:48Z,,pending
 Captain Long Jon,captain long jon,Quidera,305,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Caramelo de cristal,caramelo de cristal,Quidera,7,Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Caramelo de miel,caramelo de miel,Quidera,2,Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
@@ -386,6 +387,7 @@ Cassin Leik,cassin leik,Quidera,19,Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-
 Castrk,castrk,Quidera,488,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
 Catalika,catalika,Quidera,296,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Cathqid,cathqid,Quidera,65,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-08T18:12:42Z,,pending
+Cawuamonk,cawuamonk,Quidera,51,Exalted Monk,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Cazareins,cazareins,Quidera,92,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-26T22:57:57Z,,pending
 Cazikao,cazikao,Quidera,515,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
 Cazzper,cazzper,Quidera,151,Elder Druid,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
@@ -399,6 +401,7 @@ Cesarr Axie,cesarr axie,Quidera,271,Elite Knight,,,,,,,,,,2026-12-11T18:04:39Z,2
 Chacha Ed,chacha ed,Quidera,51,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Chakaniko,chakaniko,Quidera,271,Master Sorcerer,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-24T02:53:54Z,,pending
 Chama Asustada,chama asustada,Quidera,8,Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-29T13:17:49Z,,pending
+Chaos Rinna,chaos rinna,Quidera,151,Elder Druid,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Chapppy,chapppy,Quidera,11,Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Char Encendido,char encendido,Quidera,151,Elite Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Charlotte Sinester,charlotte sinester,Quidera,8,Sorcerer,,,,,,,,,,2026-11-24T14:49:26Z,2026-12-16T13:28:33Z,,pending
@@ -479,7 +482,7 @@ Creteus Infaldius,creteus infaldius,Quidera,190,Royal Paladin,,,,,,,,,,2026-11-2
 Cristal si,cristal si,Quidera,221,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Critical Pali,critical pali,Quidera,247,Royal Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Cronos Dark Archer,cronos dark archer,Quidera,110,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-18T17:13:21Z,,pending
-Crrechh,crrechh,Quidera,1196,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T21:43:41Z,,pending
+Crrechh,crrechh,Quidera,1211,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Crypt Construct,crypt construct,Quidera,8,Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-16T20:25:18Z,,pending
 Crystal house,crystal house,Quidera,56,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Crystal King,crystal king,Quidera,346,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T01:30:35Z,,pending
@@ -490,7 +493,7 @@ Cura Da Morte,cura da morte,Quidera,248,Elder Druid,,,,,,,,,,2026-11-13T21:59:42
 Curalo Mano,curalo mano,Quidera,312,Master Sorcerer,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
 Curlo Pown,curlo pown,Quidera,160,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Cuuboo Padroton,cuuboo padroton,Quidera,395,Elder Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
-Cyrano Camp,cyrano camp,Quidera,1023,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
+Cyrano Camp,cyrano camp,Quidera,1025,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Dady Bolts,dady bolts,Quidera,826,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-15T05:00:22Z,,pending
 Dady Panzon,dady panzon,Quidera,545,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Dala Swag,dala swag,Quidera,325,Master Sorcerer,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
@@ -514,7 +517,7 @@ Danwielas Yazarus,danwielas yazarus,Quidera,42,Knight,,,,,,,,,,2026-11-28T21:42:
 Danzalot,danzalot,Quidera,59,Master Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-12-07T03:25:09Z,,pending
 Dardo Powerz,dardo powerz,Quidera,767,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Dardo Uchiha,dardo uchiha,Quidera,558,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-28T21:42:46Z,,pending
-Dariot Xakenow,dariot xakenow,Quidera,395,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-17T17:53:56Z,,pending
+Dariot Xakenow,dariot xakenow,Quidera,396,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-17T17:53:56Z,,pending
 Dark Chino,dark chino,Quidera,353,Master Sorcerer,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
 Dark Clypeus,dark clypeus,Quidera,444,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-11T01:30:35Z,,pending
 Dark Tribute,dark tribute,Quidera,67,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
@@ -539,10 +542,10 @@ Deep Riddle,deep riddle,Quidera,850,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,
 Deep Spirit,deep spirit,Quidera,1214,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
 Deeportado,deeportado,Quidera,25,Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Def Nit,def nit,Quidera,445,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-09T03:43:18Z,,pending
-Deidad Assasin,deidad assasin,Quidera,719,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-16T13:28:33Z,,pending
+Deidad Assasin,deidad assasin,Quidera,720,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T21:59:48Z,,pending
 Deivisitos,deivisitos,Quidera,53,Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Deja Tepongo Ensio,deja tepongo ensio,Quidera,375,Elder Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
-Delder the Undying,delder the undying,Quidera,183,Elite Knight,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-11T01:30:35Z,,pending
+Delder the Undying,delder the undying,Quidera,189,Elite Knight,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-17T21:59:48Z,,pending
 Demnormar Letuss,demnormar letuss,Quidera,40,Elder Druid,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
 Demoledor Jinete,demoledor jinete,Quidera,58,Sorcerer,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-07T03:25:09Z,,pending
 Demond slayer,demond slayer,Quidera,23,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -554,7 +557,7 @@ Dente Tere,dente tere,Quidera,198,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026
 Derd Kyushavini,derd kyushavini,Quidera,52,Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-27T19:27:11Z,,pending
 Derder,derder,Quidera,1085,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T13:17:49Z,,pending
 Dereifoth Dogona,dereifoth dogona,Quidera,28,Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
-Derenius,derenius,Quidera,11,Monk,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
+Derenius,derenius,Quidera,19,Monk,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-17T21:59:48Z,,pending
 Dericao Doidao,dericao doidao,Quidera,92,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-16T13:28:33Z,,pending
 Derp Cursed,derp cursed,Quidera,152,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Derron Deaanis,derron deaanis,Quidera,1070,Royal Paladin,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
@@ -605,7 +608,7 @@ Drambor,drambor,Quidera,1023,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-
 Dran Akar,dran akar,Quidera,411,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
 Drax Wano,drax wano,Quidera,9,Druid,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Drayko Hood,drayko hood,Quidera,21,Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Drazann,drazann,Quidera,1655,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
+Drazann,drazann,Quidera,1656,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
 Dread Bjorn,dread bjorn,Quidera,755,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
 Dreiiks,dreiiks,Quidera,601,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-28T21:42:46Z,,pending
 Drek Monk,drek monk,Quidera,42,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
@@ -623,7 +626,7 @@ Duloth,duloth,Quidera,257,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-24
 Duvan Dark,duvan dark,Quidera,45,Sorcerer,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-21T01:28:19Z,,pending
 Duvex,duvex,Quidera,915,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Duydor,duydor,Quidera,1215,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
-Dvonn,dvonn,Quidera,97,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-13T15:55:28Z,,pending
+Dvonn,dvonn,Quidera,101,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-17T21:59:48Z,,pending
 Dy Belico,dy belico,Quidera,321,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-25T00:39:13Z,,pending
 Dyersitoh,dyersitoh,Quidera,1106,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-17T17:53:56Z,,pending
 Dylanz,dylanz,Quidera,1023,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-04T16:56:42Z,,pending
@@ -677,11 +680,11 @@ Eleseve Ink,eleseve ink,Quidera,69,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-
 Elf Vitinho,elf vitinho,Quidera,19,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-16T20:25:18Z,,pending
 Elfuriosyn,elfuriosyn,Quidera,8,Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Elgaltar,elgaltar,Quidera,561,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T23:10:05Z,,pending
-Elgana Leox,elgana leox,Quidera,8,Monk,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
+Elgana Leox,elgana leox,Quidera,8,Monk,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-17T21:59:48Z,,pending
 Elin Thor,elin thor,Quidera,219,Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Elistan Longbow,elistan longbow,Quidera,1094,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Elite Jash,elite jash,Quidera,167,Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
-Elite Prosito,elite prosito,Quidera,166,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-16T13:28:33Z,,pending
+Elite Prosito,elite prosito,Quidera,166,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T21:59:48Z,,pending
 Elite Ramses,elite ramses,Quidera,425,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-07T03:25:09Z,,pending
 Elite Rebior,elite rebior,Quidera,274,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-11T01:30:35Z,,pending
 Elite Sensationz,elite sensationz,Quidera,991,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
@@ -689,7 +692,7 @@ Eliteknight Sinexeta,eliteknight sinexeta,Quidera,528,Elite Knight,,,,,,,,,,2026
 Eliteus,eliteus,Quidera,578,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T11:13:45Z,,pending
 Elixe Lilpliixlsz,elixe lilpliixlsz,Quidera,756,Elder Druid,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-17T17:53:56Z,,pending
 Elizondov,elizondov,Quidera,260,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
-Ell Muppett,ell muppett,Quidera,518,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
+Ell Muppett,ell muppett,Quidera,519,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
 Ellalo Oscuro,ellalo oscuro,Quidera,59,Exalted Monk,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Ellanoteama,ellanoteama,Quidera,428,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-07T03:25:09Z,,pending
 Ellon Monks,ellon monks,Quidera,1282,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
@@ -700,7 +703,7 @@ Elmasmanco,elmasmanco,Quidera,100,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,
 Elmocho Camp,elmocho camp,Quidera,639,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-09T03:43:18Z,,pending
 Elodryns,elodryns,Quidera,415,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-12T18:21:40Z,,pending
 Elperronn,elperronn,Quidera,35,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
-Elquema dro,elquema dro,Quidera,380,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-12-06T03:13:04Z,,pending
+Elquema dro,elquema dro,Quidera,383,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-12-17T21:59:48Z,,pending
 Elquemon,elquemon,Quidera,24,Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Elsananos,elsananos,Quidera,53,Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-24T02:53:54Z,,pending
 Elsico,elsico,Quidera,307,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-22T06:40:07Z,,pending
@@ -723,7 +726,7 @@ Enda klarik,enda klarik,Quidera,131,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12
 Endawyn,endawyn,Quidera,109,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Enfermero chevis,enfermero chevis,Quidera,320,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Enforia,enforia,Quidera,1763,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
-Enfrenta el viento,enfrenta el viento,Quidera,509,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
+Enfrenta el viento,enfrenta el viento,Quidera,516,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Enfrijoladas,enfrijoladas,Quidera,467,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-30T03:23:54Z,,pending
 Enkiyl,enkiyl,Quidera,540,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Enrico Druid,enrico druid,Quidera,466,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-17T17:53:56Z,,pending
@@ -773,7 +776,7 @@ Ez Hell,ez hell,Quidera,345,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-
 Fabb Scofield,fabb scofield,Quidera,519,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Faiht tehslayer,faiht tehslayer,Quidera,152,Elder Druid,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Fake Dani,fake dani,Quidera,83,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
-Falcon Timeless,falcon timeless,Quidera,862,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Falcon Timeless,falcon timeless,Quidera,861,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Falijara Trin,falijara trin,Quidera,192,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T06:40:07Z,,pending
 Fallen Prodigy,fallen prodigy,Quidera,436,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-15T05:00:22Z,,pending
 Falma Urus,falma urus,Quidera,382,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T03:13:04Z,,pending
@@ -800,7 +803,7 @@ Filthy Bacon,filthy bacon,Quidera,1418,Elite Knight,,,,,,,,,,2026-11-12T01:33:23
 Filthy Druid,filthy druid,Quidera,1252,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-09T03:43:18Z,,pending
 Finalkast,finalkast,Quidera,126,Master Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Fingolfiniar,fingolfiniar,Quidera,303,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-15T05:00:22Z,,pending
-Finoxz,finoxz,Quidera,301,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
+Finoxz,finoxz,Quidera,305,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Firanton Asten,firanton asten,Quidera,190,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-11T01:30:35Z,,pending
 Fishet The Saint,fishet the saint,Quidera,614,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
 Fiurdrecs,fiurdrecs,Quidera,356,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
@@ -809,18 +812,18 @@ Fivio Rain,fivio rain,Quidera,300,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026
 Fizharb,fizharb,Quidera,53,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Flaco exuberante,flaco exuberante,Quidera,355,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-07T03:25:09Z,,pending
 Flacoracing,flacoracing,Quidera,58,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
-Flacotronks Swag,flacotronks swag,Quidera,1666,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-13T15:55:28Z,,pending
+Flacotronks Swag,flacotronks swag,Quidera,1668,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-17T21:59:48Z,,pending
 Fleeting Hope,fleeting hope,Quidera,105,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-24T02:53:54Z,,pending
 Flippy Mas Belico,flippy mas belico,Quidera,931,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-24T02:53:54Z,,pending
 Floki skull,floki skull,Quidera,405,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-30T03:23:54Z,,pending
-Floki starck,floki starck,Quidera,1133,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-15T05:00:22Z,,pending
+Floki starck,floki starck,Quidera,1135,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T21:59:48Z,,pending
 Florenzis,florenzis,Quidera,179,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Foca Koreana,foca koreana,Quidera,427,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-07T03:25:09Z,,pending
 Forgotten Pjayy,forgotten pjayy,Quidera,376,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T23:10:05Z,,pending
 Fox Destruccion,fox destruccion,Quidera,24,Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Fragile Geckoe,fragile geckoe,Quidera,1450,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-11T18:04:39Z,,pending
 Franky inv,franky inv,Quidera,271,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Fray Lorula,fray lorula,Quidera,177,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
+Fray Lorula,fray lorula,Quidera,184,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Fredo Sacquet,fredo sacquet,Quidera,6,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-17T17:53:56Z,,pending
 Freesmoke,freesmoke,Quidera,155,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-07T03:25:09Z,,pending
 Frev Pugis,frev pugis,Quidera,38,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
@@ -830,7 +833,7 @@ Frikimodofoca,frikimodofoca,Quidera,8,Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-
 Fripa,fripa,Quidera,59,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-12T18:21:40Z,,pending
 Fron Clan,fron clan,Quidera,9,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-05T20:24:23Z,,pending
 Fronix Saint,fronix saint,Quidera,211,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-11T01:30:35Z,,pending
-Froszhinho,froszhinho,Quidera,425,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-13T15:55:28Z,,pending
+Froszhinho,froszhinho,Quidera,431,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
 Fuego laz,fuego laz,Quidera,194,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T03:13:04Z,,pending
 Fuerza Blackstone,fuerza blackstone,Quidera,360,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-15T05:00:22Z,,pending
 Fuerza Guerrera,fuerza guerrera,Quidera,360,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
@@ -846,7 +849,7 @@ Galasi,galasi,Quidera,90,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-14T
 Galki Sakan,galki sakan,Quidera,32,Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-07T03:25:09Z,,pending
 Galkita,galkita,Quidera,42,Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Galletita Mood,galletita mood,Quidera,131,Elder Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-13T15:55:28Z,,pending
-Gandallaf,gandallaf,Quidera,614,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-13T15:55:28Z,,pending
+Gandallaf,gandallaf,Quidera,618,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-17T21:59:48Z,,pending
 Gaoler,gaoler,Quidera,808,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-10T07:35:59Z,,pending
 Gara Bellmon,gara bellmon,Quidera,858,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Garbage Ek,garbage ek,Quidera,260,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T18:04:39Z,,pending
@@ -856,7 +859,7 @@ Gato fresco,gato fresco,Quidera,257,Exalted Monk,,,,,,,,,,2026-12-15T05:00:22Z,2
 Gattita Didi,gattita didi,Quidera,59,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Gawin Elerio,gawin elerio,Quidera,420,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-30T03:23:54Z,,pending
 Gean Lostana,gean lostana,Quidera,90,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-23T02:43:04Z,,pending
-Geinsz,geinsz,Quidera,273,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-11T18:04:39Z,,pending
+Geinsz,geinsz,Quidera,284,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-17T21:59:48Z,,pending
 Gellelys,gellelys,Quidera,93,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Geminis No Saga,geminis no saga,Quidera,905,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
 General Klaus,general klaus,Quidera,487,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-30T15:18:55Z,,pending
@@ -879,7 +882,7 @@ Glitzy,glitzy,Quidera,8,Sorcerer,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:
 Goblinslayery,goblinslayery,Quidera,155,Elder Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Goda Rass,goda rass,Quidera,110,Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-09T03:43:18Z,,pending
 Goded Fist,goded fist,Quidera,228,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
-Gods Nemesis,gods nemesis,Quidera,493,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-06T03:13:04Z,,pending
+Gods Nemesis,gods nemesis,Quidera,499,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-17T21:59:48Z,,pending
 Gold Paxlof Karateka,gold paxlof karateka,Quidera,808,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-11T01:30:35Z,,pending
 Golden Outfit Incoming,golden outfit incoming,Quidera,112,Royal Paladin,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Goldenzito,goldenzito,Quidera,91,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
@@ -906,12 +909,12 @@ Gtska Wizard,gtska wizard,Quidera,702,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:
 Gu Too,gu too,Quidera,1319,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-24T02:53:54Z,,pending
 Guard of Cruelty,guard of cruelty,Quidera,393,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-27T19:27:11Z,,pending
 Guayomix,guayomix,Quidera,296,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-09T03:43:18Z,,pending
-Gudnight,gudnight,Quidera,1656,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
+Gudnight,gudnight,Quidera,1660,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Gunzsky,gunzsky,Quidera,436,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-12-06T21:49:38Z,,pending
 Gurranq,gurranq,Quidera,397,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Gustavo Motaa,gustavo motaa,Quidera,121,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Gutanas,gutanas,Quidera,1085,Elder Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-26T22:57:57Z,,pending
-Guzsplay,guzsplay,Quidera,266,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-16T13:28:33Z,,pending
+Guzsplay,guzsplay,Quidera,268,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-17T21:59:48Z,,pending
 Gwdy,gwdy,Quidera,42,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-17T17:53:56Z,,pending
 Gwynrad,gwynrad,Quidera,369,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-16T13:28:33Z,,pending
 Gyatso Monkk,gyatso monkk,Quidera,500,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-21T17:27:32Z,,pending
@@ -920,11 +923,11 @@ Gyoubu Masataka Oniwa,gyoubu masataka oniwa,Quidera,562,Elite Knight,,,,,,,,,,20
 Hades powerfull,hades powerfull,Quidera,53,Sorcerer,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Hadinus Dawujourio,hadinus dawujourio,Quidera,47,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-28T12:56:27Z,,pending
 Hael Hakes,hael hakes,Quidera,78,Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-11T01:30:35Z,,pending
-Haiisenbergg,haiisenbergg,Quidera,118,Elder Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
+Haiisenbergg,haiisenbergg,Quidera,125,Elder Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-17T21:59:48Z,,pending
 Haj Swift,haj swift,Quidera,1102,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
 Haj Tyr,haj tyr,Quidera,848,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-13T15:55:28Z,,pending
 Hakilez,hakilez,Quidera,596,Master Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-06T03:13:04Z,,pending
-Hakkam,hakkam,Quidera,457,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-15T05:00:22Z,,pending
+Hakkam,hakkam,Quidera,459,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
 Halzs Cronks,halzs cronks,Quidera,8,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-23T02:43:04Z,,pending
 Hammercrosz,hammercrosz,Quidera,148,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-29T21:43:41Z,,pending
 Hands Free,hands free,Quidera,328,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-24T14:49:26Z,,pending
@@ -942,7 +945,7 @@ Haztorion,haztorion,Quidera,648,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,20
 Hazzard Gray,hazzard gray,Quidera,1053,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T01:30:35Z,,pending
 Healphonse,healphonse,Quidera,559,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Heavenly demon Arthur,heavenly demon arthur,Quidera,176,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-27T19:27:11Z,,pending
-Hefanix Mowa,hefanix mowa,Quidera,462,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-06T21:49:38Z,,pending
+Hefanix Mowa,hefanix mowa,Quidera,466,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-17T21:59:48Z,,pending
 Helado Obscuro,helado obscuro,Quidera,324,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-15T05:00:22Z,,pending
 Hell Smoke,hell smoke,Quidera,261,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Hellzz Druid,hellzz druid,Quidera,724,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
@@ -988,9 +991,10 @@ Ibar cat,ibar cat,Quidera,48,Royal Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12
 Ibynxz Monk,ibynxz monk,Quidera,320,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-17T15:55:55Z,,pending
 Ick Brazzino,ick brazzino,Quidera,165,Exalted Monk,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Ideal Cure,ideal cure,Quidera,90,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-28T12:56:27Z,,pending
+Idwar,idwar,Quidera,50,Master Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Ighansterr,ighansterr,Quidera,344,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
 Ignacio fearless,ignacio fearless,Quidera,365,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
-Igno Blackstone,igno blackstone,Quidera,832,Elite Knight,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-13T15:55:28Z,,pending
+Igno Blackstone,igno blackstone,Quidera,833,Elite Knight,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-17T21:59:48Z,,pending
 Ignol Angar,ignol angar,Quidera,386,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-25T21:38:49Z,,pending
 Igor Olivera,igor olivera,Quidera,249,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Igor The Sniper,igor the sniper,Quidera,521,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-07T03:25:09Z,,pending
@@ -1009,7 +1013,7 @@ Im Luizin,im luizin,Quidera,1481,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-
 Im Rubblez,im rubblez,Quidera,796,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T18:04:39Z,,pending
 Im Vince,im vince,Quidera,1501,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Im Vinny,im vinny,Quidera,817,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
-Im Yuni,im yuni,Quidera,1483,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Im Yuni,im yuni,Quidera,1484,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Imhothep robacena,imhothep robacena,Quidera,668,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Imina Baraja,imina baraja,Quidera,49,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Implanon,implanon,Quidera,339,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
@@ -1020,7 +1024,7 @@ Ingineer,ingineer,Quidera,280,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-1
 Ingtimoo,ingtimoo,Quidera,222,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Inncineratusz,inncineratusz,Quidera,236,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Inombrable Der King,inombrable der king,Quidera,467,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-16T13:28:33Z,,pending
-Invader Codee,invader codee,Quidera,481,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
+Invader Codee,invader codee,Quidera,490,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Inversor Del Mal,inversor del mal,Quidera,958,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
 Iqudrik,iqudrik,Quidera,59,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-30T15:18:55Z,,pending
 Iris Fairyss,iris fairyss,Quidera,93,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
@@ -1034,7 +1038,7 @@ Isuka Kotori,isuka kotori,Quidera,66,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2
 Itachi blak,itachi blak,Quidera,148,Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Italloz,italloz,Quidera,891,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-13T15:55:28Z,,pending
 Ithorek,ithorek,Quidera,64,Royal Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
-Itz Dardox,itz dardox,Quidera,1081,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Itz Dardox,itz dardox,Quidera,1082,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Ixellita,ixellita,Quidera,28,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Iyumi Zoldyck,iyumi zoldyck,Quidera,201,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Jach Zorn,jach zorn,Quidera,279,Elite Knight,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
@@ -1081,7 +1085,7 @@ Jimmy Ackerman,jimmy ackerman,Quidera,498,Royal Paladin,,,,,,,,,,2026-11-13T16:1
 Jimmy le genie,jimmy le genie,Quidera,26,Sorcerer,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Jineska,jineska,Quidera,85,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Jinjer Lukyanova,jinjer lukyanova,Quidera,160,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
-Jireh Powerz,jireh powerz,Quidera,578,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
+Jireh Powerz,jireh powerz,Quidera,589,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-17T21:59:48Z,,pending
 Jirexthx,jirexthx,Quidera,14,Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Jisootz,jisootz,Quidera,1019,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-10T07:35:59Z,,pending
 Joaquinsitoo Flax,joaquinsitoo flax,Quidera,621,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-06T21:49:38Z,,pending
@@ -1094,10 +1098,11 @@ Jolly Rager,jolly rager,Quidera,425,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,
 Jolos Joel,jolos joel,Quidera,321,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-27T19:27:11Z,,pending
 Jona Veretta,jona veretta,Quidera,617,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T09:43:17Z,,pending
 Joni Camp,joni camp,Quidera,908,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-08T18:12:42Z,,pending
-Jonttre,jonttre,Quidera,1406,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
+Jonttre,jonttre,Quidera,1412,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Jos Glock,jos glock,Quidera,827,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
 Jose Luiz,jose luiz,Quidera,60,Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Josee bulll,josee bulll,Quidera,39,Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
+Josemitc,josemitc,Quidera,8,Druid,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Josephh,josephh,Quidera,1287,Master Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-19T00:19:21Z,,pending
 Jotha mo,jotha mo,Quidera,364,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Jozar,jozar,Quidera,111,Royal Paladin,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
@@ -1109,7 +1114,7 @@ Juice pilots,juice pilots,Quidera,325,Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,202
 Juicy Wave Damage,juicy wave damage,Quidera,80,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-22T16:14:16Z,,pending
 Juliette black arrow,juliette black arrow,Quidera,100,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-16T13:28:33Z,,pending
 Jummy Zenfist,jummy zenfist,Quidera,438,Exalted Monk,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-06T21:49:38Z,,pending
-Jun Med,jun med,Quidera,1163,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T09:43:17Z,,pending
+Jun Med,jun med,Quidera,1170,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Juncal Defender,juncal defender,Quidera,587,Royal Paladin,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-17T17:53:56Z,,pending
 June Lovejoy,june lovejoy,Quidera,216,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Jungle Jimz,jungle jimz,Quidera,1057,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-30T15:18:55Z,,pending
@@ -1140,10 +1145,12 @@ Kamack Thel,kamack thel,Quidera,105,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2
 Kamado Deark,kamado deark,Quidera,219,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-17T17:53:56Z,,pending
 Kamara Gratriene,kamara gratriene,Quidera,63,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-14T11:25:50Z,,pending
 Kamikaze Ninjaa,kamikaze ninjaa,Quidera,131,Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
+Kan Cerveeroo,kan cerveeroo,Quidera,74,Royal Paladin,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Kane Star,kane star,Quidera,256,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T03:13:04Z,,pending
 Kank Brutoo,kank brutoo,Quidera,8,Monk,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Kansuke Powerz,kansuke powerz,Quidera,689,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Kaos Tempest,kaos tempest,Quidera,329,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-14T22:19:43Z,,pending
+Karam Alivain,karam alivain,Quidera,94,Royal Paladin,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Karexman,karexman,Quidera,739,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-25T00:39:13Z,,pending
 Karla Valentina,karla valentina,Quidera,19,Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Karliato,karliato,Quidera,133,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
@@ -1169,10 +1176,10 @@ Ken Carsson,ken carsson,Quidera,180,Exalted Monk,,,,,,,,,,2026-11-20T01:45:50Z,2
 Kena Astret,kena astret,Quidera,8,Knight,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
 Kenshi Icebane,kenshi icebane,Quidera,8,Druid,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Keo Warrior,keo warrior,Quidera,764,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-08T18:12:42Z,,pending
-Keon da,keon da,Quidera,934,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
+Keon da,keon da,Quidera,937,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Kerprox,kerprox,Quidera,87,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Kerus Tind,kerus tind,Quidera,45,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
-Keryok Dane,keryok dane,Quidera,531,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-11T01:30:35Z,,pending
+Keryok Dane,keryok dane,Quidera,531,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-17T21:59:48Z,,pending
 Keven Bazukada,keven bazukada,Quidera,206,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-13T15:55:28Z,,pending
 Kevoren El Tirano,kevoren el tirano,Quidera,320,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Kexiangus,kexiangus,Quidera,44,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -1180,7 +1187,7 @@ Khacyl,khacyl,Quidera,71,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-26T0
 Khairos Godlike,khairos godlike,Quidera,1209,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-17T17:53:56Z,,pending
 Khalessi Dictadora,khalessi dictadora,Quidera,499,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-09T03:43:18Z,,pending
 Khalifa Ishtar,khalifa ishtar,Quidera,415,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
-Khaosz Silverbolt,khaosz silverbolt,Quidera,1388,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T21:43:41Z,,pending
+Khaosz Silverbolt,khaosz silverbolt,Quidera,1397,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Khaotica Sinester,khaotica sinester,Quidera,293,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Kharamazov,kharamazov,Quidera,153,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Khatriya,khatriya,Quidera,539,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-13T15:55:28Z,,pending
@@ -1249,7 +1256,7 @@ Krixcale,krixcale,Quidera,85,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11
 Kron Dader,kron dader,Quidera,8,Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Kroztty,kroztty,Quidera,481,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-15T05:00:22Z,,pending
 Kryptic Healz,kryptic healz,Quidera,564,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
-Kryptic Mage,kryptic mage,Quidera,857,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T01:30:35Z,,pending
+Kryptic Mage,kryptic mage,Quidera,862,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Ksanty,ksanty,Quidera,1221,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Kuba Spokojna Majowka,kuba spokojna majowka,Quidera,418,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-29T21:43:41Z,,pending
 Kumont,kumont,Quidera,97,Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -1284,11 +1291,11 @@ Lalinga Moo,lalinga moo,Quidera,8,Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15
 Lalinpablin,lalinpablin,Quidera,30,Sorcerer,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Lalo Ackerman,lalo ackerman,Quidera,532,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-20T18:35:38Z,,pending
 Lalo De Papel,lalo de papel,Quidera,156,Royal Paladin,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
-Lalonga Moo,lalonga moo,Quidera,787,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-09T03:43:18Z,,pending
+Lalonga Moo,lalonga moo,Quidera,792,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
 Lamas Chi,lamas chi,Quidera,940,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-23T02:43:04Z,,pending
 Lanegra Ramona,lanegra ramona,Quidera,47,Elder Druid,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Lany bad,lany bad,Quidera,40,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Lanza Vigas,lanza vigas,Quidera,45,Royal Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
+Lanza Vigas,lanza vigas,Quidera,46,Royal Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Lari Hana,lari hana,Quidera,48,Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Larvak,larvak,Quidera,262,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Lavuna,lavuna,Quidera,350,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-22T16:14:16Z,,pending
@@ -1324,7 +1331,7 @@ Lhuigyy,lhuigyy,Quidera,110,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-
 Libre Elite,libre elite,Quidera,129,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Lie Bie,lie bie,Quidera,52,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Lightbound,lightbound,Quidera,125,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
-Likidy Splitz,likidy splitz,Quidera,247,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
+Likidy Splitz,likidy splitz,Quidera,250,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-17T21:59:48Z,,pending
 Lil Poppers,lil poppers,Quidera,83,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-21T01:28:19Z,,pending
 Lilisen,lilisen,Quidera,150,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T22:57:57Z,,pending
 Lily Bonecrusher,lily bonecrusher,Quidera,394,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-05T20:24:23Z,,pending
@@ -1340,7 +1347,7 @@ Lith akayaa,lith akayaa,Quidera,113,Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-
 Lith Breth,lith breth,Quidera,331,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-21T09:43:17Z,,pending
 Littal koala,littal koala,Quidera,39,Elite Knight,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Little boi,little boi,Quidera,52,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-13T15:55:28Z,,pending
-Little Bubble,little bubble,Quidera,1131,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
+Little Bubble,little bubble,Quidera,1131,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Litttle boy,litttle boy,Quidera,94,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-18T07:20:56Z,,pending
 Livarith Gull,livarith gull,Quidera,66,Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-06T03:13:04Z,,pending
 Lives Kiojyn,lives kiojyn,Quidera,174,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-22T16:14:16Z,,pending
@@ -1352,7 +1359,7 @@ Longe moco mo,longe moco mo,Quidera,181,Exalted Monk,,,,,,,,,,2026-12-06T03:13:0
 Lord Alkan,lord alkan,Quidera,907,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Lord Burning One,lord burning one,Quidera,27,Master Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Lord Cacique,lord cacique,Quidera,548,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
-Lord Caedus,lord caedus,Quidera,204,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-15T21:01:09Z,,pending
+Lord Caedus,lord caedus,Quidera,227,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Lord Cardrian Hero,lord cardrian hero,Quidera,112,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-29T21:43:41Z,,pending
 Lord Carlos Hero,lord carlos hero,Quidera,375,Royal Paladin,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
 Lord Chakozo,lord chakozo,Quidera,277,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T01:30:35Z,,pending
@@ -1361,7 +1368,7 @@ Lord Daniel David,lord daniel david,Quidera,639,Elite Knight,,,,,,,,,,2026-11-18
 Lord Dark Bane,lord dark bane,Quidera,190,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Lord dextex,lord dextex,Quidera,167,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
 Lord Di Hero,lord di hero,Quidera,128,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-21T17:27:32Z,,pending
-Lord fear,lord fear,Quidera,31,Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
+Lord fear,lord fear,Quidera,33,Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-17T21:59:48Z,,pending
 Lord Jaralls,lord jaralls,Quidera,377,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Lord Kakdada,lord kakdada,Quidera,1166,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
 Lord Kiranor,lord kiranor,Quidera,149,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
@@ -1381,9 +1388,10 @@ Lu Morena,lu morena,Quidera,50,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11
 Lucan Thahre,lucan thahre,Quidera,56,Exalted Monk,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
 Lucass Camp,lucass camp,Quidera,1014,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-07T03:25:09Z,,pending
 Lucaz Camp,lucaz camp,Quidera,724,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-26T04:08:20Z,,pending
+Lucio Filomeno,lucio filomeno,Quidera,6,Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Luck Arty,luck arty,Quidera,716,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Lucy king,lucy king,Quidera,302,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
-Lucyfer Olbaidlde,lucyfer olbaidlde,Quidera,228,Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
+Lucyfer Olbaidlde,lucyfer olbaidlde,Quidera,229,Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Lucyok Loibarim,lucyok loibarim,Quidera,52,Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Ludhein,ludhein,Quidera,121,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Ludtovicoc,ludtovicoc,Quidera,150,Exalted Monk,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
@@ -1414,7 +1422,7 @@ Maanuelaa,maanuelaa,Quidera,173,Royal Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026
 Mad Danielxz,mad danielxz,Quidera,1447,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Mad Jacquie,mad jacquie,Quidera,665,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-07T03:25:09Z,,pending
 Mad Karma,mad karma,Quidera,734,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
-Mad Muppet,mad muppet,Quidera,808,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
+Mad Muppet,mad muppet,Quidera,809,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Mad Nol,mad nol,Quidera,846,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-23T02:43:04Z,,pending
 Mad Nol Bombinha,mad nol bombinha,Quidera,547,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
 Mad plate,mad plate,Quidera,640,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
@@ -1441,7 +1449,7 @@ Magne Ray,magne ray,Quidera,223,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026
 Magni Knight,magni knight,Quidera,455,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T13:23:28Z,,pending
 Magni Pala,magni pala,Quidera,47,Elder Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-09T03:43:18Z,,pending
 Magnis Howard,magnis howard,Quidera,170,Elite Knight,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
-Mago azesino,mago azesino,Quidera,253,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-15T05:00:22Z,,pending
+Mago azesino,mago azesino,Quidera,257,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-17T21:59:48Z,,pending
 Magrai,magrai,Quidera,294,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Maguiras Midnight,maguiras midnight,Quidera,136,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Mahoraga Avatar,mahoraga avatar,Quidera,708,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-23T02:43:04Z,,pending
@@ -1474,7 +1482,7 @@ Marcel Amaral,marcel amaral,Quidera,534,Exalted Monk,,,,,,,,,,2026-11-11T18:41:3
 Marco magic,marco magic,Quidera,42,Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Marcoxs,marcoxs,Quidera,41,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Marcoxs Ek,marcoxs ek,Quidera,578,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
-Mardy Buum,mardy buum,Quidera,590,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
+Mardy Buum,mardy buum,Quidera,592,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Mare Smith,mare smith,Quidera,22,Sorcerer,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Mareeba,mareeba,Quidera,421,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
 Maria Zambrano,maria zambrano,Quidera,223,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-20T01:45:50Z,,pending
@@ -1527,12 +1535,13 @@ Mestre de Travessuras,mestre de travessuras,Quidera,261,Elite Knight,,,,,,,,,,20
 Mestre Thi Rex,mestre thi rex,Quidera,943,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-21T17:27:32Z,,pending
 Metalblaze,metalblaze,Quidera,109,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T01:30:35Z,,pending
 Mexican Powerhouse,mexican powerhouse,Quidera,558,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T01:30:35Z,,pending
+Mexican Psycho,mexican psycho,Quidera,116,Master Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Mexicann Sniper,mexicann sniper,Quidera,21,Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Mezquite Monk,mezquite monk,Quidera,40,Exalted Monk,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Mi Shadday,mi shadday,Quidera,969,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
 Mia Lunaris,mia lunaris,Quidera,20,Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Miasis,miasis,Quidera,463,Master Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-30T15:18:55Z,,pending
-Michi Nocturno,michi nocturno,Quidera,426,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-09T03:43:18Z,,pending
+Michi Nocturno,michi nocturno,Quidera,429,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-17T21:59:48Z,,pending
 Mickeyss,mickeyss,Quidera,640,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Micky Heisenberg,micky heisenberg,Quidera,347,Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Mictlan tlatoani,mictlan tlatoani,Quidera,1224,Elite Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
@@ -1543,6 +1552,7 @@ Mighty Fissure,mighty fissure,Quidera,192,Master Sorcerer,,,,,,,,,,2026-11-20T09
 Migooos,migooos,Quidera,258,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-11T18:04:39Z,,pending
 Miguel Bain,miguel bain,Quidera,54,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Miguexmiguex,miguexmiguex,Quidera,280,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
+Miichie,miichie,Quidera,307,Exalted Monk,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Miiss Monday,miiss monday,Quidera,547,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-25T00:39:13Z,,pending
 Mijenca,mijenca,Quidera,465,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Mijoma,mijoma,Quidera,120,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-26T04:08:20Z,,pending
@@ -1553,7 +1563,7 @@ Miki Tormenta,miki tormenta,Quidera,119,Elder Druid,,,,,,,,,,2026-12-06T03:13:04
 Mikyjm,mikyjm,Quidera,826,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
 Mila Zoe,mila zoe,Quidera,119,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Milenart,milenart,Quidera,457,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-24T02:53:54Z,,pending
-Milkalima Swag,milkalima swag,Quidera,579,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-04T16:56:42Z,,pending
+Milkalima Swag,milkalima swag,Quidera,592,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-17T21:59:48Z,,pending
 Millonzki,millonzki,Quidera,800,Master Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-11T18:04:39Z,,pending
 Milluxx,milluxx,Quidera,512,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-13T15:55:28Z,,pending
 Milton Black,milton black,Quidera,240,Royal Paladin,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
@@ -1591,15 +1601,16 @@ Monja roja,monja roja,Quidera,320,Exalted Monk,,,,,,,,,,2026-12-05T20:24:23Z,202
 Monjelito,monjelito,Quidera,32,Monk,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Monk Armaso,monk armaso,Quidera,8,Monk,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Monk Dryzz,monk dryzz,Quidera,667,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
+Monk for poiandinqui,monk for poiandinqui,Quidera,11,Monk,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Monk ita,monk ita,Quidera,84,Exalted Monk,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
-Monk Project,monk project,Quidera,533,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-09T03:43:18Z,,pending
+Monk Project,monk project,Quidera,547,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Monkaner,monkaner,Quidera,348,Exalted Monk,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-15T05:00:22Z,,pending
 Monkblack,monkblack,Quidera,270,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
 Monkcai,monkcai,Quidera,18,Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Monkhairos,monkhairos,Quidera,171,Exalted Monk,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-07T03:25:09Z,,pending
 Monkon,monkon,Quidera,479,Exalted Monk,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Monster four,monster four,Quidera,58,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T13:51:10Z,,pending
-Montollitaaa,montollitaaa,Quidera,825,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
+Montollitaaa,montollitaaa,Quidera,827,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-17T21:59:48Z,,pending
 Mood Mach,mood mach,Quidera,32,Knight,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Mookn,mookn,Quidera,301,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T15:18:55Z,,pending
 Moon Entemoril,moon entemoril,Quidera,50,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-22T06:40:07Z,,pending
@@ -1607,7 +1618,7 @@ Moon Le,moon le,Quidera,279,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-2
 Morcyordeon Traza,morcyordeon traza,Quidera,35,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Morenoxz,morenoxz,Quidera,134,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-26T13:51:10Z,,pending
 Morgana Koschei,morgana koschei,Quidera,52,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
-Morghen,morghen,Quidera,975,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-16T13:28:33Z,,pending
+Morghen,morghen,Quidera,976,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-17T21:59:48Z,,pending
 Morigimara,morigimara,Quidera,78,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-20T01:45:50Z,,pending
 Morn Nathon,morn nathon,Quidera,245,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-29T21:43:41Z,,pending
 Morphyux,morphyux,Quidera,149,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
@@ -1620,7 +1631,7 @@ Mrnacho,mrnacho,Quidera,11,Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:
 Mrsaka,mrsaka,Quidera,704,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-06T03:13:04Z,,pending
 Mula Dee Carga,mula dee carga,Quidera,218,Elite Knight,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Muleque Sofredor,muleque sofredor,Quidera,131,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
-Multao Desumilde,multao desumilde,Quidera,1051,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Multao Desumilde,multao desumilde,Quidera,1054,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Mupasta,mupasta,Quidera,428,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T13:17:49Z,,pending
 Murdod,murdod,Quidera,520,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
 Muria Druid,muria druid,Quidera,106,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-15T05:00:22Z,,pending
@@ -1672,7 +1683,7 @@ Night Havokk,night havokk,Quidera,478,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z
 Night Magic,night magic,Quidera,491,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-07T03:25:09Z,,pending
 Nightmare Shiro,nightmare shiro,Quidera,53,Royal Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Nightmare stak,nightmare stak,Quidera,255,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
-Nightstream,nightstream,Quidera,355,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-16T13:28:33Z,,pending
+Nightstream,nightstream,Quidera,356,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-17T21:59:48Z,,pending
 Nigo Zaraki,nigo zaraki,Quidera,811,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-29T21:43:41Z,,pending
 Niinox Powerz,niinox powerz,Quidera,1184,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Niko Niko Ni,niko niko ni,Quidera,356,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
@@ -1686,8 +1697,8 @@ Ninja Rixi,ninja rixi,Quidera,986,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,
 Ninja Shujin,ninja shujin,Quidera,843,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-16T13:28:33Z,,pending
 Ninja Smashin,ninja smashin,Quidera,123,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Ninja Vorkolak,ninja vorkolak,Quidera,802,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-30T15:18:55Z,,pending
-Nino Farm,nino farm,Quidera,845,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
-Nino Powerz,nino powerz,Quidera,1012,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
+Nino Farm,nino farm,Quidera,845,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
+Nino Powerz,nino powerz,Quidera,1013,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Ninym Ralei,ninym ralei,Quidera,978,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
 Nivium,nivium,Quidera,56,Paladin,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
 Nixxgt,nixxgt,Quidera,782,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
@@ -1714,7 +1725,7 @@ Nubber Clubber,nubber clubber,Quidera,906,Royal Paladin,,,,,,,,,,2026-11-14T17:5
 Nuked Punch,nuked punch,Quidera,703,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
 Nustabut,nustabut,Quidera,1064,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-13T15:55:28Z,,pending
 Nyzzak,nyzzak,Quidera,224,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-21T01:28:19Z,,pending
-Oak Zoe,oak zoe,Quidera,1321,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Oak Zoe,oak zoe,Quidera,1325,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Oakulia,oakulia,Quidera,157,Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Obatala baba,obatala baba,Quidera,59,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-24T02:53:54Z,,pending
 Obbix,obbix,Quidera,1286,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
@@ -1772,11 +1783,11 @@ Pabintom,pabintom,Quidera,778,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-
 Pabliux Ux Druida,pabliux ux druida,Quidera,516,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-17T17:53:56Z,,pending
 Paco Pachekon,paco pachekon,Quidera,264,Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-24T02:53:54Z,,pending
 Pagor Catsuor,pagor catsuor,Quidera,396,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-20T18:35:38Z,,pending
-Paikujita,paikujita,Quidera,710,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-13T15:55:28Z,,pending
+Paikujita,paikujita,Quidera,711,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Pakyztan,pakyztan,Quidera,212,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Palade eternity,palade eternity,Quidera,658,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Paladina de Arco,paladina de arco,Quidera,221,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
-Paladyn Star,paladyn star,Quidera,737,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-11T01:30:35Z,,pending
+Paladyn Star,paladyn star,Quidera,741,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-17T21:59:48Z,,pending
 Pali Shico,pali shico,Quidera,481,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T03:13:04Z,,pending
 Palladino Alado,palladino alado,Quidera,595,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
 Pally Stylex,pally stylex,Quidera,478,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-11T18:04:39Z,,pending
@@ -1796,7 +1807,7 @@ Parala Frag,parala frag,Quidera,2,Paladin,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-
 Paralize Flax,paralize flax,Quidera,505,Elder Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Paralyzer Prime,paralyzer prime,Quidera,512,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-08T18:12:42Z,,pending
 Paramaeuro,paramaeuro,Quidera,175,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-23T02:43:04Z,,pending
-Paranoia is Back,paranoia is back,Quidera,124,Master Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-30T03:23:54Z,,pending
+Paranoia is Back,paranoia is back,Quidera,124,Master Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-17T21:59:48Z,,pending
 Pastelito beso deangel,pastelito beso deangel,Quidera,8,Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Pastorlibre,pastorlibre,Quidera,99,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-11T01:30:35Z,,pending
 Pataco Camp,pataco camp,Quidera,965,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
@@ -1839,10 +1850,11 @@ Plez,plez,Quidera,1021,Master Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-09T
 Plo Plo,plo plo,Quidera,1149,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-26T13:51:10Z,,pending
 Plotwist,plotwist,Quidera,25,Elder Druid,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Plune,plune,Quidera,327,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-29T21:43:41Z,,pending
-Pochi Zero,pochi zero,Quidera,400,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-13T15:55:28Z,,pending
+Pochi Zero,pochi zero,Quidera,406,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-17T21:59:48Z,,pending
 Pocket Pinball Player,pocket pinball player,Quidera,790,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Poderoso Kazioka,poderoso kazioka,Quidera,971,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T21:42:46Z,,pending
 Polenta Con Tuco,polenta con tuco,Quidera,64,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
+Pony Bradshaw,pony bradshaw,Quidera,116,Elite Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Popcornz,popcornz,Quidera,28,Knight,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Popito Melosito,popito melosito,Quidera,212,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-15T05:00:22Z,,pending
 Powiiz,powiiz,Quidera,502,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-29T21:43:41Z,,pending
@@ -1853,10 +1865,10 @@ Princess Isla,princess isla,Quidera,23,Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-
 Princess Sky,princess sky,Quidera,12,Sorcerer,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Princessa of Yeraly,princessa of yeraly,Quidera,255,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
 Procu,procu,Quidera,41,Exalted Monk,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
-Profesor Bacha,profesor bacha,Quidera,700,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Profesor Bacha,profesor bacha,Quidera,702,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Prometeus Imp,prometeus imp,Quidera,254,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Prothon Elos,prothon elos,Quidera,58,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-25T21:38:49Z,,pending
-Proximit Ink,proximit ink,Quidera,378,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
+Proximit Ink,proximit ink,Quidera,385,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Pruebaaaa,pruebaaaa,Quidera,155,Master Sorcerer,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-10T07:35:59Z,,pending
 Pucaxd,pucaxd,Quidera,44,Master Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Pulsera Markecik,pulsera markecik,Quidera,8,Knight,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
@@ -1874,7 +1886,7 @@ Quebra Dalota,quebra dalota,Quidera,746,Elder Druid,,,,,,,,,,2026-12-09T03:43:18
 Queenbella,queenbella,Quidera,737,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-15T05:00:22Z,,pending
 Quejeso,quejeso,Quidera,510,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T21:49:38Z,,pending
 Quemas Podria Decirleaella,quemas podria decirleaella,Quidera,7,Monk,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
-Queroio,queroio,Quidera,767,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T13:51:10Z,,pending
+Queroio,queroio,Quidera,770,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Quevedo Camp,quevedo camp,Quidera,1019,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T15:18:55Z,,pending
 Quevedo Viking,quevedo viking,Quidera,967,Master Sorcerer,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Quidera Down,quidera down,Quidera,8,Sorcerer,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-28T21:42:46Z,,pending
@@ -1914,7 +1926,7 @@ Ratoncito Vaquero,ratoncito vaquero,Quidera,30,Master Sorcerer,,,,,,,,,,2026-11-
 Raudz,raudz,Quidera,22,Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Ravine Iota Jinn,ravine iota jinn,Quidera,393,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Ravius Thor,ravius thor,Quidera,43,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Ray Ek,ray ek,Quidera,771,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
+Ray Ek,ray ek,Quidera,772,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Ray Koon,ray koon,Quidera,659,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-11T01:30:35Z,,pending
 Ray Prestige,ray prestige,Quidera,318,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Rayan Boy,rayan boy,Quidera,742,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-09T03:43:18Z,,pending
@@ -1932,7 +1944,7 @@ Red Killerx,red killerx,Quidera,314,Master Sorcerer,,,,,,,,,,2026-12-17T17:53:56
 Reddeus,reddeus,Quidera,104,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Reeineer,reeineer,Quidera,244,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Reginald,reginald,Quidera,235,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
-Regitril,regitril,Quidera,821,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
+Regitril,regitril,Quidera,823,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Reia Arcus,reia arcus,Quidera,8,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Reing Canstelv,reing canstelv,Quidera,444,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-21T01:28:19Z,,pending
 Rekkzuss,rekkzuss,Quidera,183,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-13T15:55:28Z,,pending
@@ -1961,11 +1973,11 @@ Rhous Kevox,rhous kevox,Quidera,78,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-
 Ricarditoxs,ricarditoxs,Quidera,426,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-26T04:08:20Z,,pending
 Richengrad,richengrad,Quidera,72,Elder Druid,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-05T20:24:23Z,,pending
 Richie Shadowmage,richie shadowmage,Quidera,343,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T18:04:39Z,,pending
-Richy Meraki,richy meraki,Quidera,1553,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-16T13:28:33Z,,pending
+Richy Meraki,richy meraki,Quidera,1554,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
 Rielshot,rielshot,Quidera,89,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-15T05:00:22Z,,pending
 Rikatosz Bad Boy,rikatosz bad boy,Quidera,1025,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
 Riku Gan,riku gan,Quidera,570,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-09T03:43:18Z,,pending
-Rilee Flaco,rilee flaco,Quidera,111,Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-11T01:30:35Z,,pending
+Rilee Flaco,rilee flaco,Quidera,109,Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-17T21:59:48Z,,pending
 Rimtintulia,rimtintulia,Quidera,330,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-08T18:12:42Z,,pending
 Riskeadora Maniak,riskeadora maniak,Quidera,458,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-16T13:28:33Z,,pending
 Rita Maaklhouf,rita maaklhouf,Quidera,426,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
@@ -2027,12 +2039,13 @@ Sage Unbroken,sage unbroken,Quidera,797,Elder Druid,,,,,,,,,,2026-11-18T07:20:56
 Sagepunch,sagepunch,Quidera,59,Exalted Monk,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
 Sagez Charlover,sagez charlover,Quidera,547,Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-06T03:13:04Z,,pending
 Sagitariuzs,sagitariuzs,Quidera,682,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-15T05:00:22Z,,pending
-Sailordruid Camp,sailordruid camp,Quidera,22,Elder Druid,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
+Sailordruid Camp,sailordruid camp,Quidera,24,Elder Druid,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Sailorfok Camp,sailorfok camp,Quidera,51,Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T17:27:32Z,,pending
 Sailorwall Camp,sailorwall camp,Quidera,79,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T18:04:39Z,,pending
 Saio Drena,saio drena,Quidera,453,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-13T15:55:28Z,,pending
 Sak Leonis,sak leonis,Quidera,139,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Sakuragy Wayne,sakuragy wayne,Quidera,873,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
+Salchi Furrya,salchi furrya,Quidera,34,Druid,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Salenrood,salenrood,Quidera,78,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-14T02:24:18Z,,pending
 Salka Chia,salka chia,Quidera,220,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-24T02:53:54Z,,pending
 Sally Love,sally love,Quidera,8,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -2089,7 +2102,7 @@ Shaki Huen,shaki huen,Quidera,72,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04
 Shal Stylee,shal stylee,Quidera,132,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-26T22:57:57Z,,pending
 Shal Swag,shal swag,Quidera,503,Elder Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-17T17:53:56Z,,pending
 Sham Paiin,sham paiin,Quidera,639,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
-Shan Morgee,shan morgee,Quidera,252,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-11T18:04:39Z,,pending
+Shan Morgee,shan morgee,Quidera,287,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-17T21:59:48Z,,pending
 Shanat Feryler,shanat feryler,Quidera,8,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Shangodan,shangodan,Quidera,1049,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
 Shangodann,shangodann,Quidera,166,Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
@@ -2101,14 +2114,14 @@ Shea Takaiel,shea takaiel,Quidera,500,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35
 Shelox Swift,shelox swift,Quidera,846,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
 Shespi vidfame,shespi vidfame,Quidera,260,Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Shex Shibi,shex shibi,Quidera,176,Master Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-25T00:39:13Z,,pending
-Shexie,shexie,Quidera,1017,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-11T01:30:35Z,,pending
+Shexie,shexie,Quidera,1019,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-17T21:59:48Z,,pending
 Shikuza Tronkitos,shikuza tronkitos,Quidera,150,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-22T16:14:16Z,,pending
 Shillciel Ayde,shillciel ayde,Quidera,24,Elite Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Shin Hati,shin hati,Quidera,535,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
 Shin Mira,shin mira,Quidera,480,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-09T03:43:18Z,,pending
 Shinrin Rippax,shinrin rippax,Quidera,19,Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Shiraku,shiraku,Quidera,414,Elder Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-16T13:28:33Z,,pending
-Sho Hei,sho hei,Quidera,571,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-17T17:53:56Z,,pending
+Sho Hei,sho hei,Quidera,572,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-17T17:53:56Z,,pending
 Shocket,shocket,Quidera,72,Master Sorcerer,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Shoria,shoria,Quidera,71,Elder Druid,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
 Shujinx,shujinx,Quidera,532,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
@@ -2124,13 +2137,13 @@ Sila Masa,sila masa,Quidera,259,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-
 Silver Foxxy,silver foxxy,Quidera,264,Master Sorcerer,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 Silver Hallian,silver hallian,Quidera,279,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-15T05:00:22Z,,pending
 Silver Knights,silver knights,Quidera,214,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T18:04:39Z,,pending
-Silver Siriius,silver siriius,Quidera,1459,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
+Silver Siriius,silver siriius,Quidera,1463,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Silveri Talfiror,silveri talfiror,Quidera,8,Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-06T03:13:04Z,,pending
 Simbadd,simbadd,Quidera,205,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-08T18:12:42Z,,pending
 Simonbolivar,simonbolivar,Quidera,184,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-30T15:18:55Z,,pending
 Simsop Pio,simsop pio,Quidera,82,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Sin Marcito,sin marcito,Quidera,204,Elder Druid,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
-Sin Sword,sin sword,Quidera,335,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-15T05:00:22Z,,pending
+Sin Sword,sin sword,Quidera,342,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-17T21:59:48Z,,pending
 Sinners Body,sinners body,Quidera,240,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-11T01:30:35Z,,pending
 Sio Candela,sio candela,Quidera,231,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Sio Raulzera,sio raulzera,Quidera,2,Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
@@ -2146,18 +2159,18 @@ Sir Racional,sir racional,Quidera,818,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z
 Sir Rafitax,sir rafitax,Quidera,167,Elite Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-30T15:18:55Z,,pending
 Sir Roxis Krazy,sir roxis krazy,Quidera,260,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-19T18:59:45Z,,pending
 Sir Taragon,sir taragon,Quidera,142,Elite Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
-Sir Uriel Knight,sir uriel knight,Quidera,204,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-11T01:30:35Z,,pending
+Sir Uriel Knight,sir uriel knight,Quidera,216,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-17T21:59:48Z,,pending
 Sir Wiraxe,sir wiraxe,Quidera,65,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Sit Down Bro,sit down bro,Quidera,267,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Sithez Fuertezito,sithez fuertezito,Quidera,249,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Siuralem Oklate,siuralem oklate,Quidera,48,Exalted Monk,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Skai Wasabi,skai wasabi,Quidera,225,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T13:23:28Z,,pending
-Skarmeleon,skarmeleon,Quidera,1231,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-09T03:43:18Z,,pending
+Skarmeleon,skarmeleon,Quidera,1232,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-17T21:59:48Z,,pending
 Skazra,skazra,Quidera,407,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T06:40:07Z,,pending
 Skelethorn,skelethorn,Quidera,339,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Skeptic,skeptic,Quidera,360,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Skiller Hero,skiller hero,Quidera,40,Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
-Skim Casol,skim casol,Quidera,55,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
+Skim Casol,skim casol,Quidera,82,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-17T21:59:48Z,,pending
 Skisshayth Arax,skisshayth arax,Quidera,9,Druid,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Skolh,skolh,Quidera,329,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-15T05:00:22Z,,pending
 Skrillexito,skrillexito,Quidera,40,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -2195,7 +2208,7 @@ Soul Aalba,soul aalba,Quidera,6,Druid,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T0
 Souna Grim,souna grim,Quidera,125,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Spankerina,spankerina,Quidera,448,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-13T15:55:28Z,,pending
 Sparkleblaze,sparkleblaze,Quidera,92,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
-Spattz,spattz,Quidera,338,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
+Spattz,spattz,Quidera,343,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Spearman Ollimpo,spearman ollimpo,Quidera,98,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Specunio,specunio,Quidera,209,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-30T15:18:55Z,,pending
 Spektrun Full Rush,spektrun full rush,Quidera,1815,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-15T05:00:22Z,,pending
@@ -2207,14 +2220,14 @@ Stannd,stannd,Quidera,160,Elder Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T2
 Starchi Chona,starchi chona,Quidera,55,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Stariongod,stariongod,Quidera,30,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Steel Archer,steel archer,Quidera,716,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-13T15:55:28Z,,pending
-Stickerz,stickerz,Quidera,16,Sorcerer,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
+Stickerz,stickerz,Quidera,55,Master Sorcerer,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-17T21:59:48Z,,pending
 Stiflers Pain,stiflers pain,Quidera,241,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T03:13:04Z,,pending
 Stillup,stillup,Quidera,797,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-16T13:28:33Z,,pending
 Storm Bolts,storm bolts,Quidera,829,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-19T00:19:21Z,,pending
-Storm of Die,storm of die,Quidera,1047,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
+Storm of Die,storm of die,Quidera,1047,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Streth Wuel,streth wuel,Quidera,514,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Strong Vidfamne,strong vidfamne,Quidera,511,Royal Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
-Sttavrogin,sttavrogin,Quidera,499,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-10T07:35:59Z,,pending
+Sttavrogin,sttavrogin,Quidera,501,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Suave Lombreiro,suave lombreiro,Quidera,279,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Subo Relajao,subo relajao,Quidera,518,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T23:10:05Z,,pending
 Suhvek,suhvek,Quidera,1130,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
@@ -2249,7 +2262,7 @@ Talaritali Lemion,talaritali lemion,Quidera,59,Knight,,,,,,,,,,2026-11-19T18:59:
 Talashe,talashe,Quidera,496,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-22T06:40:07Z,,pending
 Taliente,taliente,Quidera,109,Master Sorcerer,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Tamalitosz,tamalitosz,Quidera,988,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-15T05:00:22Z,,pending
-Tamalitoz,tamalitoz,Quidera,1548,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T20:24:23Z,,pending
+Tamalitoz,tamalitoz,Quidera,1554,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T21:59:48Z,,pending
 Tamayus,tamayus,Quidera,137,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-09T03:43:18Z,,pending
 Tametson Selius,tametson selius,Quidera,8,Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Tamezount,tamezount,Quidera,120,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-16T01:59:32Z,,pending
@@ -2279,7 +2292,7 @@ Teinvado Plaga,teinvado plaga,Quidera,197,Elder Druid,,,,,,,,,,2026-11-21T23:10:
 Teius Mard,teius mard,Quidera,163,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Tekax,tekax,Quidera,664,Exalted Monk,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-07T03:25:09Z,,pending
 Tellok Mclovin,tellok mclovin,Quidera,621,Elite Knight,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-08T18:12:42Z,,pending
-Telo Agradezco,telo agradezco,Quidera,464,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
+Telo Agradezco,telo agradezco,Quidera,468,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Tempest Myoh,tempest myoh,Quidera,172,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Tengen Paladin,tengen paladin,Quidera,8,Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-17T15:55:55Z,,pending
 Tenken Pops,tenken pops,Quidera,903,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-30T15:18:55Z,,pending
@@ -2293,27 +2306,27 @@ Tha Illiest,tha illiest,Quidera,408,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,
 Thairo Sembolt,thairo sembolt,Quidera,1105,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-11T18:04:39Z,,pending
 Thar Tarus,thar tarus,Quidera,8,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Tharxinhik Jessus,tharxinhik jessus,Quidera,6,Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
-The Alexxito,the alexxito,Quidera,21,Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
+The Alexxito,the alexxito,Quidera,35,Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-17T21:59:48Z,,pending
 The Belzebazs,the belzebazs,Quidera,759,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
 The Blooder,the blooder,Quidera,21,Paladin,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 The Italian Stallion,the italian stallion,Quidera,222,Exalted Monk,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-21T01:28:19Z,,pending
 The Night Ghost,the night ghost,Quidera,26,Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 The profe,the profe,Quidera,595,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-26T04:08:20Z,,pending
-The Rik,the rik,Quidera,1225,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-11T01:30:35Z,,pending
+The Rik,the rik,Quidera,1232,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-17T21:59:48Z,,pending
 The Trakass,the trakass,Quidera,329,Exalted Monk,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-09T03:43:18Z,,pending
 The Uncle Edu,the uncle edu,Quidera,120,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 The Voltagezs,the voltagezs,Quidera,1173,Master Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-26T04:08:20Z,,pending
 Theaxr,theaxr,Quidera,16,Sorcerer,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Thee Goat,thee goat,Quidera,32,Master Sorcerer,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Thelkian Luth,thelkian luth,Quidera,31,Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
-Themis Sophia,themis sophia,Quidera,79,Elder Druid,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-17T17:53:56Z,,pending
+Themis Sophia,themis sophia,Quidera,84,Elder Druid,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-17T17:53:56Z,,pending
 Ther Odin Kniight,ther odin kniight,Quidera,1028,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 Ther Odin Sorcerer,ther odin sorcerer,Quidera,69,Master Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-24T14:49:26Z,,pending
 Thexenion Doldvi,thexenion doldvi,Quidera,399,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-06T21:49:38Z,,pending
 Theyxjpk,theyxjpk,Quidera,50,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Thillana,thillana,Quidera,26,None,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-21T01:28:19Z,,pending
 Thiya Ziroth,thiya ziroth,Quidera,8,Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Thon Wulf,thon wulf,Quidera,536,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-13T15:55:28Z,,pending
+Thon Wulf,thon wulf,Quidera,540,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Thor do Piseiro,thor do piseiro,Quidera,165,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Thostyn Naemina,thostyn naemina,Quidera,35,Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Thoug,thoug,Quidera,21,Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
@@ -2329,7 +2342,7 @@ Tibell Ruliz,tibell ruliz,Quidera,476,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01
 Tibo Ek,tibo ek,Quidera,1324,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Tibo lindo,tibo lindo,Quidera,998,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-16T13:28:33Z,,pending
 Tibu Shelby,tibu shelby,Quidera,213,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-11T01:30:35Z,,pending
-Tibursio ruler,tibursio ruler,Quidera,1216,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Tibursio ruler,tibursio ruler,Quidera,1217,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Tiger Backwoods,tiger backwoods,Quidera,1276,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-07T03:25:09Z,,pending
 Tiger Bombita,tiger bombita,Quidera,350,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Tiger Lio,tiger lio,Quidera,265,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-30T03:23:54Z,,pending
@@ -2411,7 +2424,7 @@ Tymortus,tymortus,Quidera,101,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-1
 Tyrion Imp Lannister,tyrion imp lannister,Quidera,11,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Tzipona,tzipona,Quidera,587,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-13T16:16:56Z,,pending
 Uchiha Mon Amour,uchiha mon amour,Quidera,174,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
-Uckor Ek,uckor ek,Quidera,360,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T00:39:13Z,,pending
+Uckor Ek,uckor ek,Quidera,371,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Uckor Iscariote,uckor iscariote,Quidera,824,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-15T05:00:22Z,,pending
 Uckor Powerz,uckor powerz,Quidera,1087,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Uckor Salchicha,uckor salchicha,Quidera,143,Master Sorcerer,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
@@ -2423,7 +2436,7 @@ Umbral Veritas,umbral veritas,Quidera,653,Master Sorcerer,,,,,,,,,,2026-11-14T11
 Unhappy Pigeon,unhappy pigeon,Quidera,886,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-13T15:55:28Z,,pending
 Unodostres Bye,unodostres bye,Quidera,201,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Urgot Nocturno,urgot nocturno,Quidera,156,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
-Uruck,uruck,Quidera,307,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-11T18:04:39Z,,pending
+Uruck,uruck,Quidera,312,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-17T21:59:48Z,,pending
 Useless Flamingo,useless flamingo,Quidera,1465,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
 Usoph,usoph,Quidera,137,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Usz Kasz,usz kasz,Quidera,313,Elder Druid,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-06T03:13:04Z,,pending
@@ -2465,7 +2478,7 @@ Viktor Ironside,viktor ironside,Quidera,23,Knight,,,,,,,,,,2026-11-18T17:13:21Z,
 Vila Sombria,vila sombria,Quidera,300,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Villanelle Ed,villanelle ed,Quidera,196,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Vinex Criminoso,vinex criminoso,Quidera,1059,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-11T01:30:35Z,,pending
-Vinnke,vinnke,Quidera,584,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
+Vinnke,vinnke,Quidera,588,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Vino Valentino,vino valentino,Quidera,542,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Vinterhest,vinterhest,Quidera,744,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-06T03:13:04Z,,pending
 Violetta Moon,violetta moon,Quidera,104,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
@@ -2496,7 +2509,7 @@ Wella Zarbre,wella zarbre,Quidera,310,Master Sorcerer,,,,,,,,,,2026-12-11T18:04:
 Wfmzin,wfmzin,Quidera,1010,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T15:18:55Z,,pending
 Whakanda,whakanda,Quidera,692,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-11T01:30:35Z,,pending
 Whisperblood,whisperblood,Quidera,397,Master Sorcerer,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
-White Rabbit Shelby,white rabbit shelby,Quidera,344,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T18:04:39Z,,pending
+White Rabbit Shelby,white rabbit shelby,Quidera,352,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Wihire Thus,wihire thus,Quidera,45,Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-14T02:24:18Z,,pending
 Wiiilz,wiiilz,Quidera,807,Royal Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Williams El Poderoso,williams el poderoso,Quidera,290,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
@@ -2518,7 +2531,7 @@ Worldshaker Newgate,worldshaker newgate,Quidera,609,Elite Knight,,,,,,,,,,2026-1
 Wotmeyer,wotmeyer,Quidera,198,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Wrath Warlock,wrath warlock,Quidera,218,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Wudivelozky,wudivelozky,Quidera,815,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
-Wuixitox,wuixitox,Quidera,270,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
+Wuixitox,wuixitox,Quidera,272,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Xala Golon,xala golon,Quidera,34,Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-29T13:17:49Z,,pending
 Xalastar,xalastar,Quidera,252,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Xander Schneider,xander schneider,Quidera,613,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-25T11:13:45Z,,pending
@@ -2527,7 +2540,7 @@ Xaolin killer pig,xaolin killer pig,Quidera,365,Royal Paladin,,,,,,,,,,2026-12-1
 Xaresa Dravolgi,xaresa dravolgi,Quidera,8,Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Xarinolinn Quidera,xarinolinn quidera,Quidera,8,Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Xat Ziz,xat ziz,Quidera,570,Royal Paladin,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
-Xat Zyz,xat zyz,Quidera,870,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T18:04:39Z,,pending
+Xat Zyz,xat zyz,Quidera,869,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Xaurinax,xaurinax,Quidera,377,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-16T01:59:32Z,,pending
 Xaxim Wizera,xaxim wizera,Quidera,50,Elder Druid,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Xchange,xchange,Quidera,1743,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-15T05:00:22Z,,pending
@@ -2552,7 +2565,7 @@ Yenelend Bafox,yenelend bafox,Quidera,8,Paladin,,,,,,,,,,2026-11-27T19:27:11Z,20
 Yetitower,yetitower,Quidera,95,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Yetus Prime,yetus prime,Quidera,298,Master Sorcerer,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
 Yieck,yieck,Quidera,536,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-15T05:00:22Z,,pending
-Ying Oz,ying oz,Quidera,447,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-09T03:43:18Z,,pending
+Ying Oz,ying oz,Quidera,452,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
 Yinss,yinss,Quidera,150,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Yizujj,yizujj,Quidera,46,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Yofsky,yofsky,Quidera,488,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-30T03:23:54Z,,pending
