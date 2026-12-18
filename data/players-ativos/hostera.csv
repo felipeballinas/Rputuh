@@ -1,7 +1,7 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Abi Doctora,abi doctora,Hostera,84,Sorcerer,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Aernu Marks,aernu marks,Hostera,8,Paladin,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
-Airy Fevan,airy fevan,Hostera,101,Master Sorcerer,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
+Airy Fevan,airy fevan,Hostera,102,Master Sorcerer,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-18T14:59:01Z,,pending
 Ajode Xhostera,ajode xhostera,Hostera,28,Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Alex el Millonariio,alex el millonariio,Hostera,434,Elder Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Alex The One,alex the one,Hostera,115,Monk,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T13:23:28Z,,pending
@@ -17,7 +17,7 @@ Astarot soul,astarot soul,Hostera,44,Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12
 Astrid Titan,astrid titan,Hostera,441,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-15T05:00:22Z,,pending
 Avxtar,avxtar,Hostera,145,Exalted Monk,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-09T03:43:18Z,,pending
 Awaruite,awaruite,Hostera,94,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Axelito Elegante,axelito elegante,Hostera,573,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
+Axelito Elegante,axelito elegante,Hostera,591,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Azazelinx,azazelinx,Hostera,77,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
 Bastion of Varela,bastion of varela,Hostera,727,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-15T05:00:22Z,,pending
 Baztardo Without Mercy,baztardo without mercy,Hostera,154,Master Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
@@ -40,11 +40,11 @@ Chivirica Yya,chivirica yya,Hostera,375,Elite Knight,,,,,,,,,,2026-11-12T01:33:2
 Cien tablazos,cien tablazos,Hostera,105,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Ckady,ckady,Hostera,317,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-28T21:42:46Z,,pending
 Ckady Ondeeado,ckady ondeeado,Hostera,499,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
-Coife mex,coife mex,Hostera,424,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T21:49:38Z,,pending
+Coife mex,coife mex,Hostera,439,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-18T14:59:01Z,,pending
 Confik,confik,Hostera,294,Knight,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 Danger Kane,danger kane,Hostera,16,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Danielvilla,danielvilla,Hostera,526,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-11T18:04:39Z,,pending
-Darka Vis,darka vis,Hostera,669,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
+Darka Vis,darka vis,Hostera,670,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T14:59:01Z,,pending
 Darwin bodybuilder,darwin bodybuilder,Hostera,31,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-18T07:20:56Z,,pending
 Dave Illion,dave illion,Hostera,140,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-24T14:49:26Z,,pending
 Davey Jogapalito,davey jogapalito,Hostera,38,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-27T19:27:11Z,,pending
@@ -107,7 +107,7 @@ Griifoman,griifoman,Hostera,400,Master Sorcerer,,,,,,,,,,2026-11-18T07:20:56Z,20
 Gwek Levon,gwek levon,Hostera,258,Master Sorcerer,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Harriy,harriy,Hostera,375,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Hazhu,hazhu,Hostera,129,Master Sorcerer,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
-Hcoog,hcoog,Hostera,209,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T18:04:39Z,,pending
+Hcoog,hcoog,Hostera,212,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T14:59:01Z,,pending
 Heliud,heliud,Hostera,38,Royal Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Hend Lukan,hend lukan,Hostera,36,Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-16T13:28:33Z,,pending
 Herb Grower,herb grower,Hostera,447,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
@@ -122,9 +122,9 @@ Hunter inlove,hunter inlove,Hostera,100,Royal Paladin,,,,,,,,,,2026-11-18T17:13:
 Hur Tera,hur tera,Hostera,20,Druid,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Hyperpsicosis,hyperpsicosis,Hostera,269,Exalted Monk,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-18T01:28:49Z,,pending
 Igris Comander,igris comander,Hostera,36,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-23T02:43:04Z,,pending
-Ilux Varone,ilux varone,Hostera,55,Elder Druid,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-11T18:04:39Z,,pending
+Ilux Varone,ilux varone,Hostera,58,Elder Druid,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-18T14:59:01Z,,pending
 Imposter Rinneran,imposter rinneran,Hostera,307,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-08T18:12:42Z,,pending
-Inferniarch Bow,inferniarch bow,Hostera,436,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-15T05:00:22Z,,pending
+Inferniarch Bow,inferniarch bow,Hostera,439,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T14:59:01Z,,pending
 Ingeniero Haza,ingeniero haza,Hostera,477,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-22T06:40:07Z,,pending
 Ingeniero Hazaa,ingeniero hazaa,Hostera,680,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-20T18:35:38Z,,pending
 Jad Wick,jad wick,Hostera,97,Master Sorcerer,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
@@ -146,7 +146,7 @@ Keiner Stylo,keiner stylo,Hostera,271,Exalted Monk,,,,,,,,,,2026-11-28T21:42:46Z
 Kenasta Inox,kenasta inox,Hostera,35,Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Khamet mage,khamet mage,Hostera,42,Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Khan Siris,khan siris,Hostera,87,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-18T01:28:49Z,,pending
-King Donkey,king donkey,Hostera,254,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-09T03:43:18Z,,pending
+King Donkey,king donkey,Hostera,254,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T14:59:01Z,,pending
 King Javisz,king javisz,Hostera,539,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
 Kirano Palm,kirano palm,Hostera,112,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Kizitor,kizitor,Hostera,529,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
@@ -164,7 +164,7 @@ Lalobdss,lalobdss,Hostera,311,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-
 Lemegusaki Samus,lemegusaki samus,Hostera,8,Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-25T11:13:45Z,,pending
 Leos Ogorma,leos ogorma,Hostera,173,Master Sorcerer,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Lina Inox,lina inox,Hostera,99,Elder Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-18T01:28:49Z,,pending
-Lioncin,lioncin,Hostera,540,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
+Lioncin,lioncin,Hostera,540,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Loberuz,loberuz,Hostera,130,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
 Lonely Wick,lonely wick,Hostera,356,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-07T03:25:09Z,,pending
 Loord Kalaka,loord kalaka,Hostera,651,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T01:28:49Z,,pending
@@ -249,13 +249,14 @@ Rystar Rolf,rystar rolf,Hostera,755,Royal Paladin,,,,,,,,,,2026-11-25T21:38:49Z,
 Sabul Holspe,sabul holspe,Hostera,105,Elite Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Seiya Mage,seiya mage,Hostera,65,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-20T01:45:50Z,,pending
 Shadow Julrez,shadow julrez,Hostera,370,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-15T05:00:22Z,,pending
+Shadrag,shadrag,Hostera,11,Sorcerer,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T14:59:01Z,,pending
 Shipi Flow,shipi flow,Hostera,447,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Silver broo,silver broo,Hostera,376,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T21:49:38Z,,pending
 Silvero Nuggetson,silvero nuggetson,Hostera,409,Royal Paladin,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-18T01:28:49Z,,pending
 Silvius Wolf,silvius wolf,Hostera,34,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Sir Axxl,sir axxl,Hostera,271,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Sir Birunno Elkonn,sir birunno elkonn,Hostera,222,Elite Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
-Sir Chudo,sir chudo,Hostera,359,Exalted Monk,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-23T02:43:04Z,,pending
+Sir Chudo,sir chudo,Hostera,381,Exalted Monk,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T14:59:01Z,,pending
 Sir Delta,sir delta,Hostera,30,Monk,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Sir Stabby,sir stabby,Hostera,12,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Sirtacoos,sirtacoos,Hostera,313,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-09T03:43:18Z,,pending
@@ -270,7 +271,7 @@ Socrates Hostera,socrates hostera,Hostera,529,Exalted Monk,,,,,,,,,,2026-11-12T0
 Soulam Thaz,soulam thaz,Hostera,192,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-18T01:28:49Z,,pending
 Spaidz,spaidz,Hostera,464,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T01:28:49Z,,pending
 Super Tlatoani,super tlatoani,Hostera,792,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
-Taki Millo,taki millo,Hostera,575,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-16T13:28:33Z,,pending
+Taki Millo,taki millo,Hostera,575,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-18T14:59:01Z,,pending
 Tassy Exo,tassy exo,Hostera,352,Exalted Monk,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-17T17:53:56Z,,pending
 Tatobello,tatobello,Hostera,51,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Terrisaurio,terrisaurio,Hostera,119,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-22T16:14:16Z,,pending
@@ -307,3 +308,4 @@ Zavasaurio,zavasaurio,Hostera,392,Elite Knight,,,,,,,,,,2026-12-07T03:25:09Z,202
 Zein Sevi,zein sevi,Hostera,550,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Zekells,zekells,Hostera,462,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-11T18:04:39Z,,pending
 Zinzerah,zinzerah,Hostera,488,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-15T05:00:22Z,,pending
+Zyr Caballero,zyr caballero,Hostera,35,Knight,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T14:59:01Z,,pending
