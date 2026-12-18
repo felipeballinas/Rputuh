@@ -1,8 +1,8 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Aakirath,aakirath,Refugia,602,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-30T03:23:54Z,,pending
 Aarais,aarais,Refugia,1189,Elder Druid,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
-Aaron Syla,aaron syla,Refugia,192,Elder Druid,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
-Aavi Naur,aavi naur,Refugia,42,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Aaron Syla,aaron syla,Refugia,192,Elder Druid,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-18T01:28:49Z,,pending
+Aavi Naur,aavi naur,Refugia,81,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-18T01:28:49Z,,pending
 Aazn,aazn,Refugia,811,Elite Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-17T21:59:48Z,,pending
 Ab'radab,ab'radab,Refugia,230,Royal Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Abcey,abcey,Refugia,70,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-17T17:53:56Z,,pending
@@ -34,7 +34,7 @@ Adiqos,adiqos,Refugia,750,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T
 Ados Nollah,ados nollah,Refugia,301,Knight,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
 Adox Alius,adox alius,Refugia,312,Royal Paladin,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Adr Jan,adr jan,Refugia,349,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
-Adriano Dourden,adriano dourden,Refugia,1005,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
+Adriano Dourden,adriano dourden,Refugia,1005,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Adrivas Felgrand,adrivas felgrand,Refugia,83,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Adue,adue,Refugia,737,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-17T17:53:56Z,,pending
 Adum Nark,adum nark,Refugia,39,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-15T15:38:52Z,,pending
@@ -52,7 +52,7 @@ Agresivex,agresivex,Refugia,121,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026
 Agriel Erion,agriel erion,Refugia,145,Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-24T14:49:26Z,,pending
 Ahita,ahita,Refugia,1077,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Ahraihrah,ahraihrah,Refugia,556,Elite Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-29T21:43:41Z,,pending
-Aidahoo,aidahoo,Refugia,1059,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
+Aidahoo,aidahoo,Refugia,1063,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Aidmo Tana,aidmo tana,Refugia,20,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Aiivas,aiivas,Refugia,1458,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-17T21:59:48Z,,pending
 Aika Deathsong,aika deathsong,Refugia,305,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-13T15:55:28Z,,pending
@@ -70,6 +70,7 @@ Akho Aagor,akho aagor,Refugia,310,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,202
 Akumatar,akumatar,Refugia,146,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-10T07:35:59Z,,pending
 Akzsym,akzsym,Refugia,422,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T17:53:56Z,,pending
 Al Asce,al asce,Refugia,134,Sorcerer,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-16T13:28:33Z,,pending
+Alahat,alahat,Refugia,34,Elite Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Alaric Drakenmere,alaric drakenmere,Refugia,733,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Alas Rhys,alas rhys,Refugia,145,Master Sorcerer,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Albas Abia,albas abia,Refugia,9,Knight,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
@@ -102,7 +103,7 @@ Alrild Saxtoquin,alrild saxtoquin,Refugia,42,Knight,,,,,,,,,,2026-11-26T22:57:57
 Alt Efiquatro,alt efiquatro,Refugia,20,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Altair Assasins,altair assasins,Refugia,166,Paladin,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Altiaris,altiaris,Refugia,90,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-17T17:53:56Z,,pending
-Alucyca Entir,alucyca entir,Refugia,34,Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-16T13:28:33Z,,pending
+Alucyca Entir,alucyca entir,Refugia,42,Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-18T01:28:49Z,,pending
 Alus Blous,alus blous,Refugia,34,Elite Knight,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Alvro,alvro,Refugia,1109,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-08T18:12:42Z,,pending
 Alynawa Yomus,alynawa yomus,Refugia,8,Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-16T13:28:33Z,,pending
@@ -144,7 +145,7 @@ Anqueek,anqueek,Refugia,36,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20
 Antham,antham,Refugia,34,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Antharian,antharian,Refugia,822,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Antholgie,antholgie,Refugia,767,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-16T13:28:33Z,,pending
-Anxious,anxious,Refugia,721,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-15T05:00:22Z,,pending
+Anxious,anxious,Refugia,722,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-18T01:28:49Z,,pending
 Aoit Sio,aoit sio,Refugia,303,Elder Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-05T10:38:21Z,,pending
 Apas Aseive,apas aseive,Refugia,72,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Apatiaa,apatiaa,Refugia,1446,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
@@ -158,7 +159,7 @@ Aquek Anlahia,aquek anlahia,Refugia,179,Elite Knight,,,,,,,,,,2026-11-12T22:43:1
 Aragorn Zielony,aragorn zielony,Refugia,213,Elite Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Aralik,aralik,Refugia,414,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-13T15:55:28Z,,pending
 Aramek,aramek,Refugia,224,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-17T21:59:48Z,,pending
-Aranon Sundance,aranon sundance,Refugia,146,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Aranon Sundance,aranon sundance,Refugia,146,Royal Paladin,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-18T01:28:49Z,,pending
 Arasaka Yonko,arasaka yonko,Refugia,57,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-25T21:38:49Z,,pending
 Arca Leldus,arca leldus,Refugia,183,Royal Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Arceron,arceron,Refugia,75,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
@@ -166,7 +167,7 @@ Archer Kako,archer kako,Refugia,2360,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z
 Archer Mike,archer mike,Refugia,393,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Archer Panther,archer panther,Refugia,539,Royal Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Archerjohnie,archerjohnie,Refugia,631,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
-Archerrr,archerrr,Refugia,1194,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Archerrr,archerrr,Refugia,1194,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
 Architetto,architetto,Refugia,1408,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Archonek Refugia,archonek refugia,Refugia,114,Elite Knight,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 Arciv Arm,arciv arm,Refugia,609,Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
@@ -174,7 +175,7 @@ Arco Healer,arco healer,Refugia,832,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,20
 Arczuu,arczuu,Refugia,301,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-30T15:18:55Z,,pending
 Ardo Ranix,ardo ranix,Refugia,89,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Areb Iser,areb iser,Refugia,368,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
-Arelisy Glavax,arelisy glavax,Refugia,249,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-17T17:53:56Z,,pending
+Arelisy Glavax,arelisy glavax,Refugia,250,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-18T01:28:49Z,,pending
 Aren Volo,aren volo,Refugia,393,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Aresix,aresix,Refugia,28,Monk,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Areya Druid,areya druid,Refugia,210,Elder Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
@@ -199,6 +200,7 @@ Artful Interception,artful interception,Refugia,313,Elite Knight,,,,,,,,,,2026-1
 Arthazz,arthazz,Refugia,1015,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-17T21:59:48Z,,pending
 Arthia Thor,arthia thor,Refugia,98,Elite Knight,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-11T18:04:39Z,,pending
 Artoxis,artoxis,Refugia,898,Elite Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-04T16:56:42Z,,pending
+Arturknight,arturknight,Refugia,86,Elite Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Artus Palladyn,artus palladyn,Refugia,299,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
 Arwen The Guard,arwen the guard,Refugia,8,Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Aryndel,aryndel,Refugia,556,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T20:24:23Z,,pending
@@ -207,16 +209,16 @@ Asammi,asammi,Refugia,707,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T2
 Asarandis,asarandis,Refugia,748,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-27T19:27:11Z,,pending
 Ashasha,ashasha,Refugia,454,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-10T07:35:59Z,,pending
 Ashrend,ashrend,Refugia,424,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
-Ashtarok,ashtarok,Refugia,45,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-04T16:56:42Z,,pending
+Ashtarok,ashtarok,Refugia,62,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-18T01:28:49Z,,pending
 Asister Dosister,asister dosister,Refugia,9,Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Askrux,askrux,Refugia,219,Royal Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Asona Drametrar,asona drametrar,Refugia,151,Elder Druid,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
-Assaxin,assaxin,Refugia,652,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-15T05:00:22Z,,pending
+Assaxin,assaxin,Refugia,655,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-18T01:28:49Z,,pending
 Assh Ketchup,assh ketchup,Refugia,701,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Assy Bex,assy bex,Refugia,113,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-30T15:18:55Z,,pending
 Asti Adri,asti adri,Refugia,516,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-19T18:59:45Z,,pending
 Astin Drah,astin drah,Refugia,794,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
-Astral Stryker,astral stryker,Refugia,549,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
+Astral Stryker,astral stryker,Refugia,554,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Astrid Astaroth,astrid astaroth,Refugia,529,Elder Druid,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Asyl,asyl,Refugia,1108,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-10T07:35:59Z,,pending
 Asylumed,asylumed,Refugia,442,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
@@ -240,8 +242,8 @@ Avoan,avoan,Refugia,385,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26
 Awaryjczyk,awaryjczyk,Refugia,514,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-05T10:38:21Z,,pending
 Awesome Maniek,awesome maniek,Refugia,1771,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
 Awiink,awiink,Refugia,85,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
-Awink,awink,Refugia,708,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
-Axen Sorcerer,axen sorcerer,Refugia,142,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-17T17:53:56Z,,pending
+Awink,awink,Refugia,708,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Axen Sorcerer,axen sorcerer,Refugia,142,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-18T01:28:49Z,,pending
 Axetronic,axetronic,Refugia,399,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-09T03:43:18Z,,pending
 Axevirack Racur,axevirack racur,Refugia,300,Master Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Axia Agilarma,axia agilarma,Refugia,329,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-10T07:35:59Z,,pending
@@ -254,7 +256,7 @@ Ayvey,ayvey,Refugia,1127,Elder Druid,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13
 Azazel of Refugia,azazel of refugia,Refugia,511,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-25T00:39:13Z,,pending
 Azebami Manis,azebami manis,Refugia,43,Master Sorcerer,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-17T17:53:56Z,,pending
 Azelb,azelb,Refugia,314,Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-22T06:40:07Z,,pending
-Azenixon Clabojus,azenixon clabojus,Refugia,35,Knight,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
+Azenixon Clabojus,azenixon clabojus,Refugia,37,Knight,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-18T01:28:49Z,,pending
 Aziel Elweaf,aziel elweaf,Refugia,8,Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Azim Taranox,azim taranox,Refugia,655,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-22T06:40:07Z,,pending
 Aztray,aztray,Refugia,784,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
@@ -293,7 +295,7 @@ Baskad,baskad,Refugia,186,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-24T
 Basmanti,basmanti,Refugia,142,Exalted Monk,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-20T18:35:38Z,,pending
 Bayeczka,bayeczka,Refugia,1104,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Be Like Panda,be like panda,Refugia,559,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-04T16:56:42Z,,pending
-Beakerek,beakerek,Refugia,626,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-17T21:59:48Z,,pending
+Beakerek,beakerek,Refugia,625,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-18T01:28:49Z,,pending
 Bearly,bearly,Refugia,2,None,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-21T09:43:17Z,,pending
 Bede Ulia,bede ulia,Refugia,91,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Bedjo,bedjo,Refugia,529,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-22T16:14:16Z,,pending
@@ -403,7 +405,7 @@ Brasilienne,brasilienne,Refugia,438,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,20
 Brat Meszniakosa,brat meszniakosa,Refugia,380,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Brathus,brathus,Refugia,53,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-30T15:18:55Z,,pending
 Brazillenne,brazillenne,Refugia,101,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
-Bret Phora,bret phora,Refugia,152,Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
+Bret Phora,bret phora,Refugia,154,Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-18T01:28:49Z,,pending
 Brewka,brewka,Refugia,505,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Brewka Druid,brewka druid,Refugia,120,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-23T02:43:04Z,,pending
 Brights,brights,Refugia,455,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-05T20:24:23Z,,pending
@@ -451,7 +453,7 @@ Caines Mage,caines mage,Refugia,549,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09
 Caines Monk,caines monk,Refugia,37,Exalted Monk,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Caio del Norte,caio del norte,Refugia,600,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
 Calagan,calagan,Refugia,265,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
-Calaver,calaver,Refugia,1624,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Calaver,calaver,Refugia,1626,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
 Calgoradon Kyonus,calgoradon kyonus,Refugia,240,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T21:49:38Z,,pending
 Cancel Items,cancel items,Refugia,561,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Canug vel Xap,canug vel xap,Refugia,427,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-17T17:53:56Z,,pending
@@ -460,7 +462,7 @@ Captain Hook,captain hook,Refugia,24,Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-
 Captain Quak,captain quak,Refugia,1230,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
 Cara Chusquel,cara chusquel,Refugia,363,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Cara de Menta,cara de menta,Refugia,23,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-22T16:14:16Z,,pending
-Cargor Liatim,cargor liatim,Refugia,78,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
+Cargor Liatim,cargor liatim,Refugia,79,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T01:28:49Z,,pending
 Carinka,carinka,Refugia,63,Royal Paladin,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Carlo Blend,carlo blend,Refugia,287,Royal Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Carlooo,carlooo,Refugia,52,Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-21T17:27:32Z,,pending
@@ -486,6 +488,7 @@ Chakal Bolt,chakal bolt,Refugia,413,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,
 Champion Souls,champion souls,Refugia,1324,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Chamus eltony,chamus eltony,Refugia,62,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Chanita,chanita,Refugia,434,Elite Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
+Chapoleto,chapoleto,Refugia,628,Elite Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Chapolin Monocromado,chapolin monocromado,Refugia,7,Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Charles Bronnson,charles bronnson,Refugia,157,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Chartria,chartria,Refugia,197,Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-07T03:25:09Z,,pending
@@ -512,13 +515,14 @@ Cierny Pamper,cierny pamper,Refugia,170,Master Sorcerer,,,,,,,,,,2026-12-05T20:2
 Cierpki,cierpki,Refugia,83,Elder Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Ciocia Laura,ciocia laura,Refugia,276,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-11T18:04:39Z,,pending
 Circee,circee,Refugia,47,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
+Cisso Bolinho,cisso bolinho,Refugia,27,Paladin,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Clavil,clavil,Refugia,694,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-18T17:13:21Z,,pending
 Click Faster,click faster,Refugia,944,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-04T16:56:42Z,,pending
 Cliper,cliper,Refugia,239,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Clubowicz Refugii,clubowicz refugii,Refugia,454,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-17T17:53:56Z,,pending
 Co Za Sorc,co za sorc,Refugia,1028,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-16T13:28:33Z,,pending
 Coal Miner Row,coal miner row,Refugia,77,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
-Coco Killer,coco killer,Refugia,981,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T01:30:35Z,,pending
+Coco Killer,coco killer,Refugia,983,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Cocobongo,cocobongo,Refugia,286,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-19T00:19:21Z,,pending
 Coicart Naton,coicart naton,Refugia,544,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Colba Abloc,colba abloc,Refugia,614,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
@@ -548,7 +552,7 @@ Cris Witam,cris witam,Refugia,88,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2
 Crius Siromu,crius siromu,Refugia,108,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T21:49:38Z,,pending
 Cromag,cromag,Refugia,791,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Cromash,cromash,Refugia,591,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-17T17:53:56Z,,pending
-Cromleech,cromleech,Refugia,404,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
+Cromleech,cromleech,Refugia,408,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Cron Demon,cron demon,Refugia,146,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Cronyco,cronyco,Refugia,1701,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Cropzon,cropzon,Refugia,1289,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
@@ -561,7 +565,7 @@ Curando Ofofo,curando ofofo,Refugia,906,Elder Druid,,,,,,,,,,2026-11-21T23:10:05
 Cuscuz Tank,cuscuz tank,Refugia,646,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-17T17:53:56Z,,pending
 Cute Demonek,cute demonek,Refugia,2113,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-23T14:32:01Z,,pending
 Cute Krzysiu,cute krzysiu,Refugia,2050,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-17T17:53:56Z,,pending
-Cwimel Spopielacz Nobuv,cwimel spopielacz nobuv,Refugia,470,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
+Cwimel Spopielacz Nobuv,cwimel spopielacz nobuv,Refugia,470,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Cwirus,cwirus,Refugia,497,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
 Cyco cyc,cyco cyc,Refugia,199,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-27T19:27:11Z,,pending
 Czarny The Palladin,czarny the palladin,Refugia,300,Royal Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-25T11:13:45Z,,pending
@@ -612,6 +616,7 @@ Dark bunitao,dark bunitao,Refugia,23,Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-
 Dark Crushe,dark crushe,Refugia,106,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-18T17:13:21Z,,pending
 Dark Lord Bonio,dark lord bonio,Refugia,812,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-08T18:12:42Z,,pending
 Dark Magic,dark magic,Refugia,521,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-15T05:00:22Z,,pending
+Dark Necromage,dark necromage,Refugia,321,Master Sorcerer,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Dark Neonity,dark neonity,Refugia,561,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Dark Siren,dark siren,Refugia,550,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
 Dark Smugler,dark smugler,Refugia,707,Elite Knight,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
@@ -625,7 +630,7 @@ Davivis,davivis,Refugia,24,Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:
 Dawid Najt,dawid najt,Refugia,111,Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-11T01:30:35Z,,pending
 Dawid Posen,dawid posen,Refugia,65,Elite Knight,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Dawid Poznan,dawid poznan,Refugia,12,Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
-Dawid Znachor,dawid znachor,Refugia,588,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-17T17:53:56Z,,pending
+Dawid Znachor,dawid znachor,Refugia,588,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-18T01:28:49Z,,pending
 Dawids,dawids,Refugia,1168,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-04T16:56:42Z,,pending
 Dawxthefirst,dawxthefirst,Refugia,118,Master Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-12-16T13:28:33Z,,pending
 Day Spectre,day spectre,Refugia,70,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
@@ -688,7 +693,7 @@ Dolian,dolian,Refugia,348,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T
 Domiingoo,domiingoo,Refugia,337,Master Sorcerer,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Dominik Paladyn,dominik paladyn,Refugia,557,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-09T03:43:18Z,,pending
 Dominous Rex,dominous rex,Refugia,393,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
-Domoraxi,domoraxi,Refugia,249,Elite Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-17T21:59:48Z,,pending
+Domoraxi,domoraxi,Refugia,250,Elite Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-18T01:28:49Z,,pending
 Domosun Tanaka,domosun tanaka,Refugia,142,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-15T05:00:22Z,,pending
 Don Abdo,don abdo,Refugia,2200,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-08T18:12:42Z,,pending
 Don Beton,don beton,Refugia,952,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-06T13:23:28Z,,pending
@@ -733,7 +738,7 @@ Drizuu,drizuu,Refugia,6,Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,
 Droglo,droglo,Refugia,55,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Drognann,drognann,Refugia,246,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Drudonq,drudonq,Refugia,897,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-22T06:40:07Z,,pending
-Druid Ben,druid ben,Refugia,1358,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-17T17:53:56Z,,pending
+Druid Ben,druid ben,Refugia,1358,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T01:28:49Z,,pending
 Druid Canizares,druid canizares,Refugia,777,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T16:14:16Z,,pending
 Druid Gluc,druid gluc,Refugia,737,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T17:53:56Z,,pending
 Druid Iru,druid iru,Refugia,92,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-27T19:27:11Z,,pending
@@ -753,7 +758,7 @@ Dunoxikus,dunoxikus,Refugia,88,Elder Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-12
 Durgann,durgann,Refugia,36,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-23T14:32:01Z,,pending
 Durgeron,durgeron,Refugia,37,Exalted Monk,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-29T13:17:49Z,,pending
 Durimox,durimox,Refugia,535,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
-Durion Shir,durion shir,Refugia,48,Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-12-04T16:56:42Z,,pending
+Durion Shir,durion shir,Refugia,58,Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-12-18T01:28:49Z,,pending
 Durito,durito,Refugia,123,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-13T15:55:28Z,,pending
 Durnowaty,durnowaty,Refugia,538,Exalted Monk,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-10T07:35:59Z,,pending
 Durrok,durrok,Refugia,546,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-15T05:00:22Z,,pending
@@ -810,7 +815,7 @@ Elder Matt Lyss,elder matt lyss,Refugia,315,Elder Druid,,,,,,,,,,2026-11-14T22:1
 Elder Muki,elder muki,Refugia,115,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Elder Thresh,elder thresh,Refugia,656,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T21:59:48Z,,pending
 Elder Tizoon,elder tizoon,Refugia,485,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-13T15:55:28Z,,pending
-Eldo paladin,eldo paladin,Refugia,315,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Eldo paladin,eldo paladin,Refugia,319,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Eldwin Tomerwyn Rentero,eldwin tomerwyn rentero,Refugia,49,Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Elebrenis,elebrenis,Refugia,959,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T21:43:41Z,,pending
 Eleczki,eleczki,Refugia,377,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
@@ -821,7 +826,7 @@ Eli'druid,eli'druid,Refugia,494,Elder Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-1
 Elini Kaja,elini kaja,Refugia,300,Royal Paladin,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Elisa Shin,elisa shin,Refugia,99,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Elitarny Skill Knight,elitarny skill knight,Refugia,51,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
-Elite Dragon'Slayer,elite dragon'slayer,Refugia,529,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
+Elite Dragon'Slayer,elite dragon'slayer,Refugia,530,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Elite Fergan,elite fergan,Refugia,521,Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Elite Gracja,elite gracja,Refugia,734,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-09T03:43:18Z,,pending
 Elite Miglanc,elite miglanc,Refugia,313,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-21T09:43:17Z,,pending
@@ -830,10 +835,10 @@ Elite Puzel,elite puzel,Refugia,457,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2
 Elite Watol,elite watol,Refugia,246,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Elivob,elivob,Refugia,195,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-21T01:28:19Z,,pending
 Ellort,ellort,Refugia,225,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-22T06:40:07Z,,pending
-Elmo Dias,elmo dias,Refugia,22,Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
+Elmo Dias,elmo dias,Refugia,24,Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-18T01:28:49Z,,pending
 Elo Bolo,elo bolo,Refugia,15,Monk,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Elo Grzyb Senior,elo grzyb senior,Refugia,182,Elder Druid,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
-Eloh,eloh,Refugia,566,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Eloh,eloh,Refugia,566,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Eloos Yuny,eloos yuny,Refugia,8,Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Elpaquito,elpaquito,Refugia,45,Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Elrvern,elrvern,Refugia,940,Master Sorcerer,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-16T13:28:33Z,,pending
@@ -870,7 +875,7 @@ Erlokojr,erlokojr,Refugia,8,Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-13T15:55
 Erlokoo,erlokoo,Refugia,2023,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Errepe boladao,errepe boladao,Refugia,992,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-15T05:00:22Z,,pending
 Eryczando,eryczando,Refugia,36,Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-11T18:04:39Z,,pending
-Escapei Fedendo,escapei fedendo,Refugia,312,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-06T03:13:04Z,,pending
+Escapei Fedendo,escapei fedendo,Refugia,340,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-18T01:28:49Z,,pending
 Esshamany,esshamany,Refugia,850,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Etel Pala,etel pala,Refugia,590,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-07T03:25:09Z,,pending
 Eternal Bitterbal,eternal bitterbal,Refugia,904,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-15T05:00:22Z,,pending
@@ -935,12 +940,12 @@ Fenus Akhel,fenus akhel,Refugia,558,Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-
 Fergarion,fergarion,Refugia,464,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Feril Elera,feril elera,Refugia,1042,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-22T16:14:16Z,,pending
 Ferotor,ferotor,Refugia,481,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-11T18:04:39Z,,pending
-Ferrrumbra,ferrrumbra,Refugia,1170,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
+Ferrrumbra,ferrrumbra,Refugia,1171,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Feversleep,feversleep,Refugia,1801,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
 Fiamina,fiamina,Refugia,16,Monk,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Fiel Kaman,fiel kaman,Refugia,67,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Fieled,fieled,Refugia,497,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-05T10:38:21Z,,pending
-Fiigo Druiid,fiigo druiid,Refugia,606,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-04T16:56:42Z,,pending
+Fiigo Druiid,fiigo druiid,Refugia,609,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
 Filip Olla,filip olla,Refugia,48,Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-25T11:13:45Z,,pending
 Filip Qos,filip qos,Refugia,1592,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Fina Sterida,fina sterida,Refugia,292,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
@@ -1032,14 +1037,14 @@ Garixo,garixo,Refugia,290,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-16T1
 Garoaz,garoaz,Refugia,338,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T21:59:48Z,,pending
 Garok Argol,garok argol,Refugia,209,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-13T15:55:28Z,,pending
 Gassama,gassama,Refugia,40,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
-Gata Per La,gata per la,Refugia,549,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-13T15:55:28Z,,pending
+Gata Per La,gata per la,Refugia,550,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-18T01:28:49Z,,pending
 Gavorss,gavorss,Refugia,397,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Gazerus,gazerus,Refugia,160,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
 Gechazi,gechazi,Refugia,343,Royal Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-06T13:23:28Z,,pending
 Gelleme,gelleme,Refugia,734,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 General Italiaa,general italiaa,Refugia,209,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-16T13:28:33Z,,pending
 Genhiag Ortwon,genhiag ortwon,Refugia,8,Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
-Germinator Bulbassauro,germinator bulbassauro,Refugia,340,Elite Knight,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
+Germinator Bulbassauro,germinator bulbassauro,Refugia,350,Elite Knight,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-18T01:28:49Z,,pending
 Geront,geront,Refugia,1042,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Gervos Denni,gervos denni,Refugia,8,Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Geun Nuevededos,geun nuevededos,Refugia,338,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-17T17:53:56Z,,pending
@@ -1119,7 +1124,7 @@ Haraster,haraster,Refugia,1042,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-1
 Hardkorowo,hardkorowo,Refugia,473,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-28T21:42:46Z,,pending
 Haria Dero,haria dero,Refugia,330,Royal Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-12-13T15:55:28Z,,pending
 Harikaa,harikaa,Refugia,142,Elder Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-17T17:53:56Z,,pending
-Harry ghost,harry ghost,Refugia,457,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Harry ghost,harry ghost,Refugia,457,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Hasart,hasart,Refugia,749,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-29T21:43:41Z,,pending
 Haset Actah,haset actah,Refugia,233,Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Hassse,hassse,Refugia,54,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-13T16:16:56Z,,pending
@@ -1152,7 +1157,7 @@ Hersztuu,hersztuu,Refugia,269,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-1
 Herviqos,herviqos,Refugia,730,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-16T13:28:33Z,,pending
 Hesi Refugia,hesi refugia,Refugia,109,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Hetman Immortal,hetman immortal,Refugia,1546,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-17T21:59:48Z,,pending
-Hewran Kotyo,hewran kotyo,Refugia,13,Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
+Hewran Kotyo,hewran kotyo,Refugia,15,Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-18T01:28:49Z,,pending
 Hex er,hex er,Refugia,704,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-19T18:59:45Z,,pending
 Hezky,hezky,Refugia,749,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-13T15:55:28Z,,pending
 Highnachtsmann,highnachtsmann,Refugia,698,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-17T21:59:48Z,,pending
@@ -1164,7 +1169,7 @@ Hlurgor,hlurgor,Refugia,28,Sorcerer,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:
 Hodgins,hodgins,Refugia,1459,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Hoidd,hoidd,Refugia,416,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-23T14:32:01Z,,pending
 Holden mcroin,holden mcroin,Refugia,330,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T15:18:55Z,,pending
-Holy Majk,holy majk,Refugia,871,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T13:23:28Z,,pending
+Holy Majk,holy majk,Refugia,883,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T01:28:49Z,,pending
 Holy war veteran,holy war veteran,Refugia,45,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Homedziaszek,homedziaszek,Refugia,2238,Master Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-12-17T17:53:56Z,,pending
 Homiek,homiek,Refugia,91,Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-29T21:43:41Z,,pending
@@ -1192,7 +1197,7 @@ Im Adro,im adro,Refugia,1013,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-0
 Im Postor,im postor,Refugia,843,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-10T07:35:59Z,,pending
 Ima Stranger,ima stranger,Refugia,10,Paladin,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Imbuia,imbuia,Refugia,306,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-08T18:12:42Z,,pending
-Ime Ayer,ime ayer,Refugia,235,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-16T20:25:18Z,,pending
+Ime Ayer,ime ayer,Refugia,240,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Immortal Minor,immortal minor,Refugia,141,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Impertynencki Jamnik,impertynencki jamnik,Refugia,106,Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Inachis,inachis,Refugia,775,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T18:04:39Z,,pending
@@ -1238,7 +1243,7 @@ Jackzila,jackzila,Refugia,326,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-
 Jacobssen,jacobssen,Refugia,219,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-16T13:28:33Z,,pending
 Jadziem Cluba,jadziem cluba,Refugia,147,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-17T21:59:48Z,,pending
 Jaene,jaene,Refugia,207,Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
-Jagamagande,jagamagande,Refugia,527,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-17T21:59:48Z,,pending
+Jagamagande,jagamagande,Refugia,527,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T01:28:49Z,,pending
 Jaka Surius,jaka surius,Refugia,8,Knight,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Jakarin,jakarin,Refugia,155,Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-17T21:59:48Z,,pending
 Jake Headmasher,jake headmasher,Refugia,114,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-16T13:28:33Z,,pending
@@ -1269,13 +1274,13 @@ Jemaya,jemaya,Refugia,221,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-08
 Jenaru,jenaru,Refugia,181,Paladin,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
 Jessezinho,jessezinho,Refugia,178,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Jestem Zmeczony,jestem zmeczony,Refugia,22,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
-Jeswi,jeswi,Refugia,91,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-11T01:30:35Z,,pending
+Jeswi,jeswi,Refugia,94,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-18T01:28:49Z,,pending
 Jigsaw Man,jigsaw man,Refugia,280,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-14T17:58:01Z,,pending
 Jim Lahey Randy,jim lahey randy,Refugia,102,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-17T17:53:56Z,,pending
 Jim Simons,jim simons,Refugia,96,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-16T20:25:18Z,,pending
 Jip Man,jip man,Refugia,123,Exalted Monk,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-22T16:14:16Z,,pending
 Jizekil Ladelleir,jizekil ladelleir,Refugia,43,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-15T15:38:52Z,,pending
-Jnne,jnne,Refugia,454,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-15T05:00:22Z,,pending
+Jnne,jnne,Refugia,462,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Jo Cie Sioham,jo cie sioham,Refugia,693,Elder Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Joao Marques,joao marques,Refugia,149,Elite Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 John Beach,john beach,Refugia,381,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
@@ -1328,10 +1333,11 @@ Kalibax,kalibax,Refugia,93,Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-16T13:28
 Kallari Assasin,kallari assasin,Refugia,117,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-20T01:45:50Z,,pending
 Kalliore,kalliore,Refugia,475,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Kallunderek,kallunderek,Refugia,741,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T21:42:46Z,,pending
+Kamards,kamards,Refugia,21,Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Kamascarrier,kamascarrier,Refugia,8,Sorcerer,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Kamiiil,kamiiil,Refugia,985,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-05T10:38:21Z,,pending
 Kamiil,kamiil,Refugia,1837,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
-Kamikazze Monk,kamikazze monk,Refugia,731,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-17T17:53:56Z,,pending
+Kamikazze Monk,kamikazze monk,Refugia,732,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-18T01:28:49Z,,pending
 Kamui the Second,kamui the second,Refugia,122,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Kap It An,kap it an,Refugia,885,Elder Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-04T16:56:42Z,,pending
 Kapajera,kapajera,Refugia,253,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-21T01:28:19Z,,pending
@@ -1339,7 +1345,7 @@ Kapitan Fuga,kapitan fuga,Refugia,325,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,
 Kapitana Klipera,kapitana klipera,Refugia,600,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Kapusciany Leb,kapusciany leb,Refugia,341,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Kara Saos,kara saos,Refugia,9,Sorcerer,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
-Karimyehia,karimyehia,Refugia,179,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
+Karimyehia,karimyehia,Refugia,181,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Karix Healer,karix healer,Refugia,694,Elder Druid,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Kark Saos,kark saos,Refugia,183,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Karloc Cathanart,karloc cathanart,Refugia,398,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
@@ -1374,7 +1380,7 @@ Kenshin Phoenix,kenshin phoenix,Refugia,142,Master Sorcerer,,,,,,,,,,2026-11-13T
 Kent Kalel,kent kalel,Refugia,96,Royal Paladin,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Kenuz,kenuz,Refugia,76,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-29T21:43:41Z,,pending
 Keradd Power,keradd power,Refugia,18,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
-Kerdanon,kerdanon,Refugia,118,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T01:30:35Z,,pending
+Kerdanon,kerdanon,Refugia,119,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Kerkem,kerkem,Refugia,262,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-10T07:35:59Z,,pending
 Kermonk,kermonk,Refugia,839,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
 Kertezu,kertezu,Refugia,86,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-21T17:27:32Z,,pending
@@ -1414,7 +1420,7 @@ King Marcinek,king marcinek,Refugia,1093,Elite Knight,,,,,,,,,,2026-11-12T22:43:
 King Of Waste,king of waste,Refugia,370,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-17T21:59:48Z,,pending
 King Solder,king solder,Refugia,338,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-17T17:53:56Z,,pending
 King Tedward,king tedward,Refugia,439,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T14:32:01Z,,pending
-King Tuto,king tuto,Refugia,596,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T21:49:38Z,,pending
+King Tuto,king tuto,Refugia,599,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T01:28:49Z,,pending
 King Westbam,king westbam,Refugia,412,Royal Paladin,,,,,,,,,,2026-11-25T11:13:45Z,2026-12-06T21:49:38Z,,pending
 Kirem Sira,kirem sira,Refugia,82,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-08T18:12:42Z,,pending
 Kirettfal,kirettfal,Refugia,10,Monk,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
@@ -1426,9 +1432,9 @@ Kiwee,kiwee,Refugia,116,Royal Paladin,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T2
 Kjelle Rovlund,kjelle rovlund,Refugia,402,Royal Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-17T17:53:56Z,,pending
 Klata Plecy,klata plecy,Refugia,502,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
 Klaudius Tiberius,klaudius tiberius,Refugia,1132,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
-Klejnotkaaa,klejnotkaaa,Refugia,414,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
+Klejnotkaaa,klejnotkaaa,Refugia,414,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Klimat Eustachy,klimat eustachy,Refugia,199,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
-Klimat Matek,klimat matek,Refugia,212,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
+Klimat Matek,klimat matek,Refugia,212,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Kloaka Mojzesza,kloaka mojzesza,Refugia,8,Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Klocz Ek,klocz ek,Refugia,409,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-05T10:38:21Z,,pending
 Klunkz,klunkz,Refugia,303,Royal Paladin,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
@@ -1464,7 +1470,7 @@ Korgra Cyphi,korgra cyphi,Refugia,8,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12
 Korixos,korixos,Refugia,1586,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Kors,kors,Refugia,94,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T17:53:56Z,,pending
 Kosakaro,kosakaro,Refugia,356,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-13T21:59:42Z,,pending
-Koshmair,koshmair,Refugia,1049,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-17T21:59:48Z,,pending
+Koshmair,koshmair,Refugia,1050,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-18T01:28:49Z,,pending
 Koszmar,koszmar,Refugia,987,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-15T05:00:22Z,,pending
 Koziolzbrodom,koziolzbrodom,Refugia,378,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-08T18:12:42Z,,pending
 Kra la,kra la,Refugia,536,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
@@ -1510,7 +1516,7 @@ Kyli Archer,kyli archer,Refugia,252,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,
 Kyntunth Sirantik,kyntunth sirantik,Refugia,508,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T09:43:17Z,,pending
 Kyonia Silix,kyonia silix,Refugia,32,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Kyou Shi,kyou shi,Refugia,53,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
-La Tatema,la tatema,Refugia,878,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-09T03:43:18Z,,pending
+La Tatema,la tatema,Refugia,885,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Laddy ty,laddy ty,Refugia,230,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T01:28:19Z,,pending
 Lady cint,lady cint,Refugia,492,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Lady Issabell,lady issabell,Refugia,266,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-25T00:39:13Z,,pending
@@ -1542,7 +1548,7 @@ Lazuch,lazuch,Refugia,89,Royal Paladin,,,,,,,,,,2026-11-25T11:13:45Z,2026-12-17T
 Lazuch The Second,lazuch the second,Refugia,16,Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Lazuch Warrior,lazuch warrior,Refugia,20,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Lazuch Wizard,lazuch wizard,Refugia,47,Master Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-05T20:24:23Z,,pending
-Lazy Bro,lazy bro,Refugia,685,Royal Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-17T17:53:56Z,,pending
+Lazy Bro,lazy bro,Refugia,685,Royal Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-18T01:28:49Z,,pending
 Le Bronek,le bronek,Refugia,276,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-29T21:43:41Z,,pending
 Leady Xena,leady xena,Refugia,230,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Leago,leago,Refugia,499,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
@@ -1551,7 +1557,7 @@ Learyk,learyk,Refugia,239,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-20
 Leavax,leavax,Refugia,64,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Lechoss,lechoss,Refugia,667,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
 Ledwo Sztuka,ledwo sztuka,Refugia,425,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T21:49:38Z,,pending
-Leepek,leepek,Refugia,306,Royal Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
+Leepek,leepek,Refugia,312,Royal Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-18T01:28:49Z,,pending
 Legionelloza,legionelloza,Refugia,130,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-24T14:49:26Z,,pending
 Lego Lasss,lego lasss,Refugia,394,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-17T17:53:56Z,,pending
 Legolas on Refugia,legolas on refugia,Refugia,173,Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-16T01:59:32Z,,pending
@@ -1559,7 +1565,7 @@ Lenga Siwa,lenga siwa,Refugia,42,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,202
 Leon Hefre,leon hefre,Refugia,19,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Leon of Trevor,leon of trevor,Refugia,136,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Leon Storeiwis,leon storeiwis,Refugia,51,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-30T15:18:55Z,,pending
-Leon Zoitros,leon zoitros,Refugia,1642,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-17T21:59:48Z,,pending
+Leon Zoitros,leon zoitros,Refugia,1644,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-18T01:28:49Z,,pending
 Leonauke,leonauke,Refugia,173,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Leonro,leonro,Refugia,24,Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Leranzo,leranzo,Refugia,160,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
@@ -1604,7 +1610,7 @@ Lootpiq,lootpiq,Refugia,209,Elite Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-2
 Lorcan,lorcan,Refugia,1000,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Lord Adam,lord adam,Refugia,883,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
 Lord Araggorn,lord araggorn,Refugia,368,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T03:13:04Z,,pending
-Lord Bennett,lord bennett,Refugia,929,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-06T21:49:38Z,,pending
+Lord Bennett,lord bennett,Refugia,931,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-18T01:28:49Z,,pending
 Lord Beyllor,lord beyllor,Refugia,208,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-24T14:49:26Z,,pending
 Lord Beyloor,lord beyloor,Refugia,22,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Lord Beylor,lord beylor,Refugia,560,Royal Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-17T21:59:48Z,,pending
@@ -1614,7 +1620,7 @@ Lord Drwalski,lord drwalski,Refugia,62,Paladin,,,,,,,,,,2026-11-20T01:45:50Z,202
 Lord Galaher,lord galaher,Refugia,49,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-27T19:27:11Z,,pending
 Lord Granado,lord granado,Refugia,452,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Lord Guanni,lord guanni,Refugia,337,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
-Lord Guttan,lord guttan,Refugia,578,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-11T18:04:39Z,,pending
+Lord Guttan,lord guttan,Refugia,582,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-18T01:28:49Z,,pending
 Lord Mariano,lord mariano,Refugia,620,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-15T05:00:22Z,,pending
 Lord Nexiq,lord nexiq,Refugia,44,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Lord of Sosenka,lord of sosenka,Refugia,178,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
@@ -1703,7 +1709,7 @@ Machony,machony,Refugia,242,Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21
 Maciejonek,maciejonek,Refugia,516,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-07T03:25:09Z,,pending
 Maciejq,maciejq,Refugia,598,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-11T18:04:39Z,,pending
 Maciek Boss,maciek boss,Refugia,836,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-13T15:55:28Z,,pending
-Macklaw,macklaw,Refugia,1430,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
+Macklaw,macklaw,Refugia,1431,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Mad Ranger,mad ranger,Refugia,517,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-30T15:18:55Z,,pending
 Madame Vulva,madame vulva,Refugia,40,Elder Druid,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Madavc,madavc,Refugia,519,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
@@ -1744,7 +1750,7 @@ Mala Shara,mala shara,Refugia,24,None,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T2
 Mala Sherus,mala sherus,Refugia,1048,Elder Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Malaklusia,malaklusia,Refugia,618,Elite Knight,,,,,,,,,,2026-11-25T11:13:45Z,2026-12-11T18:04:39Z,,pending
 Malfour,malfour,Refugia,90,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-13T15:55:28Z,,pending
-Malfours,malfours,Refugia,846,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
+Malfours,malfours,Refugia,846,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Malis,malis,Refugia,55,Exalted Monk,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-13T15:55:28Z,,pending
 Malithir,malithir,Refugia,432,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Malzorin,malzorin,Refugia,1136,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-22T06:40:07Z,,pending
@@ -1804,6 +1810,7 @@ Mat Tyson,mat tyson,Refugia,404,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-1
 Matelcio,matelcio,Refugia,181,Master Sorcerer,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Mateooo Dragon Wielki,mateooo dragon wielki,Refugia,501,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-22T16:14:16Z,,pending
 Mateushino of glutino,mateushino of glutino,Refugia,424,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-05T20:24:23Z,,pending
+Mateusz Vateusz,mateusz vateusz,Refugia,28,Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Math Shil,math shil,Refugia,56,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-05T20:24:23Z,,pending
 Mati Dobry Sklep,mati dobry sklep,Refugia,143,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-11T01:30:35Z,,pending
 Matiszinio,matiszinio,Refugia,395,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-11T18:04:39Z,,pending
@@ -1831,7 +1838,7 @@ Mena Cerio,mena cerio,Refugia,8,Monk,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15
 Menigemonk,menigemonk,Refugia,164,Exalted Monk,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Menutto Globazzo,menutto globazzo,Refugia,96,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-29T21:43:41Z,,pending
 Merytoryczny Marian,merytoryczny marian,Refugia,50,Master Sorcerer,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
-Metal Boy,metal boy,Refugia,608,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
+Metal Boy,metal boy,Refugia,618,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Mi Sioo,mi sioo,Refugia,2109,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Mia Gi,mia gi,Refugia,426,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-19T18:59:45Z,,pending
 Mia Sous,mia sous,Refugia,116,Royal Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
@@ -1853,7 +1860,7 @@ Milanix,milanix,Refugia,16,Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:5
 Milgarto,milgarto,Refugia,115,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T01:28:19Z,,pending
 Milikando,milikando,Refugia,200,Master Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Mill Astriandos,mill astriandos,Refugia,8,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
-Mill Malin,mill malin,Refugia,110,Knight,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-08T18:12:42Z,,pending
+Mill Malin,mill malin,Refugia,114,Elite Knight,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-18T01:28:49Z,,pending
 Milla Milla,milla milla,Refugia,66,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-27T19:27:11Z,,pending
 Millenium Falcon,millenium falcon,Refugia,197,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Millo Knight,millo knight,Refugia,465,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-22T06:40:07Z,,pending
@@ -1927,6 +1934,7 @@ Mono Lithium,mono lithium,Refugia,147,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z
 Monzasl,monzasl,Refugia,103,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
 Mood Shih,mood shih,Refugia,8,Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Moodek Morie,moodek morie,Refugia,12,Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
+Moon Avria,moon avria,Refugia,53,Exalted Monk,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Moon Elacko,moon elacko,Refugia,827,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-13T15:55:28Z,,pending
 Mooshi Poczciwa,mooshi poczciwa,Refugia,149,Royal Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Morainne,morainne,Refugia,72,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
@@ -1947,7 +1955,7 @@ Moze Byc,moze byc,Refugia,406,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12
 Mrchaoz,mrchaoz,Refugia,137,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T21:42:46Z,,pending
 Mrkzanofa,mrkzanofa,Refugia,24,Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Mrovkaa,mrovkaa,Refugia,11,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Mrsvant,mrsvant,Refugia,238,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T01:30:35Z,,pending
+Mrsvant,mrsvant,Refugia,245,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Mual Ek,mual ek,Refugia,105,Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Muffas Mag,muffas mag,Refugia,1525,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-04T16:56:42Z,,pending
 Muniekk von Raq,muniekk von raq,Refugia,63,Elite Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
@@ -1965,7 +1973,7 @@ Na Zawsze,na zawsze,Refugia,899,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026
 Na Zawsze Raq,na zawsze raq,Refugia,104,Elder Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-08T18:12:42Z,,pending
 Nabrzmiala Ciocia,nabrzmiala ciocia,Refugia,6,Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Nackensteak,nackensteak,Refugia,131,Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
-Nadin Wins,nadin wins,Refugia,790,Royal Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
+Nadin Wins,nadin wins,Refugia,790,Royal Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-18T01:28:49Z,,pending
 Nadzieja de Res,nadzieja de res,Refugia,364,Exalted Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Nag ash,nag ash,Refugia,2148,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T17:53:56Z,,pending
 Naghts,naghts,Refugia,118,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
@@ -1993,6 +2001,7 @@ Nayzer,nayzer,Refugia,891,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-17T
 Nazgrak,nazgrak,Refugia,358,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-25T11:13:45Z,,pending
 Nebus Lewyn,nebus lewyn,Refugia,277,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-23T02:43:04Z,,pending
 Neen Aruss,neen aruss,Refugia,139,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
+Neeq Knight,neeq knight,Refugia,329,Elite Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Neeq Monk,neeq monk,Refugia,708,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-17T17:53:56Z,,pending
 Nekomasz,nekomasz,Refugia,843,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-28T21:42:46Z,,pending
 Nekroveil,nekroveil,Refugia,902,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
@@ -2073,7 +2082,7 @@ Ogfetan Riglan,ogfetan riglan,Refugia,60,Master Sorcerer,,,,,,,,,,2026-11-22T21:
 Ognar,ognar,Refugia,291,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-11T18:04:39Z,,pending
 Oh Britney,oh britney,Refugia,1056,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Ojciec Old Maza,ojciec old maza,Refugia,717,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T18:04:39Z,,pending
-Oki Kuma,oki kuma,Refugia,752,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Oki Kuma,oki kuma,Refugia,753,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
 Old Eno,old eno,Refugia,63,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Old Grump,old grump,Refugia,643,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-05T20:24:23Z,,pending
 Old Mejsunia,old mejsunia,Refugia,918,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-08T18:12:42Z,,pending
@@ -2085,7 +2094,7 @@ Olympuus,olympuus,Refugia,180,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-1
 Omer,omer,Refugia,148,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-28T21:42:46Z,,pending
 Omnifade,omnifade,Refugia,661,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-22T06:40:07Z,,pending
 Onfayar,onfayar,Refugia,1178,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
-Onimitsu,onimitsu,Refugia,532,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-17T21:59:48Z,,pending
+Onimitsu,onimitsu,Refugia,533,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-18T01:28:49Z,,pending
 Only low cortisol,only low cortisol,Refugia,186,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-26T13:51:10Z,,pending
 Oops Nomana,oops nomana,Refugia,73,Elder Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Opelmiska,opelmiska,Refugia,24,Exalted Monk,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
@@ -2127,7 +2136,7 @@ Pall Gracjan,pall gracjan,Refugia,116,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45
 Pall Lola,pall lola,Refugia,204,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-11T18:04:39Z,,pending
 Pallikus of Henio,pallikus of henio,Refugia,592,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Pallus,pallus,Refugia,359,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-22T06:40:07Z,,pending
-Pan Achmed,pan achmed,Refugia,538,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-06T13:23:28Z,,pending
+Pan Achmed,pan achmed,Refugia,551,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-18T01:28:49Z,,pending
 Pan Cyferka,pan cyferka,Refugia,1230,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-24T14:49:26Z,,pending
 Pan Demonek,pan demonek,Refugia,2122,Elite Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-12-17T17:53:56Z,,pending
 Pan Dziax,pan dziax,Refugia,35,Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
@@ -2143,7 +2152,7 @@ Panth Lonki,panth lonki,Refugia,335,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2
 Panthorin,panthorin,Refugia,534,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
 Papcio Miro,papcio miro,Refugia,195,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-16T13:28:33Z,,pending
 Papen Lord,papen lord,Refugia,196,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
-Papit Ek,papit ek,Refugia,197,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
+Papit Ek,papit ek,Refugia,203,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Paradox Abyss,paradox abyss,Refugia,160,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-05T20:24:23Z,,pending
 Parafraza Smierci,parafraza smierci,Refugia,1174,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-17T21:59:48Z,,pending
 Parrita Sio,parrita sio,Refugia,746,Elder Druid,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-11T01:30:35Z,,pending
@@ -2269,7 +2278,7 @@ Qidzu,qidzu,Refugia,310,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-24T02
 Qixshe,qixshe,Refugia,51,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Quan Tio,quan tio,Refugia,456,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Quantum of Justice,quantum of justice,Refugia,30,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
-Queedthral,queedthral,Refugia,412,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
+Queedthral,queedthral,Refugia,415,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Queen Eliana,queen eliana,Refugia,259,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Queen Holy,queen holy,Refugia,807,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-10T07:35:59Z,,pending
 Quemar,quemar,Refugia,150,Royal Paladin,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
@@ -2326,6 +2335,7 @@ Refu Market Watch,refu market watch,Refugia,8,Monk,,,,,,,,,,2026-12-10T07:35:59Z
 Refu mefku,refu mefku,Refugia,28,Knight,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Refugi Ed,refugi ed,Refugia,131,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-17T17:53:56Z,,pending
 Refugi Knight,refugi knight,Refugia,296,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Refugia Dragon,refugia dragon,Refugia,8,Paladin,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Refugia Nath,refugia nath,Refugia,20,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-05T20:24:23Z,,pending
 Refugia Natth,refugia natth,Refugia,8,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Refugia Quind,refugia quind,Refugia,27,Knight,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
@@ -2352,7 +2362,7 @@ Renorowsky,renorowsky,Refugia,620,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,
 Requiesca Pixel,requiesca pixel,Refugia,8,Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Reskird,reskird,Refugia,235,Royal Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Respiracion del rayo,respiracion del rayo,Refugia,41,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
-Rester Druid,rester druid,Refugia,176,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
+Rester Druid,rester druid,Refugia,176,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Reynevan von Bielauu,reynevan von bielauu,Refugia,323,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-08T18:12:42Z,,pending
 Rezydyntka,rezydyntka,Refugia,1002,Elder Druid,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-26T13:51:10Z,,pending
 Rhaez,rhaez,Refugia,112,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-08T18:12:42Z,,pending
@@ -2443,7 +2453,7 @@ Sage Nyx,sage nyx,Refugia,860,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026
 Saint Vianliant,saint vianliant,Refugia,727,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-17T17:53:56Z,,pending
 Sair Thir,sair thir,Refugia,58,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-16T20:25:18Z,,pending
 Saku hime,saku hime,Refugia,342,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-09T03:43:18Z,,pending
-Salazar Overlord,salazar overlord,Refugia,637,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
+Salazar Overlord,salazar overlord,Refugia,647,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Salazux,salazux,Refugia,681,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Saleh El Gan,saleh el gan,Refugia,167,Elite Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Salimoo,salimoo,Refugia,26,Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
@@ -2528,6 +2538,7 @@ Shaco Jacobopr,shaco jacobopr,Refugia,306,Elite Knight,,,,,,,,,,2026-11-14T17:58
 Shaddek,shaddek,Refugia,1628,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
 Shadow Of Apocalypsis,shadow of apocalypsis,Refugia,100,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Shadowshroud,shadowshroud,Refugia,105,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
+Shan Mythan,shan mythan,Refugia,8,Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Shan oxx,shan oxx,Refugia,1550,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-16T13:28:33Z,,pending
 Shan Valuras,shan valuras,Refugia,1333,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
 Shanowany,shanowany,Refugia,1524,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-25T21:38:49Z,,pending
@@ -2584,7 +2595,7 @@ Silent Punisher,silent punisher,Refugia,669,Royal Paladin,,,,,,,,,,2026-11-11T18
 Silentaxe,silentaxe,Refugia,769,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-24T02:53:54Z,,pending
 Silia Dragor,silia dragor,Refugia,27,Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Silk man,silk man,Refugia,207,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-28T21:42:46Z,,pending
-Sillinis Loton,sillinis loton,Refugia,329,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Sillinis Loton,sillinis loton,Refugia,329,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Silly Stormy,silly stormy,Refugia,8,Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Silly Turtle,silly turtle,Refugia,616,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T12:56:27Z,,pending
 Silturie,silturie,Refugia,113,Master Sorcerer,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-09T03:43:18Z,,pending
@@ -2599,7 +2610,7 @@ Siostra Mandaryna,siostra mandaryna,Refugia,273,Elder Druid,,,,,,,,,,2026-11-14T
 Siostry Brat,siostry brat,Refugia,94,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Siquem Tirsa,siquem tirsa,Refugia,142,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Siquexquex,siquexquex,Refugia,984,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
-Sir Awi,sir awi,Refugia,776,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-11T01:30:35Z,,pending
+Sir Awi,sir awi,Refugia,777,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-18T01:28:49Z,,pending
 Sir Blom,sir blom,Refugia,191,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-28T21:42:46Z,,pending
 Sir Camillo,sir camillo,Refugia,460,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
 Sir Diabelek,sir diabelek,Refugia,588,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-11T18:04:39Z,,pending
@@ -2675,7 +2686,7 @@ Sophia Wasserfall,sophia wasserfall,Refugia,168,Paladin,,,,,,,,,,2026-11-22T06:4
 Sophition,sophition,Refugia,256,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
 Sorbinov,sorbinov,Refugia,405,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T11:13:45Z,,pending
 Sorc Cruz,sorc cruz,Refugia,57,Master Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
-Sorcererdobem,sorcererdobem,Refugia,931,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
+Sorcererdobem,sorcererdobem,Refugia,934,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Sorka Demotywatorka,sorka demotywatorka,Refugia,155,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-19T18:59:45Z,,pending
 Soul crusher master,soul crusher master,Refugia,435,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-22T21:45:01Z,,pending
 Soul Physin,soul physin,Refugia,1105,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-16T13:28:33Z,,pending
@@ -2745,7 +2756,7 @@ Sun Taikikoku,sun taikikoku,Refugia,55,Master Sorcerer,,,,,,,,,,2026-11-20T18:35
 Sunen Gren,sunen gren,Refugia,546,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-26T22:57:57Z,,pending
 Super Randy,super randy,Refugia,937,Master Sorcerer,,,,,,,,,,2026-11-30T15:18:55Z,2026-12-11T18:04:39Z,,pending
 Super Suave,super suave,Refugia,971,Royal Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
-Surudoi Kage,surudoi kage,Refugia,1827,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
+Surudoi Kage,surudoi kage,Refugia,1828,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Susan Valentine,susan valentine,Refugia,199,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-15T05:00:22Z,,pending
 Suuw,suuw,Refugia,58,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Svee Datin,svee datin,Refugia,284,Sorcerer,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
@@ -2753,7 +2764,7 @@ Sven big,sven big,Refugia,221,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-1
 Sweet Dreama,sweet dreama,Refugia,568,Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-11T18:04:39Z,,pending
 Sweet Meat Druid,sweet meat druid,Refugia,494,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T21:43:41Z,,pending
 Sweet Meat Knight,sweet meat knight,Refugia,648,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-26T22:57:57Z,,pending
-Sweet Meat Paladin,sweet meat paladin,Refugia,907,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
+Sweet Meat Paladin,sweet meat paladin,Refugia,907,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
 Sweet Meat Sorcerer,sweet meat sorcerer,Refugia,453,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-26T04:08:20Z,,pending
 Swerbe,swerbe,Refugia,988,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
 Sweterek,sweterek,Refugia,323,Royal Paladin,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
@@ -2770,7 +2781,7 @@ Symeek,symeek,Refugia,417,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-15T
 Syn Yeny Viny,syn yeny viny,Refugia,168,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-22T16:14:16Z,,pending
 Syriuszblack Ghost,syriuszblack ghost,Refugia,474,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-13T15:55:28Z,,pending
 Szach Math,szach math,Refugia,98,Master Sorcerer,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
-Szajbaszajba,szajbaszajba,Refugia,147,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-13T15:55:28Z,,pending
+Szajbaszajba,szajbaszajba,Refugia,166,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Szakal Mag,szakal mag,Refugia,106,Master Sorcerer,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-26T13:51:10Z,,pending
 Szakal of Hoyma,szakal of hoyma,Refugia,1387,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Szczygus,szczygus,Refugia,1503,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
@@ -2779,7 +2790,7 @@ Szeregowy Haut,szeregowy haut,Refugia,150,Royal Paladin,,,,,,,,,,2026-11-27T19:2
 Szmitu,szmitu,Refugia,610,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 Szogunnek,szogunnek,Refugia,228,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
 Szpontion,szpontion,Refugia,700,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
-Sztormiake,sztormiake,Refugia,1018,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
+Sztormiake,sztormiake,Refugia,1019,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Szubi Refugia,szubi refugia,Refugia,358,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-30T15:18:55Z,,pending
 Szubisk Leczajrefugia,szubisk leczajrefugia,Refugia,8,Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-17T23:29:35Z,,pending
 Szuchar of Refugia,szuchar of refugia,Refugia,96,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
@@ -2808,7 +2819,7 @@ Talisis,talisis,Refugia,912,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-
 Taljo Halmben,taljo halmben,Refugia,108,Elite Knight,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-17T21:59:48Z,,pending
 Tall Mora,tall mora,Refugia,334,Royal Paladin,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Talm Adan,talm adan,Refugia,239,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
-Talrand,talrand,Refugia,1317,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-30T15:18:55Z,,pending
+Talrand,talrand,Refugia,1323,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-18T01:28:49Z,,pending
 Tamaphome,tamaphome,Refugia,390,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Tania Chmura,tania chmura,Refugia,204,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-05T10:38:21Z,,pending
 Tankuuj,tankuuj,Refugia,120,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-05T20:24:23Z,,pending
@@ -2886,7 +2897,7 @@ Tia do fandangos,tia do fandangos,Refugia,76,Paladin,,,,,,,,,,2026-11-22T21:45:0
 Ticco,ticco,Refugia,791,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-14T11:25:50Z,,pending
 Tidemand,tidemand,Refugia,419,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Tim Tales Fissting,tim tales fissting,Refugia,6,Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
-Timii Neutron,timii neutron,Refugia,1800,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
+Timii Neutron,timii neutron,Refugia,1801,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Tineo Santos,tineo santos,Refugia,1341,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-13T15:55:28Z,,pending
 Tio Mau,tio mau,Refugia,295,Master Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-13T15:55:28Z,,pending
 Tio Tony Stark,tio tony stark,Refugia,57,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
@@ -2897,7 +2908,7 @@ To Zalezy,to zalezy,Refugia,500,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-
 Tobbekk,tobbekk,Refugia,744,Elder Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-17T21:59:48Z,,pending
 Tocatel Chumino,tocatel chumino,Refugia,8,Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Togar,togar,Refugia,97,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
-Tojl Fushiguro,tojl fushiguro,Refugia,340,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-16T13:28:33Z,,pending
+Tojl Fushiguro,tojl fushiguro,Refugia,344,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-18T01:28:49Z,,pending
 Tok Conny,tok conny,Refugia,226,Elder Druid,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Toksii,toksii,Refugia,307,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-08T18:12:42Z,,pending
 Tomaspetardino,tomaspetardino,Refugia,65,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
@@ -2919,8 +2930,8 @@ Toxagon,toxagon,Refugia,209,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:3
 Toyo Fire,toyo fire,Refugia,1153,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-13T15:55:28Z,,pending
 Tradefiend,tradefiend,Refugia,8,Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Trafiony Meenell,trafiony meenell,Refugia,29,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-08T18:12:42Z,,pending
-Tragique,tragique,Refugia,939,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
-Treehead,treehead,Refugia,94,Elder Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-16T13:28:33Z,,pending
+Tragique,tragique,Refugia,939,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
+Treehead,treehead,Refugia,95,Elder Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-18T01:28:49Z,,pending
 Trembom Uai,trembom uai,Refugia,518,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
 Tren Niel,tren niel,Refugia,62,Royal Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Trendy Slim,trendy slim,Refugia,87,Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-22T06:40:07Z,,pending
@@ -3022,7 +3033,7 @@ Vaskryn,vaskryn,Refugia,54,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-2
 Vayne Lacroix,vayne lacroix,Refugia,120,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Vdro,vdro,Refugia,1017,Elder Druid,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Vectivus,vectivus,Refugia,232,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-27T19:27:11Z,,pending
-Veeds,veeds,Refugia,663,Elite Knight,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
+Veeds,veeds,Refugia,663,Elite Knight,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-18T01:28:49Z,,pending
 Vei Vael,vei vael,Refugia,8,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-18T17:13:21Z,,pending
 Vei Veal,vei veal,Refugia,8,Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-22T06:40:07Z,,pending
 Veia Karcomida,veia karcomida,Refugia,40,Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-06T21:49:38Z,,pending
@@ -3117,7 +3128,7 @@ Weogrim,weogrim,Refugia,208,Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:
 Werevor,werevor,Refugia,8,Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
 Werkaufer,werkaufer,Refugia,78,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-23T02:43:04Z,,pending
 White Banshee,white banshee,Refugia,485,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
-White Fang,white fang,Refugia,1040,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
+White Fang,white fang,Refugia,1041,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 White hair,white hair,Refugia,869,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 White Powe,white powe,Refugia,143,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Whizzyy,whizzyy,Refugia,980,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
@@ -3130,7 +3141,7 @@ Wieszcz Debow,wieszcz debow,Refugia,583,Elder Druid,,,,,,,,,,2026-11-26T22:57:57
 Wiewiorka Hilami,wiewiorka hilami,Refugia,567,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Wiktor Pogromca,wiktor pogromca,Refugia,28,Exalted Monk,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Wild moor,wild moor,Refugia,762,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-16T20:25:18Z,,pending
-Wildek,wildek,Refugia,1273,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
+Wildek,wildek,Refugia,1278,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
 Wilfredo Leon,wilfredo leon,Refugia,205,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-07T03:25:09Z,,pending
 Wilk jedenasty,wilk jedenasty,Refugia,99,Elite Knight,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
 Wilk magik,wilk magik,Refugia,565,Master Sorcerer,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
@@ -3253,11 +3264,11 @@ Yvt,yvt,Refugia,205,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:
 Yvv,yvv,Refugia,1099,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Zabagos Cana,zabagos cana,Refugia,57,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-12-13T15:55:28Z,,pending
 Zabojcza Lufka,zabojcza lufka,Refugia,256,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
-Zabuza Brown Mushrow,zabuza brown mushrow,Refugia,17,Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
+Zabuza Brown Mushrow,zabuza brown mushrow,Refugia,27,Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-18T01:28:49Z,,pending
 Zadp,zadp,Refugia,739,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Zakol Ek,zakol ek,Refugia,412,Elite Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-17T17:53:56Z,,pending
 Zakonnica Choroszczy,zakonnica choroszczy,Refugia,94,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
-Zangodz,zangodz,Refugia,1142,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-15T05:00:22Z,,pending
+Zangodz,zangodz,Refugia,1144,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T01:28:49Z,,pending
 Zarcurri Magol,zarcurri magol,Refugia,223,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
 Zardyxca,zardyxca,Refugia,246,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T18:04:39Z,,pending
 Zaren,zaren,Refugia,174,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
@@ -3323,7 +3334,7 @@ Zorimorne,zorimorne,Refugia,364,Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T
 Zorsey The Monk,zorsey the monk,Refugia,54,Exalted Monk,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Zory of Bank,zory of bank,Refugia,8,Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-19T18:59:45Z,,pending
 Zory of frog,zory of frog,Refugia,8,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
-Zory of Knight,zory of knight,Refugia,322,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
+Zory of Knight,zory of knight,Refugia,322,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Zotrololo,zotrololo,Refugia,31,Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-17T17:53:56Z,,pending
 Zredujje,zredujje,Refugia,159,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Zrycioch Paladin,zrycioch paladin,Refugia,160,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-22T21:45:01Z,,pending
