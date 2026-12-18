@@ -1,6 +1,6 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Aammiitt,aammiitt,Yonabra,1163,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T01:28:49Z,,pending
-Aazirophts,aazirophts,Yonabra,304,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-17T17:53:56Z,,pending
+Aazirophts,aazirophts,Yonabra,305,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-18T20:29:29Z,,pending
 Abellann,abellann,Yonabra,8,Monk,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Abiel Anno,abiel anno,Yonabra,8,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-07T03:25:09Z,,pending
 Abla Mirbile,abla mirbile,Yonabra,37,Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
@@ -24,7 +24,7 @@ Agliareth,agliareth,Yonabra,482,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-
 Aigora Kina,aigora kina,Yonabra,56,Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-22T16:14:16Z,,pending
 Aike Deliciah,aike deliciah,Yonabra,63,Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Aike Ekah,aike ekah,Yonabra,31,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
-Aike vontadeh,aike vontadeh,Yonabra,1921,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Aike vontadeh,aike vontadeh,Yonabra,1922,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Airis Lotus,airis lotus,Yonabra,547,Exalted Monk,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-11T01:30:35Z,,pending
 Aiyune,aiyune,Yonabra,336,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Ajode Xyonabra,ajode xyonabra,Yonabra,33,Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
@@ -77,7 +77,7 @@ Ana Bruta,ana bruta,Yonabra,211,Exalted Monk,,,,,,,,,,2026-11-25T00:39:13Z,2026-
 Anbel Mauro,anbel mauro,Yonabra,35,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Anco Jest,anco jest,Yonabra,37,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T21:43:41Z,,pending
 And Karkalix,and karkalix,Yonabra,8,Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-11T01:30:35Z,,pending
-Andrew Fate,andrew fate,Yonabra,1131,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T01:28:49Z,,pending
+Andrew Fate,andrew fate,Yonabra,1132,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T01:28:49Z,,pending
 Andrew Noia,andrew noia,Yonabra,362,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-28T12:56:27Z,,pending
 Andrewdiggy,andrewdiggy,Yonabra,884,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T21:43:41Z,,pending
 Anfled,anfled,Yonabra,12,Paladin,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
@@ -119,7 +119,7 @@ Argos Boo,argos boo,Yonabra,49,Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12
 Arkeny,arkeny,Yonabra,426,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T21:43:41Z,,pending
 Arkfain Yena,arkfain yena,Yonabra,262,Royal Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Arkho,arkho,Yonabra,723,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-13T15:55:28Z,,pending
-Arkurk Renegado,arkurk renegado,Yonabra,215,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-29T21:43:41Z,,pending
+Arkurk Renegado,arkurk renegado,Yonabra,245,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-12-18T20:29:29Z,,pending
 Arligh,arligh,Yonabra,1268,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-17T17:53:56Z,,pending
 Armon Malerie,armon malerie,Yonabra,38,Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-12-06T13:23:28Z,,pending
 Arqueira Mii,arqueira mii,Yonabra,103,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
@@ -148,6 +148,7 @@ Assir Iron,assir iron,Yonabra,38,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-
 Asurax,asurax,Yonabra,414,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T16:14:16Z,,pending
 Atan Heal,atan heal,Yonabra,390,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Atan Knight,atan knight,Yonabra,564,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Atandeznove,atandeznove,Yonabra,5,Paladin,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-18T20:29:29Z,,pending
 Athas Xeme,athas xeme,Yonabra,89,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T14:59:01Z,,pending
 Athyo Rafty,athyo rafty,Yonabra,39,Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Atirador Indeciso,atirador indeciso,Yonabra,509,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T21:49:38Z,,pending
@@ -162,9 +163,10 @@ Aussie,aussie,Yonabra,335,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-23T14:32:
 Auza,auza,Yonabra,636,Elite Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Avalon Mage,avalon mage,Yonabra,8,Sorcerer,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Aviathorzin,aviathorzin,Yonabra,172,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-18T01:28:49Z,,pending
+Awakened Monster,awakened monster,Yonabra,1470,Royal Paladin,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-18T20:29:29Z,,pending
 Axe Forced,axe forced,Yonabra,207,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Axe Man Bear,axe man bear,Yonabra,619,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
-Axy,axy,Yonabra,1620,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
+Axy,axy,Yonabra,1621,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Az Nodt,az nodt,Yonabra,305,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-13T15:55:28Z,,pending
 Azaryel,azaryel,Yonabra,1195,Royal Paladin,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-30T15:18:55Z,,pending
 Azii,azii,Yonabra,120,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-19T18:59:45Z,,pending
@@ -189,7 +191,7 @@ Bank Retireddois,bank retireddois,Yonabra,2,Knight,,,,,,,,,,2026-11-16T01:59:32Z
 Bank Zanon,bank zanon,Yonabra,157,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Bankluid,bankluid,Yonabra,113,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Banzawa Brabo,banzawa brabo,Yonabra,249,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-21T17:27:32Z,,pending
-Barba Omago,barba omago,Yonabra,1305,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-17T17:53:56Z,,pending
+Barba Omago,barba omago,Yonabra,1305,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-18T20:29:29Z,,pending
 Barbie de juliete,barbie de juliete,Yonabra,115,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-11T18:04:39Z,,pending
 Bardog Knight,bardog knight,Yonabra,795,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-15T21:01:09Z,,pending
 Bareki,bareki,Yonabra,140,Monk,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-13T15:55:28Z,,pending
@@ -207,7 +209,7 @@ Beergamota Spirit,beergamota spirit,Yonabra,807,Elder Druid,,,,,,,,,,2026-11-24T
 Begui,begui,Yonabra,41,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Bel Raged,bel raged,Yonabra,446,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-21T01:28:19Z,,pending
 Bella Jade,bella jade,Yonabra,1106,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
-Belu,belu,Yonabra,1209,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T21:59:48Z,,pending
+Belu,belu,Yonabra,1209,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T20:29:29Z,,pending
 Belukz,belukz,Yonabra,669,Sorcerer,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Benicio Sopran,benicio sopran,Yonabra,9,Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-27T19:27:11Z,,pending
 Benmel,benmel,Yonabra,154,Royal Paladin,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
@@ -222,7 +224,7 @@ Beto Mermao,beto mermao,Yonabra,8,Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17
 Betowzz,betowzz,Yonabra,1214,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-16T13:28:33Z,,pending
 Bettowz,bettowz,Yonabra,2025,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-06T21:49:38Z,,pending
 Bhelklakolova,bhelklakolova,Yonabra,1732,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T13:23:28Z,,pending
-Bichao Porozzo,bichao porozzo,Yonabra,223,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-08T18:12:42Z,,pending
+Bichao Porozzo,bichao porozzo,Yonabra,226,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T20:29:29Z,,pending
 Biellshow,biellshow,Yonabra,1122,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T22:57:57Z,,pending
 Bigatuzyn,bigatuzyn,Yonabra,2046,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T13:23:28Z,,pending
 Bigoodin Insane,bigoodin insane,Yonabra,1056,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
@@ -235,7 +237,7 @@ Biro Devius,biro devius,Yonabra,710,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,
 Bjode Xyonabra,bjode xyonabra,Yonabra,33,Sorcerer,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Bjorn Costa Malhada,bjorn costa malhada,Yonabra,302,Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-16T13:28:33Z,,pending
 Black Assassin,black assassin,Yonabra,640,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-15T05:00:22Z,,pending
-Black Misto,black misto,Yonabra,1337,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Black Misto,black misto,Yonabra,1337,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Black Pencil,black pencil,Yonabra,238,Elder Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-18T14:59:01Z,,pending
 Blackbk,blackbk,Yonabra,26,Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-08T18:12:42Z,,pending
 Blackx Ikkigai,blackx ikkigai,Yonabra,480,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-20T18:35:38Z,,pending
@@ -256,7 +258,7 @@ Bob Rotqueedara,bob rotqueedara,Yonabra,7,Druid,,,,,,,,,,2026-11-21T17:27:32Z,20
 Bobo de Atum,bobo de atum,Yonabra,8,Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Bolt of Heaven,bolt of heaven,Yonabra,122,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-18T01:28:49Z,,pending
 Boltada Deleve,boltada deleve,Yonabra,695,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-25T00:39:13Z,,pending
-Bolzziosti,bolzziosti,Yonabra,2267,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Bolzziosti,bolzziosti,Yonabra,2268,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Bomba Anauger,bomba anauger,Yonabra,85,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T21:42:46Z,,pending
 Bomdrax,bomdrax,Yonabra,549,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Bomuzu,bomuzu,Yonabra,427,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
@@ -294,15 +296,15 @@ Brutal Waluus,brutal waluus,Yonabra,10,Monk,,,,,,,,,,2026-11-24T02:53:54Z,2026-1
 Bruxa da Encruza,bruxa da encruza,Yonabra,201,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
 Bryan Undead,bryan undead,Yonabra,9,Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Buddha Wizard,buddha wizard,Yonabra,157,Master Sorcerer,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
-Bugaloxz,bugaloxz,Yonabra,843,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
+Bugaloxz,bugaloxz,Yonabra,844,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Buganza Mercy,buganza mercy,Yonabra,150,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Buhzim,buhzim,Yonabra,1474,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
 Bullet Mustang,bullet mustang,Yonabra,368,Elder Druid,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
-Bumuzu,bumuzu,Yonabra,763,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
+Bumuzu,bumuzu,Yonabra,764,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T20:29:29Z,,pending
 But Cheer,but cheer,Yonabra,170,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-25T00:39:13Z,,pending
 Butina Dotrampo,butina dotrampo,Yonabra,24,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Buyhattsss,buyhattsss,Yonabra,363,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-18T14:59:01Z,,pending
-By Ling,by ling,Yonabra,1235,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-29T13:17:49Z,,pending
+By Ling,by ling,Yonabra,1239,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T20:29:29Z,,pending
 Bytalke Zeno,bytalke zeno,Yonabra,10,Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-20T18:35:38Z,,pending
 Caaiao,caaiao,Yonabra,1075,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-13T15:55:28Z,,pending
 Cabelinnz,cabelinnz,Yonabra,46,Knight,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
@@ -324,7 +326,7 @@ Canhao Aspersor,canhao aspersor,Yonabra,59,Elite Knight,,,,,,,,,,2026-11-22T21:4
 Canik Skywalker,canik skywalker,Yonabra,663,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T14:59:01Z,,pending
 Cap Choso,cap choso,Yonabra,176,Exalted Monk,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Cap multiverso,cap multiverso,Yonabra,8,Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
-Capa Roja,capa roja,Yonabra,494,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-09T03:43:18Z,,pending
+Capa Roja,capa roja,Yonabra,497,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T20:29:29Z,,pending
 Capixaba arretado,capixaba arretado,Yonabra,1021,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-11T01:30:35Z,,pending
 Capps On Lock,capps on lock,Yonabra,1244,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-15T05:00:22Z,,pending
 Capuerista Cruel,capuerista cruel,Yonabra,54,Paladin,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
@@ -361,7 +363,7 @@ Chevie,chevie,Yonabra,581,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-13
 Chichitox Mclovin,chichitox mclovin,Yonabra,24,Paladin,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Chico Maluco,chico maluco,Yonabra,872,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T14:59:01Z,,pending
 Chomboro,chomboro,Yonabra,188,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-08T18:12:42Z,,pending
-Chrisita,chrisita,Yonabra,1427,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Chrisita,chrisita,Yonabra,1428,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Chumbeex,chumbeex,Yonabra,1052,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Cieninixd,cieninixd,Yonabra,863,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Cilator,cilator,Yonabra,353,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-07T03:25:09Z,,pending
@@ -375,7 +377,7 @@ Clint Ash,clint ash,Yonabra,732,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-1
 Clive Caellum,clive caellum,Yonabra,144,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Cloudstrider,cloudstrider,Yonabra,834,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T13:17:49Z,,pending
 Cochilo Macabro,cochilo macabro,Yonabra,45,Master Sorcerer,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-06T21:49:38Z,,pending
-Codename Magruga,codename magruga,Yonabra,1403,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
+Codename Magruga,codename magruga,Yonabra,1405,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Coentro Sombrio,coentro sombrio,Yonabra,29,Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Coguis,coguis,Yonabra,437,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Coh en,coh en,Yonabra,2351,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
@@ -393,12 +395,12 @@ Coxinha Padaria Real,coxinha padaria real,Yonabra,13,Druid,,,,,,,,,,2026-11-22T1
 Coyotinho Profano,coyotinho profano,Yonabra,340,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-07T03:25:09Z,,pending
 Craniriens Levon,craniriens levon,Yonabra,8,Sorcerer,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Cravosrosa,cravosrosa,Yonabra,37,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
-Craxe,craxe,Yonabra,961,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
+Craxe,craxe,Yonabra,962,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T20:29:29Z,,pending
 Crazy Chemist,crazy chemist,Yonabra,292,Master Sorcerer,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Crfan Pro,crfan pro,Yonabra,8,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Crion Herax,crion herax,Yonabra,88,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Critykall,critykall,Yonabra,1422,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
-Crothroc Janinsire,crothroc janinsire,Yonabra,26,Knight,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T14:59:01Z,,pending
+Crothroc Janinsire,crothroc janinsire,Yonabra,31,Knight,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T14:59:01Z,,pending
 Cupcake Queen,cupcake queen,Yonabra,11,Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Curio Sem Sio,curio sem sio,Yonabra,318,Elder Druid,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Cyberpunk Batpp,cyberpunk batpp,Yonabra,387,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-16T13:28:33Z,,pending
@@ -437,7 +439,7 @@ Daryl Nightshade,daryl nightshade,Yonabra,1233,Master Sorcerer,,,,,,,,,,2026-11-
 David en Honera,david en honera,Yonabra,504,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T13:23:28Z,,pending
 David fushiguro,david fushiguro,Yonabra,87,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T01:28:19Z,,pending
 David Stardustz,david stardustz,Yonabra,40,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-30T15:18:55Z,,pending
-Davidzera Monk,davidzera monk,Yonabra,276,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Davidzera Monk,davidzera monk,Yonabra,278,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Davidzera Pacifista,davidzera pacifista,Yonabra,231,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-28T21:42:46Z,,pending
 Davidzera Pala,davidzera pala,Yonabra,514,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-22T16:14:16Z,,pending
 Daviz Mazolga,daviz mazolga,Yonabra,125,Exalted Monk,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
@@ -473,7 +475,7 @@ Diamont Arrow Seller,diamont arrow seller,Yonabra,13,Knight,,,,,,,,,,2026-11-19T
 Diana Banana,diana banana,Yonabra,1232,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-06T13:23:28Z,,pending
 Didiii Dragonborn,didiii dragonborn,Yonabra,892,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Dii Monk Wins,dii monk wins,Yonabra,130,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T22:57:57Z,,pending
-Dii Wins,dii wins,Yonabra,1534,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
+Dii Wins,dii wins,Yonabra,1535,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Dika Akund,dika akund,Yonabra,9,Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Dikais Javub,dikais javub,Yonabra,36,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-17T17:53:56Z,,pending
 Dimu Tadriel,dimu tadriel,Yonabra,8,Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
@@ -497,7 +499,7 @@ Doninha Dumas Frigo,doninha dumas frigo,Yonabra,643,Elder Druid,,,,,,,,,,2026-11
 Donmatoz,donmatoz,Yonabra,347,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Donna Kebab,donna kebab,Yonabra,450,Elder Druid,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-06T21:49:38Z,,pending
 Doot Diddly,doot diddly,Yonabra,294,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-13T15:55:28Z,,pending
-Doougz,doougz,Yonabra,1801,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
+Doougz,doougz,Yonabra,1802,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Dorno Minone,dorno minone,Yonabra,8,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Dougmir,dougmir,Yonabra,852,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-25T00:39:13Z,,pending
 Dougz Deathstroke,dougz deathstroke,Yonabra,852,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
@@ -558,6 +560,7 @@ Ekzin do Katz,ekzin do katz,Yonabra,140,Elite Knight,,,,,,,,,,2026-11-25T11:13:4
 El Echaury,el echaury,Yonabra,186,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-11T01:30:35Z,,pending
 El paaly,el paaly,Yonabra,73,Royal Paladin,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 El Shaolin,el shaolin,Yonabra,202,Exalted Monk,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-16T13:28:33Z,,pending
+Elder Lyrah,elder lyrah,Yonabra,284,Elder Druid,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-18T20:29:29Z,,pending
 Elder Mhyth,elder mhyth,Yonabra,540,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-24T14:49:26Z,,pending
 Elder Scholdriel,elder scholdriel,Yonabra,643,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Elduin,elduin,Yonabra,63,Exalted Monk,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-15T21:01:09Z,,pending
@@ -570,7 +573,7 @@ Elite Ark,elite ark,Yonabra,114,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026
 Elite Azurions,elite azurions,Yonabra,441,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
 Elite Dougg,elite dougg,Yonabra,22,Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Elite Furiomn,elite furiomn,Yonabra,58,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-14T02:24:18Z,,pending
-Elite Hussar,elite hussar,Yonabra,700,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
+Elite Hussar,elite hussar,Yonabra,700,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T20:29:29Z,,pending
 Elite Jeh,elite jeh,Yonabra,15,Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Elite Leopard,elite leopard,Yonabra,17,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Elite Mares,elite mares,Yonabra,224,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-20T09:58:14Z,,pending
@@ -579,7 +582,7 @@ Ell Destruccion,ell destruccion,Yonabra,251,Elite Knight,,,,,,,,,,2026-11-12T01:
 Ellite Piolhow,ellite piolhow,Yonabra,635,Elite Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Elon Lemmel,elon lemmel,Yonabra,8,Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Elonru Sahor,elonru sahor,Yonabra,8,Sorcerer,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
-Eltom Brown,eltom brown,Yonabra,1666,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
+Eltom Brown,eltom brown,Yonabra,1666,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Elton Knight Bondoso,elton knight bondoso,Yonabra,8,Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Elvidaw Darion,elvidaw darion,Yonabra,9,Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Elvish Talisman,elvish talisman,Yonabra,50,Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-15T15:38:52Z,,pending
@@ -606,21 +609,21 @@ Eve Atomic,eve atomic,Yonabra,667,Elder Druid,,,,,,,,,,2026-11-16T20:25:18Z,2026
 Evenhauana,evenhauana,Yonabra,18,Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Evil Burllock,evil burllock,Yonabra,386,Elite Knight,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Evil Druidd,evil druidd,Yonabra,24,Druid,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
-Evogaell,evogaell,Yonabra,1556,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
+Evogaell,evogaell,Yonabra,1557,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Ex ia,ex ia,Yonabra,1586,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
-Exatamenet,exatamenet,Yonabra,940,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-15T05:00:22Z,,pending
-Excalibur Warlord,excalibur warlord,Yonabra,978,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Exatamenet,exatamenet,Yonabra,940,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T20:29:29Z,,pending
+Excalibur Warlord,excalibur warlord,Yonabra,979,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Excelentissimo Senhor Doutor,excelentissimo senhor doutor,Yonabra,452,Master Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-28T12:56:27Z,,pending
 Excluida Yonabrado,excluida yonabrado,Yonabra,62,Elite Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-11-23T14:32:01Z,,pending
 Extremely,extremely,Yonabra,456,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-06T21:49:38Z,,pending
 Extz Demon,extz demon,Yonabra,125,Elder Druid,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Ey Dracony,ey dracony,Yonabra,7,None,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
-Ey Durkheim,ey durkheim,Yonabra,936,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-17T21:59:48Z,,pending
+Ey Durkheim,ey durkheim,Yonabra,936,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-18T20:29:29Z,,pending
 Fa Biinhoo,fa biinhoo,Yonabra,739,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-23T02:43:04Z,,pending
-Fabao do Caminhao,fabao do caminhao,Yonabra,28,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
+Fabao do Caminhao,fabao do caminhao,Yonabra,47,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-18T20:29:29Z,,pending
 Fabiinxd,fabiinxd,Yonabra,1514,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Fabio Desumilde,fabio desumilde,Yonabra,411,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
-Fabizera,fabizera,Yonabra,1199,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-30T03:23:54Z,,pending
+Fabizera,fabizera,Yonabra,1205,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Falcon Dex,falcon dex,Yonabra,392,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Falcon Guardian,falcon guardian,Yonabra,793,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-15T05:00:22Z,,pending
 Falynian,falynian,Yonabra,1011,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-29T21:43:41Z,,pending
@@ -632,7 +635,7 @@ Fatale,fatale,Yonabra,730,Elite Knight,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T
 Faukez,faukez,Yonabra,509,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Faxineiro,faxineiro,Yonabra,436,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-28T12:56:27Z,,pending
 Fazka Zycia,fazka zycia,Yonabra,521,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T01:28:49Z,,pending
-Fblackened,fblackened,Yonabra,832,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
+Fblackened,fblackened,Yonabra,832,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Fe Lypez,fe lypez,Yonabra,772,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T01:30:35Z,,pending
 Fear Djawix,fear djawix,Yonabra,1065,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
 Feehziin,feehziin,Yonabra,849,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-13T15:55:28Z,,pending
@@ -705,12 +708,12 @@ Gaby Astim,gaby astim,Yonabra,1496,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,202
 Gadotinho da Mari,gadotinho da mari,Yonabra,201,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
 Gakild,gakild,Yonabra,1973,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Galadriel adrak,galadriel adrak,Yonabra,55,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T14:59:01Z,,pending
-Gariontris Cath,gariontris cath,Yonabra,41,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-29T21:43:41Z,,pending
+Gariontris Cath,gariontris cath,Yonabra,57,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-18T20:29:29Z,,pending
 Garius Leeli,garius leeli,Yonabra,118,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Garotinha'Bibi,garotinha'bibi,Yonabra,212,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Gasthaus,gasthaus,Yonabra,489,Master Sorcerer,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Gaudenciio,gaudenciio,Yonabra,437,Paladin,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
-Gazparovisk,gazparovisk,Yonabra,1310,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-17T21:59:48Z,,pending
+Gazparovisk,gazparovisk,Yonabra,1310,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-18T20:29:29Z,,pending
 Gbiel Palermo,gbiel palermo,Yonabra,155,Royal Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Gdatti,gdatti,Yonabra,615,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Geek Roni,geek roni,Yonabra,514,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-18T14:59:01Z,,pending
@@ -727,7 +730,7 @@ Gevi Santon,gevi santon,Yonabra,127,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2
 Gheleon,gheleon,Yonabra,559,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Ghost Highknight,ghost highknight,Yonabra,706,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Gigi Andalucia,gigi andalucia,Yonabra,397,Elder Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-13T15:55:28Z,,pending
-Gigio The Almighty,gigio the almighty,Yonabra,474,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-11T01:30:35Z,,pending
+Gigio The Almighty,gigio the almighty,Yonabra,477,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-18T20:29:29Z,,pending
 Gimli Witch,gimli witch,Yonabra,144,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Gio Poa,gio poa,Yonabra,332,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
 Giusepe Cagrande,giusepe cagrande,Yonabra,44,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
@@ -745,7 +748,7 @@ Gotinha do mal,gotinha do mal,Yonabra,699,Elite Knight,,,,,,,,,,2026-11-19T00:19
 Gourgar,gourgar,Yonabra,314,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-05T10:38:21Z,,pending
 Govin Gakeelin,govin gakeelin,Yonabra,20,Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-19T18:59:45Z,,pending
 Grakin Galiteas,grakin galiteas,Yonabra,8,Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
-Grandiosigreja,grandiosigreja,Yonabra,85,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-09T03:43:18Z,,pending
+Grandiosigreja,grandiosigreja,Yonabra,105,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T20:29:29Z,,pending
 Great Beorn,great beorn,Yonabra,330,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-13T15:55:28Z,,pending
 Grimlow,grimlow,Yonabra,527,Royal Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-11T18:04:39Z,,pending
 Groo Mash,groo mash,Yonabra,357,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
@@ -778,8 +781,8 @@ Halka Helor,halka helor,Yonabra,1746,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,
 Hamburgola,hamburgola,Yonabra,17,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Hammer Lore,hammer lore,Yonabra,488,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T20:24:23Z,,pending
 Hanbow,hanbow,Yonabra,332,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
-Handsz,handsz,Yonabra,1176,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
-Hank The Tankk,hank the tankk,Yonabra,330,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-08T18:12:42Z,,pending
+Handsz,handsz,Yonabra,1177,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T20:29:29Z,,pending
+Hank The Tankk,hank the tankk,Yonabra,332,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T20:29:29Z,,pending
 Hannalcio,hannalcio,Yonabra,1325,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T03:13:04Z,,pending
 Happy Mighty,happy mighty,Yonabra,603,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T14:59:01Z,,pending
 Hardfrost,hardfrost,Yonabra,1082,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-11T18:04:39Z,,pending
@@ -792,7 +795,7 @@ Haztha,haztha,Yonabra,1463,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T
 Healedy,healedy,Yonabra,2327,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Healer Frustado,healer frustado,Yonabra,70,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-22T16:14:16Z,,pending
 Heidi,heidi,Yonabra,648,Elite Knight,,,,,,,,,,2026-11-18T07:20:56Z,2026-12-15T05:00:22Z,,pending
-Heldrax Relajado,heldrax relajado,Yonabra,1026,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-17T23:29:35Z,,pending
+Heldrax Relajado,heldrax relajado,Yonabra,1033,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Heleonnora,heleonnora,Yonabra,679,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-06T13:23:28Z,,pending
 Hell Kuta,hell kuta,Yonabra,515,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-17T21:59:48Z,,pending
 Hell Shakao,hell shakao,Yonabra,942,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T01:28:49Z,,pending
@@ -807,7 +810,7 @@ Heross,heross,Yonabra,607,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11
 Herr Flapp,herr flapp,Yonabra,248,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Hetifield,hetifield,Yonabra,170,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T14:59:01Z,,pending
 Hie,hie,Yonabra,899,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-17T21:59:48Z,,pending
-Highmage Hidden,highmage hidden,Yonabra,2097,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Highmage Hidden,highmage hidden,Yonabra,2098,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Hinata Sakaguchi,hinata sakaguchi,Yonabra,133,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-22T21:45:01Z,,pending
 Hinata Sannin,hinata sannin,Yonabra,162,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Hithibwyn Tira,hithibwyn tira,Yonabra,31,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-16T01:59:32Z,,pending
@@ -816,7 +819,7 @@ Holisyk,holisyk,Yonabra,35,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23
 Holydjoow,holydjoow,Yonabra,639,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-11T01:30:35Z,,pending
 Hopin Flesto,hopin flesto,Yonabra,9,Knight,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Horazy,horazy,Yonabra,1156,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-13T15:55:28Z,,pending
-Hord Lionheart,hord lionheart,Yonabra,999,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Hord Lionheart,hord lionheart,Yonabra,1000,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Horki,horki,Yonabra,200,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-29T21:43:41Z,,pending
 Huchirimaja,huchirimaja,Yonabra,191,Royal Paladin,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-04T16:56:42Z,,pending
 Hunter Amarth,hunter amarth,Yonabra,508,Royal Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-17T17:53:56Z,,pending
@@ -833,12 +836,12 @@ Iiori Yagami,iiori yagami,Yonabra,303,Exalted Monk,,,,,,,,,,2026-11-20T01:45:50Z
 Ilik,ilik,Yonabra,546,Royal Paladin,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Iluma,iluma,Yonabra,394,Exalted Monk,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-18T01:28:49Z,,pending
 Ilutin Star,ilutin star,Yonabra,1405,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-07T03:25:09Z,,pending
-Im Duren,im duren,Yonabra,931,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Im Duren,im duren,Yonabra,932,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Imhoothep,imhoothep,Yonabra,1048,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-16T13:28:33Z,,pending
 Imortan Jow,imortan jow,Yonabra,1775,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
 Imperio Oscuro,imperio oscuro,Yonabra,492,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Improbao,improbao,Yonabra,935,Elite Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-12-06T13:23:28Z,,pending
-In Thuio,in thuio,Yonabra,1758,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
+In Thuio,in thuio,Yonabra,1765,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Ind Ltda,ind ltda,Yonabra,442,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Indeex,indeex,Yonabra,680,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-21T09:43:17Z,,pending
 Ingrid Star,ingrid star,Yonabra,46,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-17T17:53:56Z,,pending
@@ -862,8 +865,9 @@ Ithe Kimmhir,ithe kimmhir,Yonabra,73,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-1
 Itz Archer,itz archer,Yonabra,1836,Royal Paladin,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-15T05:00:22Z,,pending
 Itz Dacapin,itz dacapin,Yonabra,142,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T21:49:38Z,,pending
 Itz Dacapina,itz dacapina,Yonabra,8,Paladin,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
-Itz Farias,itz farias,Yonabra,1085,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T14:59:01Z,,pending
+Itz Farias,itz farias,Yonabra,1086,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T14:59:01Z,,pending
 Itz Marretada,itz marretada,Yonabra,1465,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
+Ivan Yasir,ivan yasir,Yonabra,8,Knight,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-18T20:29:29Z,,pending
 Ivankornya Phekriron,ivankornya phekriron,Yonabra,38,Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-11T18:04:39Z,,pending
 Ivichoo,ivichoo,Yonabra,793,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-06T21:49:38Z,,pending
 Jabuticabinha Delamores,jabuticabinha delamores,Yonabra,372,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
@@ -875,7 +879,7 @@ Jad do Canudo,jad do canudo,Yonabra,351,Master Sorcerer,,,,,,,,,,2026-11-30T03:2
 Jad Lady,jad lady,Yonabra,15,Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Jad the Healer,jad the healer,Yonabra,208,Druid,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Jakermione,jakermione,Yonabra,50,Master Sorcerer,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
-Jaki Helor,jaki helor,Yonabra,1581,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Jaki Helor,jaki helor,Yonabra,1582,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Jako Night,jako night,Yonabra,61,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Jakoladin,jakoladin,Yonabra,207,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Janine Furious,janine furious,Yonabra,365,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-30T03:23:54Z,,pending
@@ -894,7 +898,7 @@ Jhon Magmavor,jhon magmavor,Yonabra,459,Royal Paladin,,,,,,,,,,2026-11-12T01:33:
 Jhony Patata,jhony patata,Yonabra,1042,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-26T22:57:57Z,,pending
 Jilo da rotatoria,jilo da rotatoria,Yonabra,801,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-11T01:30:35Z,,pending
 Jin Hatsu,jin hatsu,Yonabra,170,Master Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Jisako,jisako,Yonabra,456,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-25T00:39:13Z,,pending
+Jisako,jisako,Yonabra,457,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-18T20:29:29Z,,pending
 Jo Bench,jo bench,Yonabra,80,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Joao Eks,joao eks,Yonabra,8,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Joao Ekzz,joao ekzz,Yonabra,1360,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-16T01:59:32Z,,pending
@@ -929,27 +933,27 @@ Kalkaros,kalkaros,Yonabra,898,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026
 Kamila Meirellis,kamila meirellis,Yonabra,124,Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-04T16:56:42Z,,pending
 Kankoshii,kankoshii,Yonabra,468,Elder Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Kaoticko,kaoticko,Yonabra,1209,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T13:23:28Z,,pending
-Kaperufrino lord,kaperufrino lord,Yonabra,109,Elite Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
+Kaperufrino lord,kaperufrino lord,Yonabra,112,Elite Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-18T20:29:29Z,,pending
 Kapoti,kapoti,Yonabra,513,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-19T00:19:21Z,,pending
 Kard Denya,kard denya,Yonabra,8,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Karia Jack,karia jack,Yonabra,9,Monk,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-30T03:23:54Z,,pending
 Kariana Thad,kariana thad,Yonabra,8,Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-16T13:28:33Z,,pending
 Karim Kareen,karim kareen,Yonabra,582,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T13:23:28Z,,pending
 Karlin Black,karlin black,Yonabra,584,Elite Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
-Karlinhos,karlinhos,Yonabra,1231,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
-Karpy,karpy,Yonabra,1176,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T01:28:49Z,,pending
+Karlinhos,karlinhos,Yonabra,1236,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
+Karpy,karpy,Yonabra,1177,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T01:28:49Z,,pending
 Kashealo,kashealo,Yonabra,8,Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Kataguruma Relampago,kataguruma relampago,Yonabra,52,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-21T01:28:19Z,,pending
 Katapora Ek,katapora ek,Yonabra,543,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-18T01:28:49Z,,pending
 Katniss Jawx,katniss jawx,Yonabra,335,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T22:57:57Z,,pending
-Katzwinckel,katzwinckel,Yonabra,1764,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
+Katzwinckel,katzwinckel,Yonabra,1765,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Kauf,kauf,Yonabra,76,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-17T15:55:55Z,,pending
 Kauh Drogo,kauh drogo,Yonabra,62,Elite Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Kawarii,kawarii,Yonabra,394,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T18:04:39Z,,pending
 Kayo Invencivel,kayo invencivel,Yonabra,1412,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Kayzor,kayzor,Yonabra,347,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-06T13:23:28Z,,pending
-Kazarion,kazarion,Yonabra,444,Royal Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-11T01:30:35Z,,pending
-Kdsshap,kdsshap,Yonabra,2061,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Kazarion,kazarion,Yonabra,447,Royal Paladin,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-18T20:29:29Z,,pending
+Kdsshap,kdsshap,Yonabra,2061,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Kear Alcledo,kear alcledo,Yonabra,8,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Keimith,keimith,Yonabra,967,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Kenatan,kenatan,Yonabra,268,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -960,9 +964,9 @@ Ketiones,ketiones,Yonabra,1474,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-1
 Kevison,kevison,Yonabra,683,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-13T15:55:28Z,,pending
 Khalai Knight,khalai knight,Yonabra,126,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-21T01:28:19Z,,pending
 Khaldon Al Wisha,khaldon al wisha,Yonabra,734,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
-Kharsek,kharsek,Yonabra,2218,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Kharsek,kharsek,Yonabra,2219,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Khed Moonlit,khed moonlit,Yonabra,446,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T14:59:01Z,,pending
-Kiathyn Taya,kiathyn taya,Yonabra,594,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T14:59:01Z,,pending
+Kiathyn Taya,kiathyn taya,Yonabra,595,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T14:59:01Z,,pending
 Kigan Sathus,kigan sathus,Yonabra,103,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-16T13:28:33Z,,pending
 Kiko,kiko,Yonabra,1375,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T03:13:04Z,,pending
 Kiladix Malan,kiladix malan,Yonabra,380,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T14:59:01Z,,pending
@@ -973,14 +977,14 @@ Kinbrinar,kinbrinar,Yonabra,368,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-1
 King Bizzy,king bizzy,Yonabra,462,Elder Druid,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 King Coraja,king coraja,Yonabra,1728,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 King Infinytum,king infinytum,Yonabra,2404,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T17:53:56Z,,pending
-King Nelson,king nelson,Yonabra,841,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T04:08:20Z,,pending
+King Nelson,king nelson,Yonabra,843,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-18T20:29:29Z,,pending
 King of Zebu,king of zebu,Yonabra,172,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 King Payet,king payet,Yonabra,413,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 King Tharkun,king tharkun,Yonabra,46,Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 King Todde,king todde,Yonabra,573,Master Sorcerer,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Kio Kasacashi,kio kasacashi,Yonabra,930,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Kiryn Alt,kiryn alt,Yonabra,1300,Master Sorcerer,,,,,,,,,,2026-11-24T14:49:26Z,2026-12-17T21:59:48Z,,pending
-Kiryn Elk,kiryn elk,Yonabra,1104,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
+Kiryn Elk,kiryn elk,Yonabra,1105,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
 Kitt Kett,kitt kett,Yonabra,423,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-18T01:28:49Z,,pending
 Kiver Kodritton,kiver kodritton,Yonabra,72,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-18T14:59:01Z,,pending
 Kmisa Dez,kmisa dez,Yonabra,308,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T21:49:38Z,,pending
@@ -993,13 +997,13 @@ Knott in,knott in,Yonabra,465,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-1
 Kobullit Yomara,kobullit yomara,Yonabra,8,Monk,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Kodbra,kodbra,Yonabra,778,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-13T15:55:28Z,,pending
 Kofishow,kofishow,Yonabra,1138,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-05T20:24:23Z,,pending
-Kojiro Archaios,kojiro archaios,Yonabra,632,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
-Kojjo,kojjo,Yonabra,506,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-17T21:59:48Z,,pending
+Kojiro Archaios,kojiro archaios,Yonabra,633,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
+Kojjo,kojjo,Yonabra,507,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-18T20:29:29Z,,pending
 Kojjoed,kojjoed,Yonabra,37,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Komero Tuborako,komero tuborako,Yonabra,48,Master Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Kon Tik,kon tik,Yonabra,453,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
 Korbix,korbix,Yonabra,226,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T21:43:41Z,,pending
-Korshan,korshan,Yonabra,541,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-18T01:28:49Z,,pending
+Korshan,korshan,Yonabra,544,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-18T01:28:49Z,,pending
 Koszzmar,koszzmar,Yonabra,300,Master Sorcerer,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-17T21:59:48Z,,pending
 Kouht,kouht,Yonabra,1533,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-16T13:28:33Z,,pending
 Koze Potter,koze potter,Yonabra,1180,Master Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-05T10:38:21Z,,pending
@@ -1032,7 +1036,7 @@ Landsailer,landsailer,Yonabra,46,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026
 Langumbel Sarius,langumbel sarius,Yonabra,568,Elder Druid,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Lapa,lapa,Yonabra,549,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Lapiizhero,lapiizhero,Yonabra,814,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
-Larguei Voce,larguei voce,Yonabra,1282,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T18:04:39Z,,pending
+Larguei Voce,larguei voce,Yonabra,1285,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T20:29:29Z,,pending
 Lariiesz,lariiesz,Yonabra,1212,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-28T12:56:27Z,,pending
 Lariisa Manoela,lariisa manoela,Yonabra,25,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Larming Vengand,larming vengand,Yonabra,8,Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
@@ -1044,7 +1048,7 @@ Laya Galiel,laya galiel,Yonabra,605,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,
 Laymon Wazre,laymon wazre,Yonabra,162,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-16T20:25:18Z,,pending
 Laysa-purple,laysa-purple,Yonabra,268,Elder Druid,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Lazim Knight,lazim knight,Yonabra,319,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
-Le Scorpion,le scorpion,Yonabra,2271,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Le Scorpion,le scorpion,Yonabra,2273,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Lea Kat,lea kat,Yonabra,1094,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Ledha Scholdriel,ledha scholdriel,Yonabra,2260,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-16T13:28:33Z,,pending
 Lee Toucedo,lee toucedo,Yonabra,1235,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
@@ -1096,7 +1100,7 @@ Lobo da Bovespa,lobo da bovespa,Yonabra,145,Master Sorcerer,,,,,,,,,,2026-11-12T
 Lock Levoxa,lock levoxa,Yonabra,232,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Lockito on tenebra,lockito on tenebra,Yonabra,740,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T14:59:01Z,,pending
 Log Lik,log lik,Yonabra,957,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
-Lolzin Cruzmaltino,lolzin cruzmaltino,Yonabra,675,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-17T21:59:48Z,,pending
+Lolzin Cruzmaltino,lolzin cruzmaltino,Yonabra,675,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-18T20:29:29Z,,pending
 Lora Arem,lora arem,Yonabra,110,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Lord Archeiro,lord archeiro,Yonabra,115,Royal Paladin,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-18T01:28:49Z,,pending
 Lord Coragem,lord coragem,Yonabra,20,Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
@@ -1118,7 +1122,7 @@ Lordcolona,lordcolona,Yonabra,50,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,202
 Lordkinaa,lordkinaa,Yonabra,365,Elite Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Lorim Ze Daseguas,lorim ze daseguas,Yonabra,10,Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Losing Sleep,losing sleep,Yonabra,1229,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
-Lost Netinho,lost netinho,Yonabra,173,Master Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-18T01:28:49Z,,pending
+Lost Netinho,lost netinho,Yonabra,176,Master Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-18T01:28:49Z,,pending
 Lost Oiduku,lost oiduku,Yonabra,107,Master Sorcerer,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Lost Prince,lost prince,Yonabra,1180,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-09T03:43:18Z,,pending
 Lostshields,lostshields,Yonabra,19,Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
@@ -1142,10 +1146,10 @@ Lunar'light,lunar'light,Yonabra,775,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2
 Luno da Luna,luno da luna,Yonabra,36,Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Luskerah,luskerah,Yonabra,1576,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T01:28:49Z,,pending
 Lutadora Yonabra,lutadora yonabra,Yonabra,2,Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
-Luwiki,luwiki,Yonabra,526,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
+Luwiki,luwiki,Yonabra,527,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Luxa Alaverion,luxa alaverion,Yonabra,35,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Luxus San,luxus san,Yonabra,581,Royal Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
-Ma Druuga,ma druuga,Yonabra,501,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-16T13:28:33Z,,pending
+Ma Druuga,ma druuga,Yonabra,504,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T20:29:29Z,,pending
 Ma rianne,ma rianne,Yonabra,1193,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-14T17:58:01Z,,pending
 Maaarquesm,maaarquesm,Yonabra,303,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-18T01:28:49Z,,pending
 Maanzi,maanzi,Yonabra,174,Exalted Monk,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
@@ -1177,13 +1181,13 @@ Magnezonee,magnezonee,Yonabra,317,Elite Knight,,,,,,,,,,2026-12-17T17:53:56Z,202
 Mago Poderozo,mago poderozo,Yonabra,45,Master Sorcerer,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-17T17:53:56Z,,pending
 Magus Marx,magus marx,Yonabra,1237,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T10:38:21Z,,pending
 Mah Magma,mah magma,Yonabra,170,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
-Mahitto,mahitto,Yonabra,871,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
+Mahitto,mahitto,Yonabra,870,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Maikiin,maikiin,Yonabra,1906,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
-Maikiinhow,maikiinhow,Yonabra,15,None,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
+Maikiinhow,maikiinhow,Yonabra,19,None,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-18T20:29:29Z,,pending
 Main one punchman,main one punchman,Yonabra,351,Exalted Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-22T06:40:07Z,,pending
 Majestic wolf coyote,majestic wolf coyote,Yonabra,269,Master Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-12-06T03:13:04Z,,pending
 Majjor Trojan,majjor trojan,Yonabra,34,Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-16T13:28:33Z,,pending
-Major Prime,major prime,Yonabra,1671,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
+Major Prime,major prime,Yonabra,1672,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T20:29:29Z,,pending
 Major Stamina,major stamina,Yonabra,54,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Malavi Tuah,malavi tuah,Yonabra,333,Exalted Monk,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
 Malirothir Malune,malirothir malune,Yonabra,35,Master Sorcerer,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
@@ -1197,15 +1201,15 @@ Manguinha Rosa,manguinha rosa,Yonabra,540,Elder Druid,,,,,,,,,,2026-11-30T03:23:
 Manomage,manomage,Yonabra,452,Elder Druid,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Maooz,maooz,Yonabra,31,Exalted Monk,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Mapru,mapru,Yonabra,281,Master Sorcerer,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
-Marce Sennin,marce sennin,Yonabra,107,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-23T14:32:01Z,,pending
+Marce Sennin,marce sennin,Yonabra,117,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Marcus Wolfsoul,marcus wolfsoul,Yonabra,1357,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Mariel Adragonos,mariel adragonos,Yonabra,348,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T14:59:01Z,,pending
 Marina Sorvetao,marina sorvetao,Yonabra,41,Master Sorcerer,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
-Markinhos fernandes,markinhos fernandes,Yonabra,1900,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Markinhos fernandes,markinhos fernandes,Yonabra,1901,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Marmitex Megazord,marmitex megazord,Yonabra,696,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-05T10:38:21Z,,pending
 Marotinho,marotinho,Yonabra,1182,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Marq In,marq in,Yonabra,1449,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
-Marrameow,marrameow,Yonabra,849,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T13:23:28Z,,pending
+Marrameow,marrameow,Yonabra,850,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T20:29:29Z,,pending
 Marteludo Lutador,marteludo lutador,Yonabra,192,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Maseado,maseado,Yonabra,799,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T01:28:49Z,,pending
 Mastertchai,mastertchai,Yonabra,462,Master Sorcerer,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-06T03:13:04Z,,pending
@@ -1231,7 +1235,7 @@ Me Nine,me nine,Yonabra,1128,Elder Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-0
 Mediotha,mediotha,Yonabra,1200,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T14:59:01Z,,pending
 Meelora,meelora,Yonabra,300,Master Sorcerer,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-15T15:38:52Z,,pending
 Mega Century,mega century,Yonabra,42,Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
-Megafiree,megafiree,Yonabra,1572,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-05T20:24:23Z,,pending
+Megafiree,megafiree,Yonabra,1573,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-18T20:29:29Z,,pending
 Meikon,meikon,Yonabra,503,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-22T21:45:01Z,,pending
 Melezyn,melezyn,Yonabra,591,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-22T21:45:01Z,,pending
 Melhiam,melhiam,Yonabra,183,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-08T18:12:42Z,,pending
@@ -1288,7 +1292,7 @@ Miss Snape,miss snape,Yonabra,72,Master Sorcerer,,,,,,,,,,2026-11-24T02:53:54Z,2
 Misses Albino,misses albino,Yonabra,191,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-18T01:28:49Z,,pending
 Missinemo,missinemo,Yonabra,39,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-17T15:55:55Z,,pending
 Missions,missions,Yonabra,1075,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-08T18:12:42Z,,pending
-Mister Albino,mister albino,Yonabra,202,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-18T01:28:49Z,,pending
+Mister Albino,mister albino,Yonabra,203,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-18T01:28:49Z,,pending
 Mister Burst,mister burst,Yonabra,2156,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-16T13:28:33Z,,pending
 Mistic Clowler,mistic clowler,Yonabra,1601,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T14:59:01Z,,pending
 Misty Kyth,misty kyth,Yonabra,185,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
@@ -1309,7 +1313,7 @@ Monjo Aang,monjo aang,Yonabra,129,Exalted Monk,,,,,,,,,,2026-12-05T20:24:23Z,202
 Monk Bu,monk bu,Yonabra,124,Exalted Monk,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-25T11:13:45Z,,pending
 Monk Gaiato,monk gaiato,Yonabra,311,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-09T03:43:18Z,,pending
 Monk Lendario,monk lendario,Yonabra,386,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
-Monk Regenerado,monk regenerado,Yonabra,487,Exalted Monk,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-18T01:28:49Z,,pending
+Monk Regenerado,monk regenerado,Yonabra,488,Exalted Monk,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-18T01:28:49Z,,pending
 Monk Vamphyy,monk vamphyy,Yonabra,673,Exalted Monk,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-08T18:12:42Z,,pending
 Monkei The Dark,monkei the dark,Yonabra,457,Exalted Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-05T20:24:23Z,,pending
 Monkinas,monkinas,Yonabra,433,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
@@ -1326,7 +1330,7 @@ Mora Jabber,mora jabber,Yonabra,20,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-
 Moreniinhoo,moreniinhoo,Yonabra,1672,Master Sorcerer,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-11T18:04:39Z,,pending
 Morgado Entediado,morgado entediado,Yonabra,577,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Morrigan Ravencrest,morrigan ravencrest,Yonabra,40,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
-Mort Hotrox,mort hotrox,Yonabra,1011,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-17T21:59:48Z,,pending
+Mort Hotrox,mort hotrox,Yonabra,1011,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T20:29:29Z,,pending
 Morth Hotrox,morth hotrox,Yonabra,1147,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Morthag,morthag,Yonabra,145,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-06T03:13:04Z,,pending
 Mounqi,mounqi,Yonabra,110,Exalted Monk,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-07T03:25:09Z,,pending
@@ -1334,7 +1338,7 @@ Mugano,mugano,Yonabra,8,Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14
 Munix Wins,munix wins,Yonabra,869,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T17:27:32Z,,pending
 Murgo Teranox,murgo teranox,Yonabra,9,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Murros Sinceros,murros sinceros,Yonabra,35,Exalted Monk,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
-Muscle Monk,muscle monk,Yonabra,505,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Muscle Monk,muscle monk,Yonabra,505,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Muternos,muternos,Yonabra,206,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-17T17:53:56Z,,pending
 Mykee Baguncinha,mykee baguncinha,Yonabra,508,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
 Myleidizinha,myleidizinha,Yonabra,801,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-18T14:59:01Z,,pending
@@ -1352,7 +1356,7 @@ Mytth Dearrow,mytth dearrow,Yonabra,1460,Royal Paladin,,,,,,,,,,2026-11-17T23:29
 Mytth Kuraah,mytth kuraah,Yonabra,988,Elder Druid,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Nagmaraza,nagmaraza,Yonabra,14,Knight,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-22T06:40:07Z,,pending
 Naicol uno,naicol uno,Yonabra,191,Exalted Monk,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-11T18:04:39Z,,pending
-Naitiszin,naitiszin,Yonabra,1283,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
+Naitiszin,naitiszin,Yonabra,1290,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-18T20:29:29Z,,pending
 Nakssu,nakssu,Yonabra,221,Exalted Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-17T21:59:48Z,,pending
 Nandex ay,nandex ay,Yonabra,137,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Nao Passara,nao passara,Yonabra,42,Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
@@ -1371,6 +1375,7 @@ Negatividade,negatividade,Yonabra,468,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z
 Nelad Isback,nelad isback,Yonabra,408,Elder Druid,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Nemi Jizer,nemi jizer,Yonabra,88,Sorcerer,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Nenas Gyn Maga,nenas gyn maga,Yonabra,120,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
+Neno Santis,neno santis,Yonabra,9,Sorcerer,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-18T20:29:29Z,,pending
 Neotroxx,neotroxx,Yonabra,800,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-21T23:10:05Z,,pending
 Netera da Bilera,netera da bilera,Yonabra,54,Royal Paladin,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Neverlucky Babyrage,neverlucky babyrage,Yonabra,844,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-30T15:18:55Z,,pending
@@ -1394,7 +1399,7 @@ Ninja,ninja,Yonabra,1841,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T
 Nino Kinaite,nino kinaite,Yonabra,806,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-18T14:59:01Z,,pending
 Nionz,nionz,Yonabra,399,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-07T03:25:09Z,,pending
 Nirak Shiru,nirak shiru,Yonabra,104,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-07T03:25:09Z,,pending
-Nixxon Eretks,nixxon eretks,Yonabra,1891,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Nixxon Eretks,nixxon eretks,Yonabra,1892,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Nizuwu,nizuwu,Yonabra,259,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
 Njorn,njorn,Yonabra,2046,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 No Follow,no follow,Yonabra,126,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
@@ -1402,14 +1407,14 @@ Nobre Warrior,nobre warrior,Yonabra,490,Elite Knight,,,,,,,,,,2026-12-06T03:13:0
 Nobru Magistel,nobru magistel,Yonabra,213,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Nock Ture,nock ture,Yonabra,429,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-26T22:57:57Z,,pending
 Nocturn,nocturn,Yonabra,636,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
-Nogzeracs,nogzeracs,Yonabra,272,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
+Nogzeracs,nogzeracs,Yonabra,275,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Noitara,noitara,Yonabra,429,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Nollie Raff,nollie raff,Yonabra,980,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T14:59:01Z,,pending
 Noobzinha,noobzinha,Yonabra,33,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-21T23:10:05Z,,pending
-Nosfera Hatzordd,nosfera hatzordd,Yonabra,1417,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Nosfera Hatzordd,nosfera hatzordd,Yonabra,1417,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Notskier,notskier,Yonabra,26,Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Nox Megalomania,nox megalomania,Yonabra,235,Exalted Monk,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
-Noxhit Sniper,noxhit sniper,Yonabra,499,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Noxhit Sniper,noxhit sniper,Yonabra,501,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Noxis Abyssal,noxis abyssal,Yonabra,1200,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Nubyx,nubyx,Yonabra,257,Exalted Monk,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Nukelar,nukelar,Yonabra,797,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-18T01:28:49Z,,pending
@@ -1427,14 +1432,14 @@ Obinek,obinek,Yonabra,516,Elite Knight,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T
 Odiabo Verde,odiabo verde,Yonabra,703,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T17:53:56Z,,pending
 Odr,odr,Yonabra,1236,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T18:04:39Z,,pending
 Ohime Campanini,ohime campanini,Yonabra,721,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-17T17:53:56Z,,pending
-Okazaaki,okazaaki,Yonabra,1859,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
+Okazaaki,okazaaki,Yonabra,1860,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T20:29:29Z,,pending
 Okazaakii,okazaakii,Yonabra,1510,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T01:28:49Z,,pending
 Okazaakin,okazaakin,Yonabra,1470,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
-Okuma,okuma,Yonabra,226,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-18T14:59:01Z,,pending
+Okuma,okuma,Yonabra,228,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-18T14:59:01Z,,pending
 Olavoltz,olavoltz,Yonabra,1632,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-07T03:25:09Z,,pending
 Old Forgotten,old forgotten,Yonabra,1055,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-15T05:00:22Z,,pending
 Ominae Yu,ominae yu,Yonabra,2048,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
-Omnick,omnick,Yonabra,350,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-28T12:56:27Z,,pending
+Omnick,omnick,Yonabra,362,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T20:29:29Z,,pending
 Onette,onette,Yonabra,717,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T14:59:01Z,,pending
 Onsra,onsra,Yonabra,1262,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-18T14:59:01Z,,pending
 Opizzaiolo,opizzaiolo,Yonabra,1082,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
@@ -1451,6 +1456,7 @@ Ozux Marihira,ozux marihira,Yonabra,37,Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026
 Pablo Dopico,pablo dopico,Yonabra,708,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-07T03:25:09Z,,pending
 Pacifico Guerra,pacifico guerra,Yonabra,8,Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Padeiro Healer,padeiro healer,Yonabra,1606,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
+Paget Brewst,paget brewst,Yonabra,172,Sorcerer,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-18T20:29:29Z,,pending
 Pago na hunt,pago na hunt,Yonabra,48,Elite Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Pai Bigode,pai bigode,Yonabra,359,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Pai do Raulzito,pai do raulzito,Yonabra,213,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-19T18:59:45Z,,pending
@@ -1474,12 +1480,12 @@ Pastelito Magico,pastelito magico,Yonabra,449,Elite Knight,,,,,,,,,,2026-11-21T1
 Patativa Saire,patativa saire,Yonabra,678,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T21:49:38Z,,pending
 Patriccia Knight,patriccia knight,Yonabra,428,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Paulatinu,paulatinu,Yonabra,43,Royal Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
-Pedrao Geladeira,pedrao geladeira,Yonabra,1907,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
-Pedrao Magee,pedrao magee,Yonabra,248,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T17:53:56Z,,pending
+Pedrao Geladeira,pedrao geladeira,Yonabra,1908,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
+Pedrao Magee,pedrao magee,Yonabra,250,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Pedro Darkness Knight,pedro darkness knight,Yonabra,420,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Pegador de tier,pegador de tier,Yonabra,85,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
-Pegasus Druid,pegasus druid,Yonabra,1299,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
-Peh Gordexx,peh gordexx,Yonabra,489,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T13:23:28Z,,pending
+Pegasus Druid,pegasus druid,Yonabra,1299,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
+Peh Gordexx,peh gordexx,Yonabra,501,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Peh gordin,peh gordin,Yonabra,98,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Pelao Foca,pelao foca,Yonabra,138,Elder Druid,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 Pelia,pelia,Yonabra,11,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -1487,9 +1493,9 @@ Pelps Olelps,pelps olelps,Yonabra,587,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09
 Pencilgon,pencilgon,Yonabra,599,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T15:18:55Z,,pending
 Penellopinhaa,penellopinhaa,Yonabra,329,Royal Paladin,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 Penta Wuerna,penta wuerna,Yonabra,12,Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
-Pepita Veraz,pepita veraz,Yonabra,340,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
+Pepita Veraz,pepita veraz,Yonabra,341,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Pequena Moeda,pequena moeda,Yonabra,318,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
-Pereh,pereh,Yonabra,1008,Master Sorcerer,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
+Pereh,pereh,Yonabra,1009,Master Sorcerer,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-18T20:29:29Z,,pending
 Perninha Magic,perninha magic,Yonabra,435,Master Sorcerer,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Perroberto Jumex,perroberto jumex,Yonabra,281,Royal Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Perxou,perxou,Yonabra,946,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-13T15:55:28Z,,pending
@@ -1509,6 +1515,7 @@ Piitocha,piitocha,Yonabra,956,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12
 Pikitos,pikitos,Yonabra,155,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-06T21:49:38Z,,pending
 Pikkes,pikkes,Yonabra,578,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Pillowpaws,pillowpaws,Yonabra,577,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-09T03:43:18Z,,pending
+Pingolinilda,pingolinilda,Yonabra,38,Elder Druid,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-18T20:29:29Z,,pending
 Pinguitas,pinguitas,Yonabra,545,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Pink flower girl,pink flower girl,Yonabra,41,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Piolhow Beastslayer,piolhow beastslayer,Yonabra,254,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
@@ -1521,7 +1528,7 @@ Pitill Ek,pitill ek,Yonabra,100,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-
 Pivaldinho,pivaldinho,Yonabra,323,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-18T01:28:49Z,,pending
 Plei,plei,Yonabra,408,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-13T15:55:28Z,,pending
 Plomitaa,plomitaa,Yonabra,104,Elder Druid,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-24T02:53:54Z,,pending
-Poderoso Knott,poderoso knott,Yonabra,1026,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
+Poderoso Knott,poderoso knott,Yonabra,1028,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
 Polomaniac,polomaniac,Yonabra,546,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-12-09T03:43:18Z,,pending
 Porozzo,porozzo,Yonabra,547,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-18T14:59:01Z,,pending
 Poucas Roshamuul Defender,poucas roshamuul defender,Yonabra,410,Royal Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
@@ -1548,7 +1555,7 @@ Psico Obscurus Sagitta,psico obscurus sagitta,Yonabra,1088,Royal Paladin,,,,,,,,
 Psicoativo da Erva,psicoativo da erva,Yonabra,95,Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-18T01:28:49Z,,pending
 Ptkow,ptkow,Yonabra,662,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-28T21:42:46Z,,pending
 Pudim de Sombra,pudim de sombra,Yonabra,66,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-24T14:49:26Z,,pending
-Pugan Ande,pugan ande,Yonabra,818,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-30T03:23:54Z,,pending
+Pugan Ande,pugan ande,Yonabra,822,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T20:29:29Z,,pending
 Pulsudo,pulsudo,Yonabra,1185,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-18T01:28:49Z,,pending
 Punhodeferro,punhodeferro,Yonabra,37,Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-13T15:55:28Z,,pending
 Puurify,puurify,Yonabra,516,Elder Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
@@ -1557,12 +1564,12 @@ Pyropractor,pyropractor,Yonabra,607,Master Sorcerer,,,,,,,,,,2026-12-09T03:43:18
 Pyrrhisch,pyrrhisch,Yonabra,1706,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-14T22:19:43Z,,pending
 Qguevo,qguevo,Yonabra,258,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Qiyana Ixtal,qiyana ixtal,Yonabra,172,Master Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-17T21:59:48Z,,pending
-Qruello,qruello,Yonabra,832,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-18T01:28:49Z,,pending
+Qruello,qruello,Yonabra,833,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-18T01:28:49Z,,pending
 Que Nipe,que nipe,Yonabra,121,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Quei roz,quei roz,Yonabra,683,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-18T14:59:01Z,,pending
 Quero Rock,quero rock,Yonabra,886,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-10T07:35:59Z,,pending
 Quests Log,quests log,Yonabra,372,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-11T01:30:35Z,,pending
-Rachi Ltda,rachi ltda,Yonabra,897,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-05T20:24:23Z,,pending
+Rachi Ltda,rachi ltda,Yonabra,901,Exalted Monk,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T20:29:29Z,,pending
 Rack Aage,rack aage,Yonabra,60,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-17T21:59:48Z,,pending
 Radiohead,radiohead,Yonabra,316,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-11T18:04:39Z,,pending
 Raezun,raezun,Yonabra,322,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
@@ -1572,11 +1579,11 @@ Rafha Hell,rafha hell,Yonabra,1216,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,202
 Rafragabosz,rafragabosz,Yonabra,560,Elder Druid,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-09T03:43:18Z,,pending
 Raga Tangaa,raga tangaa,Yonabra,20,Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Ragehazard,ragehazard,Yonabra,1981,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
-Rageshow,rageshow,Yonabra,504,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
+Rageshow,rageshow,Yonabra,517,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T20:29:29Z,,pending
 Ragnar Dark Flame,ragnar dark flame,Yonabra,1206,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
 Ragus Shain,ragus shain,Yonabra,111,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-28T12:56:27Z,,pending
 Rainha da Zueira,rainha da zueira,Yonabra,94,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
-Ramanjaca,ramanjaca,Yonabra,1339,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Ramanjaca,ramanjaca,Yonabra,1340,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Ramina Seir,ramina seir,Yonabra,38,Paladin,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-13T15:55:28Z,,pending
 Rampage Axe,rampage axe,Yonabra,640,Elite Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-09T03:43:18Z,,pending
 Ramses Gene,ramses gene,Yonabra,79,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
@@ -1597,16 +1604,16 @@ Rei Gaiseric,rei gaiseric,Yonabra,782,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z
 Rei Theros,rei theros,Yonabra,470,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-19T00:19:21Z,,pending
 Reiant Celdecil,reiant celdecil,Yonabra,95,Master Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Reinchaos,reinchaos,Yonabra,326,Master Sorcerer,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
-Rekaru,rekaru,Yonabra,898,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Rekaru,rekaru,Yonabra,899,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Reknat Exa,reknat exa,Yonabra,403,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T14:59:01Z,,pending
 Relbar Saos,relbar saos,Yonabra,35,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
-Reli ent,reli ent,Yonabra,1781,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Reli ent,reli ent,Yonabra,1782,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Relia Dalke,relia dalke,Yonabra,16,Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Renato Evento Cinco,renato evento cinco,Yonabra,35,Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Renato Yonabra,renato yonabra,Yonabra,8,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Renato Yonabra Quatro,renato yonabra quatro,Yonabra,15,Sorcerer,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Reno on Areafree,reno on areafree,Yonabra,431,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
-Reon Potter,reon potter,Yonabra,1556,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-11T18:04:39Z,,pending
+Reon Potter,reon potter,Yonabra,1560,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Ressonancio,ressonancio,Yonabra,81,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Retaliator Griffin,retaliator griffin,Yonabra,555,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-18T01:28:49Z,,pending
 Retro Lureth,retro lureth,Yonabra,422,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-30T15:18:55Z,,pending
@@ -1642,7 +1649,7 @@ Royal Distance Currupaki,royal distance currupaki,Yonabra,169,Royal Paladin,,,,,
 Royal Golf,royal golf,Yonabra,244,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-18T01:28:49Z,,pending
 Royal Hudy,royal hudy,Yonabra,641,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-18T14:59:01Z,,pending
 Royal Magicsz,royal magicsz,Yonabra,449,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-17T21:59:48Z,,pending
-Royal Tekkers,royal tekkers,Yonabra,721,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
+Royal Tekkers,royal tekkers,Yonabra,724,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Royal tutuzin,royal tutuzin,Yonabra,1127,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
 Royal Xildz,royal xildz,Yonabra,1147,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-16T13:28:33Z,,pending
 Royalziika,royalziika,Yonabra,432,Royal Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
@@ -1653,7 +1660,7 @@ Ruffy Straww Hat,ruffy straww hat,Yonabra,1662,Master Sorcerer,,,,,,,,,,2026-11-
 Ruiva Malandra,ruiva malandra,Yonabra,134,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-13T15:55:28Z,,pending
 Rukion,rukion,Yonabra,148,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-06T13:23:28Z,,pending
 Rukkasu,rukkasu,Yonabra,13,Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
-Rushmax Megazord,rushmax megazord,Yonabra,1087,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
+Rushmax Megazord,rushmax megazord,Yonabra,1086,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T20:29:29Z,,pending
 Ruziio,ruziio,Yonabra,1280,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-06T13:23:28Z,,pending
 Ryokhann,ryokhann,Yonabra,37,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T17:27:32Z,,pending
 Rysio Palec Przeznaczenia,rysio palec przeznaczenia,Yonabra,709,Master Sorcerer,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
@@ -1672,7 +1679,7 @@ Sagest,sagest,Yonabra,417,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-
 Saggitas Bellator,saggitas bellator,Yonabra,204,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-19T10:15:49Z,,pending
 Sahzii,sahzii,Yonabra,423,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-05T20:24:23Z,,pending
 Saiko Sikinam,saiko sikinam,Yonabra,510,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
-Saint Bino,saint bino,Yonabra,666,Elite Knight,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
+Saint Bino,saint bino,Yonabra,669,Elite Knight,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-18T20:29:29Z,,pending
 Saint Leen,saint leen,Yonabra,315,Exalted Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-25T00:39:13Z,,pending
 Saint Thenshin,saint thenshin,Yonabra,754,Elite Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Saitam Mellix,saitam mellix,Yonabra,76,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-17T23:29:35Z,,pending
@@ -1704,7 +1711,7 @@ Sectorasz,sectorasz,Yonabra,1315,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026
 Seeltin Prime,seeltin prime,Yonabra,1213,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-23T02:43:04Z,,pending
 Sefcioklet,sefcioklet,Yonabra,649,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-11T01:30:35Z,,pending
 Seisa Mei,seisa mei,Yonabra,841,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T01:28:49Z,,pending
-Sekeyden,sekeyden,Yonabra,1574,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-27T19:27:11Z,,pending
+Sekeyden,sekeyden,Yonabra,1582,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T20:29:29Z,,pending
 Selenia Frozenheart,selenia frozenheart,Yonabra,51,Elder Druid,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Selulia Dani,selulia dani,Yonabra,8,Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Semeki,semeki,Yonabra,92,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-15T21:01:09Z,,pending
@@ -1732,13 +1739,13 @@ Shignar,shignar,Yonabra,674,Elite Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-12-0
 Shir Solian,shir solian,Yonabra,212,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-13T16:16:56Z,,pending
 Shiyo Soon,shiyo soon,Yonabra,727,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-16T13:28:33Z,,pending
 Shorekeeper,shorekeeper,Yonabra,1312,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
-Shotterzito,shotterzito,Yonabra,2068,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Shotterzito,shotterzito,Yonabra,2069,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Shotzu,shotzu,Yonabra,328,Royal Paladin,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-18T01:28:49Z,,pending
 Shoxiejezuz,shoxiejezuz,Yonabra,369,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-13T15:55:28Z,,pending
-Shuuya Gouenji,shuuya gouenji,Yonabra,362,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Shuuya Gouenji,shuuya gouenji,Yonabra,363,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Shya Sian,shya sian,Yonabra,37,Master Sorcerer,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Shyn'zu,shyn'zu,Yonabra,1192,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-24T14:49:26Z,,pending
-Shyobanizs,shyobanizs,Yonabra,46,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-26T22:57:57Z,,pending
+Shyobanizs,shyobanizs,Yonabra,47,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-18T20:29:29Z,,pending
 Siggle,siggle,Yonabra,410,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-16T13:28:33Z,,pending
 Siguco,siguco,Yonabra,86,Master Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-28T21:42:46Z,,pending
 Siilverbeard,siilverbeard,Yonabra,1123,Elder Druid,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-17T21:59:48Z,,pending
@@ -1776,10 +1783,10 @@ Slardarz,slardarz,Yonabra,92,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-
 Sluga Canavana,sluga canavana,Yonabra,339,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-15T05:00:22Z,,pending
 Slycerr,slycerr,Yonabra,5,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Smogz,smogz,Yonabra,909,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-24T02:53:54Z,,pending
-Smokds,smokds,Yonabra,998,Exalted Monk,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T14:59:01Z,,pending
+Smokds,smokds,Yonabra,999,Exalted Monk,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T14:59:01Z,,pending
 Smoke Zureia,smoke zureia,Yonabra,76,Royal Paladin,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-11T01:30:35Z,,pending
 Smokyzada,smokyzada,Yonabra,382,Master Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
-Snakeraid,snakeraid,Yonabra,1883,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Snakeraid,snakeraid,Yonabra,1884,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Snoull,snoull,Yonabra,862,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T21:43:41Z,,pending
 Snow Iwamoto,snow iwamoto,Yonabra,405,Royal Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Snownzz,snownzz,Yonabra,1489,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
@@ -1807,7 +1814,7 @@ Spharion Paladim,spharion paladim,Yonabra,531,Royal Paladin,,,,,,,,,,2026-11-17T
 Spigen,spigen,Yonabra,440,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T03:13:04Z,,pending
 Spose,spose,Yonabra,791,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-23T02:43:04Z,,pending
 Sprigatita,sprigatita,Yonabra,412,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
-Spunkzz,spunkzz,Yonabra,1722,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-16T13:28:33Z,,pending
+Spunkzz,spunkzz,Yonabra,1723,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T20:29:29Z,,pending
 Sra Healer,sra healer,Yonabra,371,Elder Druid,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Srealx,srealx,Yonabra,19,Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-14T17:58:01Z,,pending
 Stallone Yonabra,stallone yonabra,Yonabra,305,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-29T13:17:49Z,,pending
@@ -1822,9 +1829,9 @@ Stilskin,stilskin,Yonabra,514,Master Sorcerer,,,,,,,,,,2026-12-07T03:25:09Z,2026
 Stinki of Less,stinki of less,Yonabra,485,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-06T13:23:28Z,,pending
 Stir that Grows,stir that grows,Yonabra,181,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-23T02:43:04Z,,pending
 Stor Laukot,stor laukot,Yonabra,36,Knight,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-30T03:23:54Z,,pending
-Strikiz,strikiz,Yonabra,1617,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Strikiz,strikiz,Yonabra,1618,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Strykefreedom,strykefreedom,Yonabra,468,Master Sorcerer,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
-Sua Allteza,sua allteza,Yonabra,996,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-29T13:17:49Z,,pending
+Sua Allteza,sua allteza,Yonabra,1005,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Sujeto magico,sujeto magico,Yonabra,231,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Suki Oishi,suki oishi,Yonabra,213,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Sunarrow,sunarrow,Yonabra,314,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-21T17:27:32Z,,pending
@@ -1852,7 +1859,7 @@ Taontan,taontan,Yonabra,8,Sorcerer,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T14:5
 Targaryen Nordestino,targaryen nordestino,Yonabra,79,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-27T19:27:11Z,,pending
 Tasca Shadowbane,tasca shadowbane,Yonabra,636,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T17:53:56Z,,pending
 Tasker Perik Yonabra,tasker perik yonabra,Yonabra,20,Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
-Tatazera,tatazera,Yonabra,650,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-16T13:28:33Z,,pending
+Tatazera,tatazera,Yonabra,650,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-18T20:29:29Z,,pending
 Tayn Mirumus,tayn mirumus,Yonabra,37,Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-27T19:27:11Z,,pending
 Teacher de Fisica,teacher de fisica,Yonabra,67,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-26T22:57:57Z,,pending
 Tec Hahaha,tec hahaha,Yonabra,1110,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T17:53:56Z,,pending
@@ -1862,7 +1869,7 @@ Telhus Archaios,telhus archaios,Yonabra,599,Royal Paladin,,,,,,,,,,2026-11-13T21
 Telhus Stormbow,telhus stormbow,Yonabra,106,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-28T12:56:27Z,,pending
 Temabaek Mathuk,temabaek mathuk,Yonabra,9,Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Temari'Fender,temari'fender,Yonabra,1117,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T14:59:01Z,,pending
-Temohpab,temohpab,Yonabra,1353,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Temohpab,temohpab,Yonabra,1354,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Templar Lizard,templar lizard,Yonabra,8,Druid,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Temple Sleeper,temple sleeper,Yonabra,784,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Tengu Desu,tengu desu,Yonabra,137,Elite Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-12-16T13:28:33Z,,pending
@@ -1870,7 +1877,7 @@ Tenozus,tenozus,Yonabra,475,Elite Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-0
 Tequinoloogia,tequinoloogia,Yonabra,109,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
 Terratank,terratank,Yonabra,274,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Test Lorenso,test lorenso,Yonabra,56,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-09T03:43:18Z,,pending
-Tex Pancadao,tex pancadao,Yonabra,1562,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-17T21:59:48Z,,pending
+Tex Pancadao,tex pancadao,Yonabra,1563,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T20:29:29Z,,pending
 Texaswolf,texaswolf,Yonabra,784,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Texugo do Mangue,texugo do mangue,Yonabra,145,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Texugo Ninja,texugo ninja,Yonabra,85,Elite Knight,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-07T03:25:09Z,,pending
@@ -1887,7 +1894,7 @@ The Old Stin,the old stin,Yonabra,687,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z
 The Penitent One,the penitent one,Yonabra,770,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-17T17:53:56Z,,pending
 Thekar,thekar,Yonabra,1016,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Thekaus King,thekaus king,Yonabra,347,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-07T03:25:09Z,,pending
-Therioff,therioff,Yonabra,2240,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
+Therioff,therioff,Yonabra,2240,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Theron Darax,theron darax,Yonabra,1682,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Therroso,therroso,Yonabra,422,Master Sorcerer,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Thesrsmith,thesrsmith,Yonabra,454,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
@@ -1913,8 +1920,8 @@ Thuok,thuok,Yonabra,620,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T0
 Tibungo,tibungo,Yonabra,584,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-13T15:55:28Z,,pending
 Tidol,tidol,Yonabra,213,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Tigan Slan,tigan slan,Yonabra,863,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T01:28:49Z,,pending
-Tilangah,tilangah,Yonabra,1352,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T14:59:01Z,,pending
-Tina Helen,tina helen,Yonabra,210,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T01:28:49Z,,pending
+Tilangah,tilangah,Yonabra,1353,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T14:59:01Z,,pending
+Tina Helen,tina helen,Yonabra,211,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T01:28:49Z,,pending
 Tina Tedyoxx,tina tedyoxx,Yonabra,56,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Tio Betao,tio betao,Yonabra,9,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Tio Hatake,tio hatake,Yonabra,126,Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-17T17:53:56Z,,pending
@@ -1933,7 +1940,7 @@ To dizeno,to dizeno,Yonabra,35,Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15
 Todet Ed,todet ed,Yonabra,43,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-13T15:55:28Z,,pending
 Toin Visivell,toin visivell,Yonabra,35,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Toinho Mytth,toinho mytth,Yonabra,519,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-29T13:17:49Z,,pending
-Tolditto,tolditto,Yonabra,882,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Tolditto,tolditto,Yonabra,883,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Tom Bom Badil,tom bom badil,Yonabra,31,Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Tonho,tonho,Yonabra,937,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-11T01:30:35Z,,pending
 Tonini Curandeiro,tonini curandeiro,Yonabra,422,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-06T03:13:04Z,,pending
@@ -1946,7 +1953,7 @@ Toxic Stanley,toxic stanley,Yonabra,849,Elder Druid,,,,,,,,,,2026-11-20T09:58:14
 Toxinas,toxinas,Yonabra,932,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Toyo Fiire,toyo fiire,Yonabra,1417,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-08T18:12:42Z,,pending
 Toyo Fire,toyo fire,Yonabra,1138,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-20T09:58:14Z,,pending
-Trabuk Oiram,trabuk oiram,Yonabra,939,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Trabuk Oiram,trabuk oiram,Yonabra,940,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
 Trackz Mas Res,trackz mas res,Yonabra,799,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
 Treineu Berserk,treineu berserk,Yonabra,495,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Trembolados,trembolados,Yonabra,34,Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
@@ -1960,6 +1967,7 @@ Trovoada Encantada,trovoada encantada,Yonabra,421,Master Sorcerer,,,,,,,,,,2026-
 Truco Seis Ladrao,truco seis ladrao,Yonabra,813,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-05T20:24:23Z,,pending
 Truta Joe,truta joe,Yonabra,1040,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-26T04:08:20Z,,pending
 Tsunamyz,tsunamyz,Yonabra,451,Elder Druid,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
+Tujao,tujao,Yonabra,80,Knight,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-18T20:29:29Z,,pending
 Tuk,tuk,Yonabra,706,Master Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-06T21:49:38Z,,pending
 Tuk Matus Alem,tuk matus alem,Yonabra,35,Exalted Monk,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Tukinachingon,tukinachingon,Yonabra,66,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-08T18:12:42Z,,pending
@@ -1968,7 +1976,7 @@ Turetini'uhacz,turetini'uhacz,Yonabra,498,Elder Druid,,,,,,,,,,2026-12-07T03:25:
 Turon Aleblayme,turon aleblayme,Yonabra,1533,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Tutiraflechas,tutiraflechas,Yonabra,154,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-11T18:04:39Z,,pending
 Txohanks,txohanks,Yonabra,1308,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-28T12:56:27Z,,pending
-Tyler Gate,tyler gate,Yonabra,142,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
+Tyler Gate,tyler gate,Yonabra,143,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-18T20:29:29Z,,pending
 Tyros Alfaard,tyros alfaard,Yonabra,18,Druid,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Tzile,tzile,Yonabra,651,Elder Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-24T02:53:54Z,,pending
 Uberlicia,uberlicia,Yonabra,485,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-17T21:59:48Z,,pending
@@ -1989,9 +1997,9 @@ Ussopp San,ussopp san,Yonabra,254,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,202
 Utterly Evil,utterly evil,Yonabra,508,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-17T23:29:35Z,,pending
 Uwaga Krul,uwaga krul,Yonabra,817,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-11T18:04:39Z,,pending
 Vaelor Nazgul,vaelor nazgul,Yonabra,1054,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
-Vagal'Stars,vagal'stars,Yonabra,507,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
+Vagal'Stars,vagal'stars,Yonabra,508,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T20:29:29Z,,pending
 Valeta Pala,valeta pala,Yonabra,742,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
-Valteco,valteco,Yonabra,1680,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-26T04:08:20Z,,pending
+Valteco,valteco,Yonabra,1691,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Valveruth,valveruth,Yonabra,50,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-26T04:08:20Z,,pending
 Vamptiger,vamptiger,Yonabra,109,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-04T16:56:42Z,,pending
 Varry Akaza,varry akaza,Yonabra,44,Elder Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-30T15:18:55Z,,pending
@@ -2010,8 +2018,8 @@ Veri Marionfaz,veri marionfaz,Yonabra,8,Paladin,,,,,,,,,,2026-12-18T01:28:49Z,20
 Vermelhinhu,vermelhinhu,Yonabra,42,Knight,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T14:59:01Z,,pending
 Vermicomposto,vermicomposto,Yonabra,106,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Vickerns,vickerns,Yonabra,426,Royal Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-18T14:59:01Z,,pending
-Vicshow,vicshow,Yonabra,1535,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
-Victor aeternus,victor aeternus,Yonabra,1191,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T17:53:56Z,,pending
+Vicshow,vicshow,Yonabra,1540,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T20:29:29Z,,pending
+Victor aeternus,victor aeternus,Yonabra,1191,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Victor Tzu,victor tzu,Yonabra,799,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-28T21:42:46Z,,pending
 Victoria Aeterna,victoria aeterna,Yonabra,1030,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T01:28:49Z,,pending
 Vidam,vidam,Yonabra,488,Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T01:28:49Z,,pending
@@ -2022,7 +2030,7 @@ Vilppus Lemminkainen,vilppus lemminkainen,Yonabra,532,Elder Druid,,,,,,,,,,2026-
 Vimpegarfif,vimpegarfif,Yonabra,44,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-13T15:55:28Z,,pending
 Vini Overlord,vini overlord,Yonabra,775,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
 Vinion Cybreth,vinion cybreth,Yonabra,47,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
-Vinypaladino,vinypaladino,Yonabra,1880,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
+Vinypaladino,vinypaladino,Yonabra,1885,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
 Virtude Sombria,virtude sombria,Yonabra,905,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-16T01:59:32Z,,pending
 Virtuosity,virtuosity,Yonabra,475,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-08T18:12:42Z,,pending
 Visionek,visionek,Yonabra,705,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
@@ -2033,7 +2041,7 @@ Vlaos,vlaos,Yonabra,649,Exalted Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-09T03
 Vope Hydlo,vope hydlo,Yonabra,39,Elder Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Vordur,vordur,Yonabra,922,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-30T03:23:54Z,,pending
 Vovo Pistoleiro,vovo pistoleiro,Yonabra,335,Royal Paladin,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
-Vskin,vskin,Yonabra,1609,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-18T14:59:01Z,,pending
+Vskin,vskin,Yonabra,1610,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-18T14:59:01Z,,pending
 Vurumir,vurumir,Yonabra,180,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-18T01:28:49Z,,pending
 Waka Love,waka love,Yonabra,123,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-29T21:43:41Z,,pending
 Waluus,waluus,Yonabra,656,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-05T20:24:23Z,,pending
@@ -2112,7 +2120,7 @@ Yonabritzs um,yonabritzs um,Yonabra,14,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026
 Yorgute Azedo,yorgute azedo,Yonabra,8,Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Yormwez Darya,yormwez darya,Yonabra,9,Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Yoshi Boladao Druid,yoshi boladao druid,Yonabra,164,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
-Yoshi Boladao Paly,yoshi boladao paly,Yonabra,618,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-09T03:43:18Z,,pending
+Yoshi Boladao Paly,yoshi boladao paly,Yonabra,622,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-18T20:29:29Z,,pending
 Ystanfal Blackbird,ystanfal blackbird,Yonabra,8,Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Ytar Pano,ytar pano,Yonabra,36,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-08T18:12:42Z,,pending
 Ytekx,ytekx,Yonabra,488,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-15T21:01:09Z,,pending
@@ -2133,7 +2141,7 @@ Zaczarowany Muchomor,zaczarowany muchomor,Yonabra,408,Elder Druid,,,,,,,,,,2026-
 Zahura Taylor,zahura taylor,Yonabra,57,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Zaldson Arkworth,zaldson arkworth,Yonabra,48,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
 Zalfe,zalfe,Yonabra,16,Monk,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
-Zan Dalari,zan dalari,Yonabra,707,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
+Zan Dalari,zan dalari,Yonabra,708,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T20:29:29Z,,pending
 Zany Gold,zany gold,Yonabra,638,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-17T17:53:56Z,,pending
 Zaos Virtoris,zaos virtoris,Yonabra,133,Master Sorcerer,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Zara Thiax,zara thiax,Yonabra,195,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
@@ -2147,7 +2155,7 @@ Zawin Paniustica,zawin paniustica,Yonabra,680,Royal Paladin,,,,,,,,,,2026-11-15T
 Zdajudante,zdajudante,Yonabra,8,Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Ze Neto Solo,ze neto solo,Yonabra,380,Elite Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Ze Pikhenu,ze pikhenu,Yonabra,59,Master Sorcerer,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
-Ze Venancio,ze venancio,Yonabra,625,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-18T14:59:01Z,,pending
+Ze Venancio,ze venancio,Yonabra,626,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-18T14:59:01Z,,pending
 Zecroczz,zecroczz,Yonabra,1728,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-18T14:59:01Z,,pending
 Zedendagua Kina,zedendagua kina,Yonabra,222,Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Zefiros Tatis,zefiros tatis,Yonabra,823,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-04T16:56:42Z,,pending
@@ -2165,7 +2173,7 @@ Zerkao,zerkao,Yonabra,968,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-11T
 Zerthiin,zerthiin,Yonabra,130,Elder Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
 Zeus Ascending,zeus ascending,Yonabra,939,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T01:28:49Z,,pending
 Zeus Holding,zeus holding,Yonabra,8,Sorcerer,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
-Zeuszyn,zeuszyn,Yonabra,1452,Royal Paladin,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
+Zeuszyn,zeuszyn,Yonabra,1453,Royal Paladin,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-18T20:29:29Z,,pending
 Zham Bamba,zham bamba,Yonabra,86,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Zhatty,zhatty,Yonabra,542,Elite Knight,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Zhoyo,zhoyo,Yonabra,1649,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-17T21:59:48Z,,pending
@@ -2187,4 +2195,4 @@ Zutto Killer,zutto killer,Yonabra,76,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z
 Zykow,zykow,Yonabra,984,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-17T17:53:56Z,,pending
 Zyrah Myst,zyrah myst,Yonabra,223,Master Sorcerer,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Zytora Podeon,zytora podeon,Yonabra,8,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T22:57:57Z,,pending
-Zywoq,zywoq,Yonabra,811,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-17T17:53:56Z,,pending
+Zywoq,zywoq,Yonabra,811,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T20:29:29Z,,pending
