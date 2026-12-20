@@ -1,7 +1,7 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Absolute Meataxe,absolute meataxe,Stralis,38,Elite Knight,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-10T07:35:59Z,,pending
 Adagapazo,adagapazo,Stralis,418,Exalted Monk,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-13T15:55:28Z,,pending
-Aldica Vauasmield,aldica vauasmield,Stralis,24,Knight,,,,,,,,,,2026-12-20T17:16:26Z,2026-12-20T17:16:26Z,,pending
+Aldica Vauasmield,aldica vauasmield,Stralis,30,Knight,,,,,,,,,,2026-12-20T17:16:26Z,2026-12-20T17:16:26Z,,pending
 Aloevera,aloevera,Stralis,12,Druid,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Amrha Skalm,amrha skalm,Stralis,66,Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-08T18:12:42Z,,pending
 Anarakus Trius,anarakus trius,Stralis,695,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-19T22:59:04Z,,pending
@@ -92,7 +92,7 @@ Jooker Archer,jooker archer,Stralis,354,Royal Paladin,,,,,,,,,,2026-11-26T13:51:
 Jorchsksn,jorchsksn,Stralis,490,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-19T22:59:04Z,,pending
 Kaldorian,kaldorian,Stralis,681,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-30T03:23:54Z,,pending
 Kalfmore Maron,kalfmore maron,Stralis,55,Elder Druid,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
-Kiiirito,kiiirito,Stralis,304,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-06T03:13:04Z,,pending
+Kiiirito,kiiirito,Stralis,305,Royal Paladin,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-20T21:30:44Z,,pending
 Kiliraria Juanterya,kiliraria juanterya,Stralis,58,Exalted Monk,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Kingbcp,kingbcp,Stralis,220,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T14:59:01Z,,pending
 Kingbsir,kingbsir,Stralis,12,Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
@@ -125,14 +125,14 @@ Mightisgood,mightisgood,Stralis,8,Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-2
 Mika Endraidur,mika endraidur,Stralis,62,Elite Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
 Mitarusak,mitarusak,Stralis,8,Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Moyuka,moyuka,Stralis,1063,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-19T14:05:42Z,,pending
-Mrefix,mrefix,Stralis,44,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-19T14:05:42Z,,pending
+Mrefix,mrefix,Stralis,47,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-20T21:30:44Z,,pending
 Murchison,murchison,Stralis,58,Paladin,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
 Myrkidan,myrkidan,Stralis,191,Master Sorcerer,,,,,,,,,,2026-11-23T14:32:01Z,2026-12-18T14:59:01Z,,pending
 Nated,nated,Stralis,80,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-14T22:19:43Z,,pending
 Newell Sheldon,newell sheldon,Stralis,396,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T22:59:04Z,,pending
 Ninh Devie,ninh devie,Stralis,578,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T13:23:28Z,,pending
 Noggena,noggena,Stralis,78,Elite Knight,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-20T17:16:26Z,,pending
-Noggs,noggs,Stralis,297,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T14:05:42Z,,pending
+Noggs,noggs,Stralis,300,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T21:30:44Z,,pending
 Nora Rose,nora rose,Stralis,61,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-28T12:56:27Z,,pending
 Oceaning,oceaning,Stralis,35,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-22T16:14:16Z,,pending
 Odharnata,odharnata,Stralis,198,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-09T03:43:18Z,,pending
@@ -206,7 +206,7 @@ Vic the Green,vic the green,Stralis,1056,Royal Paladin,,,,,,,,,,2026-11-20T18:35
 Vir Event,vir event,Stralis,32,Elite Knight,,,,,,,,,,2026-11-26T04:08:20Z,2026-12-18T14:59:01Z,,pending
 Vir Four,vir four,Stralis,30,Elder Druid,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-30T03:23:54Z,,pending
 Vir Lucy,vir lucy,Stralis,613,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-19T14:05:42Z,,pending
-Vnoffra,vnoffra,Stralis,91,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
+Vnoffra,vnoffra,Stralis,91,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-20T21:30:44Z,,pending
 Vqqi,vqqi,Stralis,278,Master Sorcerer,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Wenda Renlya,wenda renlya,Stralis,575,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Wollpall,wollpall,Stralis,349,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
