@@ -14,7 +14,7 @@ Angel Arial,angel arial,Zunera,14,Paladin,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-
 Antibreak,antibreak,Zunera,45,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Apollo saint,apollo saint,Zunera,28,Royal Paladin,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Arctic Punch,arctic punch,Zunera,166,Exalted Monk,,,,,,,,,,2026-11-22T06:40:07Z,2026-12-18T01:28:49Z,,pending
-Ascended Thaddrak,ascended thaddrak,Zunera,1642,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-20T21:30:44Z,,pending
+Ascended Thaddrak,ascended thaddrak,Zunera,1643,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-22T22:59:34Z,,pending
 Atomuwka,atomuwka,Zunera,27,Sorcerer,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Aurerah,aurerah,Zunera,8,Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Azerion the Dreadblade,azerion the dreadblade,Zunera,997,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
@@ -24,7 +24,7 @@ Bearghaz,bearghaz,Zunera,1739,Royal Paladin,,,,,,,,,,2026-11-14T11:25:50Z,2026-1
 Beargunzio,beargunzio,Zunera,1656,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Bearguton,bearguton,Zunera,950,Elder Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-28T21:42:46Z,,pending
 Becky Fuller,becky fuller,Zunera,124,Druid,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
-Bedin Envios,bedin envios,Zunera,19,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-19T22:59:04Z,,pending
+Bedin Envios,bedin envios,Zunera,19,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-22T22:59:34Z,,pending
 Bee The Killer,bee the killer,Zunera,1103,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
 Belzebuh of Hell,belzebuh of hell,Zunera,131,Elder Druid,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Bheeem,bheeem,Zunera,561,Elite Knight,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-11T01:30:35Z,,pending
@@ -160,7 +160,7 @@ Mi Lola,mi lola,Zunera,27,Elite Knight,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T
 Mirod,mirod,Zunera,632,Elite Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-19T18:22:10Z,,pending
 Miry Jones,miry jones,Zunera,21,Paladin,,,,,,,,,,2026-12-19T22:59:04Z,2026-12-19T22:59:04Z,,pending
 Mistyc Thunderrbolt,mistyc thunderrbolt,Zunera,332,Royal Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-19T18:22:10Z,,pending
-Monjencio,monjencio,Zunera,245,Exalted Monk,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-22T17:31:52Z,,pending
+Monjencio,monjencio,Zunera,246,Exalted Monk,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-22T17:31:52Z,,pending
 Morotauro Michael,morotauro michael,Zunera,270,Royal Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-27T19:27:11Z,,pending
 Najlepszy Matheo,najlepszy matheo,Zunera,595,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
 Nay Alejandra,nay alejandra,Zunera,86,Master Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
@@ -182,7 +182,7 @@ Power Rangerr Purple,power rangerr purple,Zunera,48,Master Sorcerer,,,,,,,,,,202
 Preeh parah,preeh parah,Zunera,15,Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Pumara,pumara,Zunera,292,Exalted Monk,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-18T07:20:56Z,,pending
 Pumazord,pumazord,Zunera,921,Exalted Monk,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-22T17:31:52Z,,pending
-Pumon,pumon,Zunera,253,Royal Paladin,,,,,,,,,,2026-12-20T21:30:44Z,2026-12-20T21:30:44Z,,pending
+Pumon,pumon,Zunera,254,Royal Paladin,,,,,,,,,,2026-12-20T21:30:44Z,2026-12-22T22:59:34Z,,pending
 Pumota,pumota,Zunera,1024,Elder Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-11T18:04:39Z,,pending
 Pumotank,pumotank,Zunera,301,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Rafael Covre,rafael covre,Zunera,164,Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
@@ -267,6 +267,7 @@ Zero Bluur,zero bluur,Zunera,22,Elder Druid,,,,,,,,,,2026-12-17T17:53:56Z,2026-1
 Zero Skillz,zero skillz,Zunera,33,Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-20T21:30:44Z,,pending
 Zex on Aurera,zex on aurera,Zunera,20,Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Zinho Rook,zinho rook,Zunera,8,None,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-20T21:30:44Z,,pending
+Zipriani,zipriani,Zunera,22,Druid,,,,,,,,,,2026-12-22T22:59:34Z,2026-12-22T22:59:34Z,,pending
 Zorajk,zorajk,Zunera,34,Paladin,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-13T15:55:28Z,,pending
 Zunera Border Patrol,zunera border patrol,Zunera,563,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Zunera Defender Apocaliptico,zunera defender apocaliptico,Zunera,8,Knight,,,,,,,,,,2026-12-19T22:59:04Z,2026-12-19T22:59:04Z,,pending
