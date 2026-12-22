@@ -1,6 +1,6 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Aakkor,aakkor,Floribra,48,None,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-23T14:32:01Z,,pending
-Aatrox Ek,aatrox ek,Floribra,334,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-20T17:16:26Z,,pending
+Aatrox Ek,aatrox ek,Floribra,337,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-22T17:31:52Z,,pending
 Abakaa,abakaa,Floribra,8,Druid,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Abearek,abearek,Floribra,8,Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Abeceher Umydormor,abeceher umydormor,Floribra,16,Knight,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
@@ -11,7 +11,7 @@ Acantoncefala,acantoncefala,Floribra,170,Elder Druid,,,,,,,,,,2026-11-12T22:43:1
 Adiando Alen,adiando alen,Floribra,48,Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-30T03:23:54Z,,pending
 Aeegor Rivers,aeegor rivers,Floribra,89,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-20T21:30:44Z,,pending
 Aelao,aelao,Floribra,309,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-06T21:49:38Z,,pending
-Aerometria,aerometria,Floribra,592,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-20T17:16:26Z,,pending
+Aerometria,aerometria,Floribra,593,Master Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-12-22T17:31:52Z,,pending
 Aeshi,aeshi,Floribra,396,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Aetherknight,aetherknight,Floribra,27,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-20T21:30:44Z,,pending
 Ainelik,ainelik,Floribra,18,Druid,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
@@ -33,7 +33,7 @@ Alka Parra,alka parra,Floribra,7,Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24
 Allanz no Prime,allanz no prime,Floribra,463,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-26T22:57:57Z,,pending
 Alucard de axe,alucard de axe,Floribra,228,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-29T13:17:49Z,,pending
 Amai miku,amai miku,Floribra,13,Druid,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-17T23:29:35Z,,pending
-Amanda Arcana,amanda arcana,Floribra,141,Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-18T01:28:49Z,,pending
+Amanda Arcana,amanda arcana,Floribra,145,Sorcerer,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-22T17:31:52Z,,pending
 Amante de Ursos,amante de ursos,Floribra,96,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-26T22:57:57Z,,pending
 Amaranthus palmieri,amaranthus palmieri,Floribra,34,Royal Paladin,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Amaynnana Calira,amaynnana calira,Floribra,137,Royal Paladin,,,,,,,,,,2026-11-29T21:43:41Z,2026-11-29T21:43:41Z,,pending
@@ -50,7 +50,7 @@ Apex Ak azaa,apex ak azaa,Floribra,701,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z
 Apex Ga Ba,apex ga ba,Floribra,685,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T21:30:44Z,,pending
 Apex Lucao,apex lucao,Floribra,682,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
 Apex Mukao,apex mukao,Floribra,661,Elite Knight,,,,,,,,,,2026-11-30T15:18:55Z,2026-12-18T01:28:49Z,,pending
-Apex Niplao,apex niplao,Floribra,577,Exalted Monk,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-18T01:28:49Z,,pending
+Apex Niplao,apex niplao,Floribra,582,Exalted Monk,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-22T17:31:52Z,,pending
 Apex Niplo,apex niplo,Floribra,430,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Apex Shox,apex shox,Floribra,577,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-14T02:24:18Z,,pending
 Aphoteke Drak,aphoteke drak,Floribra,43,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-16T13:28:33Z,,pending
@@ -59,7 +59,7 @@ Ar Pii,ar pii,Floribra,267,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-2
 Aragorn Navarro,aragorn navarro,Floribra,65,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-21T17:27:32Z,,pending
 Aragorn Templario,aragorn templario,Floribra,78,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-21T23:10:05Z,,pending
 Arax Ryou,arax ryou,Floribra,7,Knight,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-07T03:25:09Z,,pending
-Archdruid Kamikaze,archdruid kamikaze,Floribra,716,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T17:16:26Z,,pending
+Archdruid Kamikaze,archdruid kamikaze,Floribra,717,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Arco Con Falla,arco con falla,Floribra,110,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-23T02:43:04Z,,pending
 Arel Telvoc,arel telvoc,Floribra,18,Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Ark Aquilonixxx,ark aquilonixxx,Floribra,27,Paladin,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-28T21:42:46Z,,pending
@@ -79,7 +79,7 @@ Atra Aevum,atra aevum,Floribra,299,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,20
 Atramedes,atramedes,Floribra,59,Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-18T01:28:49Z,,pending
 Atth Zarion,atth zarion,Floribra,27,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Auragi Jambehar,auragi jambehar,Floribra,32,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
-Averagelizardd,averagelizardd,Floribra,526,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T18:22:10Z,,pending
+Averagelizardd,averagelizardd,Floribra,531,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Awesome Deeh,awesome deeh,Floribra,753,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T01:30:35Z,,pending
 Awesome Druidx,awesome druidx,Floribra,312,Elder Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-20T21:30:44Z,,pending
 Awesome Knightx,awesome knightx,Floribra,383,Elite Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-20T21:30:44Z,,pending
@@ -94,7 +94,7 @@ Badcabritoo,badcabritoo,Floribra,425,Royal Paladin,,,,,,,,,,2026-12-04T16:56:42Z
 Baiduzin Semgolpe,baiduzin semgolpe,Floribra,139,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-14T02:24:18Z,,pending
 Baio,baio,Floribra,235,Elite Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Balao Estourado,balao estourado,Floribra,20,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-22T16:14:16Z,,pending
-Balao Megico,balao megico,Floribra,313,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T21:30:44Z,,pending
+Balao Megico,balao megico,Floribra,316,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Banco de Floribra,banco de floribra,Floribra,25,Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-18T14:59:01Z,,pending
 Bar Kochba,bar kochba,Floribra,84,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-17T21:59:48Z,,pending
 Baristta,baristta,Floribra,398,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-19T14:05:42Z,,pending
@@ -110,10 +110,10 @@ Benjamin Arroulla,benjamin arroulla,Floribra,99,Elite Knight,,,,,,,,,,2026-11-14
 Bentinho Stream,bentinho stream,Floribra,20,Sorcerer,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Bento Churrasqueiro,bento churrasqueiro,Floribra,41,Exalted Monk,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Bento Corvinus,bento corvinus,Floribra,92,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-16T01:59:32Z,,pending
-Bertonha,bertonha,Floribra,38,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-19T18:22:10Z,,pending
+Bertonha,bertonha,Floribra,50,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-22T17:31:52Z,,pending
 Best Odyn,best odyn,Floribra,343,Exalted Monk,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-13T15:55:28Z,,pending
 Bharani,bharani,Floribra,23,Exalted Monk,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
-Bhunao,bhunao,Floribra,195,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-20T21:30:44Z,,pending
+Bhunao,bhunao,Floribra,201,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-22T17:31:52Z,,pending
 Bicudinhoh Edzinho,bicudinhoh edzinho,Floribra,198,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Bicudinhoh Monkzeira,bicudinhoh monkzeira,Floribra,134,Exalted Monk,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-30T03:23:54Z,,pending
 Bicudinhoh Rpzinho,bicudinhoh rpzinho,Floribra,93,Royal Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-12-20T17:16:26Z,,pending
@@ -123,10 +123,10 @@ Bigwhite Dragon Vandame,bigwhite dragon vandame,Floribra,11,Paladin,,,,,,,,,,202
 Birigui ek balanceado,birigui ek balanceado,Floribra,640,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-08T18:12:42Z,,pending
 Birigui Vegettikksh,birigui vegettikksh,Floribra,364,Royal Paladin,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Bjode Xfloribra,bjode xfloribra,Floribra,32,Sorcerer,,,,,,,,,,2026-11-18T07:20:56Z,2026-11-22T16:14:16Z,,pending
-Blake Oddix,blake oddix,Floribra,236,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
+Blake Oddix,blake oddix,Floribra,243,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Blastoide,blastoide,Floribra,84,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-23T02:43:04Z,,pending
 Blastoide Druid,blastoide druid,Floribra,30,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-21T01:28:19Z,,pending
-Blink Dagger,blink dagger,Floribra,750,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-20T17:16:26Z,,pending
+Blink Dagger,blink dagger,Floribra,753,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-22T17:31:52Z,,pending
 Bloody Ragnarok,bloody ragnarok,Floribra,321,Elite Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Blue de chanel,blue de chanel,Floribra,40,Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Bo Tera,bo tera,Floribra,453,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
@@ -137,6 +137,7 @@ Bora Meu Fii,bora meu fii,Floribra,14,Paladin,,,,,,,,,,2026-11-26T13:51:10Z,2026
 Borgran,borgran,Floribra,291,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-17T21:59:48Z,,pending
 Boriislow,boriislow,Floribra,17,Knight,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-25T00:39:13Z,,pending
 Bork Longsword,bork longsword,Floribra,188,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-16T13:28:33Z,,pending
+Borondur Ironshield,borondur ironshield,Floribra,108,Elite Knight,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Bounty Quester,bounty quester,Floribra,20,Monk,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-28T21:42:46Z,,pending
 Bowltjr,bowltjr,Floribra,44,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
 Braba de Floribra,braba de floribra,Floribra,170,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-25T21:38:49Z,,pending
@@ -171,7 +172,7 @@ Caaarol,caaarol,Floribra,53,Master Sorcerer,,,,,,,,,,2026-11-16T01:59:32Z,2026-1
 Cabadapesti,cabadapesti,Floribra,16,Knight,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
 Cadul Ox,cadul ox,Floribra,60,Elite Knight,,,,,,,,,,2026-12-19T14:05:42Z,2026-12-19T14:05:42Z,,pending
 Caikera Hunter,caikera hunter,Floribra,290,Royal Paladin,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-09T03:43:18Z,,pending
-Caikera Warlock,caikera warlock,Floribra,473,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-20T17:16:26Z,,pending
+Caikera Warlock,caikera warlock,Floribra,474,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-22T17:31:52Z,,pending
 Cajuzinho,cajuzinho,Floribra,91,Exalted Monk,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Calabria Cansado,calabria cansado,Floribra,507,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T14:05:42Z,,pending
 Calabrinha Leveling,calabrinha leveling,Floribra,773,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-29T21:43:41Z,,pending
@@ -188,7 +189,7 @@ Cast Arrow,cast arrow,Floribra,47,Royal Paladin,,,,,,,,,,2026-11-22T16:14:16Z,20
 Cav lli,cav lli,Floribra,129,Sorcerer,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-30T03:23:54Z,,pending
 Cavaleira da Magia,cavaleira da magia,Floribra,18,Druid,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
 Cavalinibolado,cavalinibolado,Floribra,2,None,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
-Cejotta Reborn,cejotta reborn,Floribra,743,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T21:30:44Z,,pending
+Cejotta Reborn,cejotta reborn,Floribra,747,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Cero Tera,cero tera,Floribra,50,Royal Paladin,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-30T15:18:55Z,,pending
 Cersin Upador,cersin upador,Floribra,578,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T14:59:01Z,,pending
 Chaos Abravanel,chaos abravanel,Floribra,853,Master Sorcerer,,,,,,,,,,2026-12-19T22:59:04Z,2026-12-19T22:59:04Z,,pending
@@ -200,7 +201,7 @@ Cheposte,cheposte,Floribra,214,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-1
 Cherry Rain,cherry rain,Floribra,28,Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Chicoria Secret,chicoria secret,Floribra,111,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-11T18:04:39Z,,pending
 Chidd Pherhedia,chidd pherhedia,Floribra,61,Royal Paladin,,,,,,,,,,2026-12-19T18:22:10Z,2026-12-20T21:30:44Z,,pending
-Chipi in Floribra,chipi in floribra,Floribra,256,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
+Chipi in Floribra,chipi in floribra,Floribra,261,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Chita prime,chita prime,Floribra,326,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-04T16:56:42Z,,pending
 Chugo Straurek,chugo straurek,Floribra,50,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-11T18:04:39Z,,pending
 Cidadao Floribrense,cidadao floribrense,Floribra,50,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
@@ -264,7 +265,7 @@ Detoneitor on Titania,detoneitor on titania,Floribra,104,Elite Knight,,,,,,,,,,2
 Devorer,devorer,Floribra,63,Master Sorcerer,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-28T21:42:46Z,,pending
 Dezajustado,dezajustado,Floribra,216,Royal Paladin,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-26T13:51:10Z,,pending
 Diagonal das Mortes,diagonal das mortes,Floribra,333,Master Sorcerer,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-20T17:16:26Z,,pending
-Didonk,didonk,Floribra,712,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-19T18:22:10Z,,pending
+Didonk,didonk,Floribra,719,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Die Vinsel,die vinsel,Floribra,100,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Diego Espanca Demago,diego espanca demago,Floribra,41,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
 Diesel Rush,diesel rush,Floribra,78,Elite Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
@@ -313,9 +314,9 @@ El Escudo,el escudo,Floribra,318,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026
 El Kabilla,el kabilla,Floribra,46,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-28T12:56:27Z,,pending
 El tio Rufus,el tio rufus,Floribra,22,Exalted Monk,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-11T01:30:35Z,,pending
 El Urubo,el urubo,Floribra,76,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-13T15:55:28Z,,pending
-Elder Karkaroto,elder karkaroto,Floribra,190,Elder Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-20T17:16:26Z,,pending
+Elder Karkaroto,elder karkaroto,Floribra,200,Elder Druid,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-22T17:31:52Z,,pending
 Elder Kekkin,elder kekkin,Floribra,61,Elder Druid,,,,,,,,,,2026-11-22T06:40:07Z,2026-11-23T02:43:04Z,,pending
-Elder Solo Player,elder solo player,Floribra,317,Druid,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z,,pending
+Elder Solo Player,elder solo player,Floribra,321,Elder Druid,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-22T17:31:52Z,,pending
 Elder spiritu,elder spiritu,Floribra,67,Elder Druid,,,,,,,,,,2026-11-19T10:15:49Z,2026-12-20T17:16:26Z,,pending
 Eldin Dragon,eldin dragon,Floribra,98,Royal Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-20T17:16:26Z,,pending
 Eldorado Pupo,eldorado pupo,Floribra,24,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-19T00:19:21Z,,pending
@@ -328,7 +329,7 @@ Elite Lukie,elite lukie,Floribra,36,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12
 Elite Schitt,elite schitt,Floribra,350,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
 Elite Solo Player,elite solo player,Floribra,73,Elite Knight,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 Elite Suzukii,elite suzukii,Floribra,33,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-06T13:23:28Z,,pending
-Elmagocarp,elmagocarp,Floribra,49,Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-19T18:22:10Z,,pending
+Elmagocarp,elmagocarp,Floribra,51,Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-22T17:31:52Z,,pending
 Eloos Paladin,eloos paladin,Floribra,96,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Elrond Valarian,elrond valarian,Floribra,45,Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-13T16:16:56Z,,pending
 Elthar Alee,elthar alee,Floribra,267,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
@@ -348,23 +349,23 @@ Etenal Oblivion,etenal oblivion,Floribra,556,Royal Paladin,,,,,,,,,,2026-11-12T0
 Eternal Corazon,eternal corazon,Floribra,190,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-19T22:59:04Z,,pending
 Eternal Kyon,eternal kyon,Floribra,83,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-30T15:18:55Z,,pending
 Eu tequero Bem,eu tequero bem,Floribra,4,Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
-Evd Aposentado,evd aposentado,Floribra,496,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T17:16:26Z,,pending
+Evd Aposentado,evd aposentado,Floribra,499,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Event loco one,event loco one,Floribra,14,Druid,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Evermist,evermist,Floribra,23,Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-25T00:39:13Z,,pending
-Evkr,evkr,Floribra,193,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-07T03:25:09Z,,pending
+Evkr,evkr,Floribra,199,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-22T17:31:52Z,,pending
 Exalted Falcaosz,exalted falcaosz,Floribra,461,Exalted Monk,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-20T17:16:26Z,,pending
 Executor de Munich,executor de munich,Floribra,56,Elite Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-06T13:23:28Z,,pending
 Exorio Lothro,exorio lothro,Floribra,311,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-23T14:32:01Z,,pending
 Exqtor de Reyes,exqtor de reyes,Floribra,542,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T14:05:42Z,,pending
 Ez zero,ez zero,Floribra,369,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-19T14:05:42Z,,pending
-Face Ghost,face ghost,Floribra,355,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T21:30:44Z,,pending
+Face Ghost,face ghost,Floribra,358,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Faemon Deanor,faemon deanor,Floribra,57,Exalted Monk,,,,,,,,,,2026-12-19T18:22:10Z,2026-12-19T18:22:10Z,,pending
 Fafnar Sula,fafnar sula,Floribra,52,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-19T18:59:45Z,,pending
 Famir,famir,Floribra,31,Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Fanatico das Mortes,fanatico das mortes,Floribra,462,Master Sorcerer,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-27T19:27:11Z,,pending
-Faria Limer Druid,faria limer druid,Floribra,82,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
+Faria Limer Druid,faria limer druid,Floribra,88,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Favaro on Murius,favaro on murius,Floribra,8,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
-Favaro Warrior,favaro warrior,Floribra,473,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-20T17:16:26Z,,pending
+Favaro Warrior,favaro warrior,Floribra,476,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-22T17:31:52Z,,pending
 Feiticeiro Bizarro,feiticeiro bizarro,Floribra,737,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-20T17:16:26Z,,pending
 Fejoani,fejoani,Floribra,17,Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Fejuuani,fejuuani,Floribra,9,Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
@@ -446,21 +447,21 @@ Ghost Havoc,ghost havoc,Floribra,456,Elite Knight,,,,,,,,,,2026-11-29T13:17:49Z,
 Ghost Hazac,ghost hazac,Floribra,20,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Gibimbinha Milgrau,gibimbinha milgrau,Floribra,481,Elder Druid,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-20T17:16:26Z,,pending
 Girasselle,girasselle,Floribra,18,Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
-Gobian Theo,gobian theo,Floribra,44,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-08T18:12:42Z,,pending
+Gobian Theo,gobian theo,Floribra,61,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-22T17:31:52Z,,pending
 Godenhisen,godenhisen,Floribra,127,Royal Paladin,,,,,,,,,,2026-12-19T22:59:04Z,2026-12-19T22:59:04Z,,pending
 Godwonderful,godwonderful,Floribra,254,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T01:30:35Z,,pending
 Gofric Acto,gofric acto,Floribra,92,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T17:53:56Z,,pending
 Gold Shavior,gold shavior,Floribra,8,Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
 Gordursa,gordursa,Floribra,94,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-08T18:12:42Z,,pending
-Gorgonzola,gorgonzola,Floribra,565,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-20T21:30:44Z,,pending
+Gorgonzola,gorgonzola,Floribra,570,Elder Druid,,,,,,,,,,2026-11-30T03:23:54Z,2026-12-22T17:31:52Z,,pending
 Gou Vey,gou vey,Floribra,396,Master Sorcerer,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-19T18:22:10Z,,pending
 Gran Boreal,gran boreal,Floribra,28,Knight,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T14:59:01Z,,pending
-Gran Calisz,gran calisz,Floribra,486,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
+Gran Calisz,gran calisz,Floribra,487,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Gravemort Sagittarius,gravemort sagittarius,Floribra,30,Master Sorcerer,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T14:59:01Z,,pending
 Grazamixor Wyin,grazamixor wyin,Floribra,8,Sorcerer,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
 Green Eyes Dragovian,green eyes dragovian,Floribra,339,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T21:30:44Z,,pending
 Green Rev,green rev,Floribra,44,Royal Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
-Green Sor,green sor,Floribra,357,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
+Green Sor,green sor,Floribra,359,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Grimax,grimax,Floribra,33,Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Grimori,grimori,Floribra,55,Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-21T17:27:32Z,,pending
 Grindewally,grindewally,Floribra,234,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T15:18:55Z,,pending
@@ -476,17 +477,18 @@ Harato,harato,Floribra,17,Paladin,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14
 Harry Pouter,harry pouter,Floribra,45,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-16T13:28:33Z,,pending
 Haunteddddd,haunteddddd,Floribra,42,Royal Paladin,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-17T21:59:48Z,,pending
 Hayzs,hayzs,Floribra,321,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
+Hazhar,hazhar,Floribra,72,Sorcerer,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Heak Meni,heak meni,Floribra,33,Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-12-08T18:12:42Z,,pending
-Healer Leveling,healer leveling,Floribra,751,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
+Healer Leveling,healer leveling,Floribra,756,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Healing Uu,healing uu,Floribra,348,Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-13T15:55:28Z,,pending
 Helena Boladona,helena boladona,Floribra,30,Royal Paladin,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
-Herr Eis,herr eis,Floribra,527,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T18:22:10Z,,pending
+Herr Eis,herr eis,Floribra,533,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Hesirek Aavius,hesirek aavius,Floribra,8,Sorcerer,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Hey Dinammo,hey dinammo,Floribra,69,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Hi Duchef Hi,hi duchef hi,Floribra,223,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-22T06:40:07Z,,pending
 Hi Dukina Hi,hi dukina hi,Floribra,132,Elite Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-06T21:49:38Z,,pending
 Higao Sagaz,higao sagaz,Floribra,10,Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-11-27T19:27:11Z,,pending
-Hikaz Slayer,hikaz slayer,Floribra,392,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-28T12:56:27Z,,pending
+Hikaz Slayer,hikaz slayer,Floribra,391,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Himura Ironmode,himura ironmode,Floribra,269,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-19T18:22:10Z,,pending
 Hip Ek,hip ek,Floribra,48,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-19T14:05:42Z,,pending
 Hoccus Pokus,hoccus pokus,Floribra,340,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-19T18:22:10Z,,pending
@@ -494,7 +496,7 @@ Hokage Druid,hokage druid,Floribra,182,Elder Druid,,,,,,,,,,2026-12-05T10:38:21Z
 Holy Irron,holy irron,Floribra,21,Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Hpessoa,hpessoa,Floribra,3,Paladin,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Hugo Toruk,hugo toruk,Floribra,49,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-26T22:57:57Z,,pending
-Hukay,hukay,Floribra,449,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-20T17:16:26Z,,pending
+Hukay,hukay,Floribra,454,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-22T17:31:52Z,,pending
 Hunter kyrux,hunter kyrux,Floribra,101,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-13T15:55:28Z,,pending
 Hyoek,hyoek,Floribra,32,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-14T02:24:18Z,,pending
 Iad Medras,iad medras,Floribra,10,Druid,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
@@ -506,7 +508,7 @@ Ikjfjf Jdkas,ikjfjf jdkas,Floribra,18,Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-
 Im Not Daroku,im not daroku,Floribra,409,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-30T15:18:55Z,,pending
 Imagexp,imagexp,Floribra,22,Sorcerer,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-05T20:24:23Z,,pending
 Imaginoz,imaginoz,Floribra,372,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T14:59:01Z,,pending
-In Target,in target,Floribra,726,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T14:05:42Z,,pending
+In Target,in target,Floribra,734,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Infinityss,infinityss,Floribra,59,Sorcerer,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-20T17:16:26Z,,pending
 Insan Fox,insan fox,Floribra,290,Elite Knight,,,,,,,,,,2026-11-23T14:32:01Z,2026-12-05T20:24:23Z,,pending
 Interferencia,interferencia,Floribra,8,Monk,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
@@ -519,10 +521,12 @@ Its Gustavo Again,its gustavo again,Floribra,192,Elite Knight,,,,,,,,,,2026-11-1
 Itz Floribra Hero,itz floribra hero,Floribra,107,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-07T03:25:09Z,,pending
 Ivar Siegfried,ivar siegfried,Floribra,60,Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-11T01:30:35Z,,pending
 Jack the Clown,jack the clown,Floribra,285,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-07T03:25:09Z,,pending
+Jackisticko,jackisticko,Floribra,20,Knight,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
+Jamoritrok Elluderus,jamoritrok elluderus,Floribra,101,Royal Paladin,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Japo Drin,japo drin,Floribra,47,Elder Druid,,,,,,,,,,2026-11-28T12:56:27Z,2026-12-20T21:30:44Z,,pending
 Jar Doh,jar doh,Floribra,187,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
 Jar Dos,jar dos,Floribra,23,Royal Paladin,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
-Jar Duh,jar duh,Floribra,521,Exalted Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-19T14:05:42Z,,pending
+Jar Duh,jar duh,Floribra,526,Exalted Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-22T17:31:52Z,,pending
 Jasalo,jasalo,Floribra,16,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Jejezin,jejezin,Floribra,213,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T22:59:04Z,,pending
 Jembin,jembin,Floribra,126,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-17T17:53:56Z,,pending
@@ -541,7 +545,7 @@ Jonaahz,jonaahz,Floribra,56,Elite Knight,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-0
 Jonathan Hart,jonathan hart,Floribra,41,Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Jonhson Mcjohson,jonhson mcjohson,Floribra,65,Exalted Monk,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Jorelvis,jorelvis,Floribra,121,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-29T13:17:49Z,,pending
-Josafa Fortunato,josafa fortunato,Floribra,193,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-18T14:59:01Z,,pending
+Josafa Fortunato,josafa fortunato,Floribra,203,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-22T17:31:52Z,,pending
 Joseph of Mango,joseph of mango,Floribra,46,Elite Knight,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-19T14:05:42Z,,pending
 Jota Burnout,jota burnout,Floribra,522,Elite Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-12-19T22:59:04Z,,pending
 Jota Edzin,jota edzin,Floribra,691,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
@@ -553,7 +557,7 @@ Juinior,juinior,Floribra,173,Master Sorcerer,,,,,,,,,,2026-11-14T11:25:50Z,2026-
 Junao da solucao,junao da solucao,Floribra,18,Druid,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-25T00:39:13Z,,pending
 Junao ed,junao ed,Floribra,255,Elder Druid,,,,,,,,,,2026-11-17T23:29:35Z,2026-12-20T21:30:44Z,,pending
 Juni nho,juni nho,Floribra,130,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-20T18:35:38Z,,pending
-Juriscleison Mcmelt,juriscleison mcmelt,Floribra,759,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-19T14:05:42Z,,pending
+Juriscleison Mcmelt,juriscleison mcmelt,Floribra,769,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-22T17:31:52Z,,pending
 Ka re ca,ka re ca,Floribra,441,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T21:30:44Z,,pending
 Kadis Medras,kadis medras,Floribra,9,Paladin,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 Kael Grimaxe,kael grimaxe,Floribra,526,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-18T01:28:49Z,,pending
@@ -576,7 +580,7 @@ Karma Parcelado,karma parcelado,Floribra,305,Exalted Monk,,,,,,,,,,2026-12-05T10
 Karriri,karriri,Floribra,143,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-26T22:57:57Z,,pending
 Kash Zitheon,kash zitheon,Floribra,330,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-06T13:23:28Z,,pending
 Kast Quiroz,kast quiroz,Floribra,15,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
-Kastigoo,kastigoo,Floribra,337,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T17:16:26Z,,pending
+Kastigoo,kastigoo,Floribra,338,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Katha Leon,katha leon,Floribra,2,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Kauskina,kauskina,Floribra,16,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-14T22:19:43Z,,pending
 Kavon Bustado,kavon bustado,Floribra,82,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-17T17:53:56Z,,pending
@@ -604,7 +608,7 @@ Kiranork Palm,kiranork palm,Floribra,63,Elite Knight,,,,,,,,,,2026-11-13T16:16:5
 Kiraz Druidinha,kiraz druidinha,Floribra,164,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
 Klergor,klergor,Floribra,23,Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-15T15:38:52Z,,pending
 Knight Corazon,knight corazon,Floribra,274,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-06T21:49:38Z,,pending
-Knight de Isopor,knight de isopor,Floribra,30,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T03:13:04Z,,pending
+Knight de Isopor,knight de isopor,Floribra,35,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Knight Modafocka,knight modafocka,Floribra,64,Knight,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-19T14:05:42Z,,pending
 Knight Pierre,knight pierre,Floribra,314,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T17:27:32Z,,pending
 Knight Qbrada,knight qbrada,Floribra,59,Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-27T19:27:11Z,,pending
@@ -614,7 +618,7 @@ Kod Nightblade,kod nightblade,Floribra,352,Elite Knight,,,,,,,,,,2026-11-12T01:3
 Kokuren,kokuren,Floribra,87,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Kord Bate Fofo,kord bate fofo,Floribra,88,Exalted Monk,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-30T15:18:55Z,,pending
 Kotetsu no Ken,kotetsu no ken,Floribra,107,Exalted Monk,,,,,,,,,,2026-11-21T23:10:05Z,2026-12-19T22:59:04Z,,pending
-Kovalski Paladin,kovalski paladin,Floribra,160,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-19T22:59:04Z,,pending
+Kovalski Paladin,kovalski paladin,Floribra,160,Royal Paladin,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-22T17:31:52Z,,pending
 Koya Koya,koya koya,Floribra,316,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-23T02:43:04Z,,pending
 Krakennzz,krakennzz,Floribra,260,Elite Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-13T15:55:28Z,,pending
 Kylian Dictador,kylian dictador,Floribra,562,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-16T01:59:32Z,,pending
@@ -646,7 +650,7 @@ Leosito Oblivion,leosito oblivion,Floribra,37,Elite Knight,,,,,,,,,,2026-11-27T1
 Leozinnnn,leozinnnn,Floribra,15,Knight,,,,,,,,,,2026-11-25T21:38:49Z,2026-11-25T21:38:49Z,,pending
 Lex Belona,lex belona,Floribra,25,Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Lex Okina,lex okina,Floribra,32,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
-Lex Omago,lex omago,Floribra,346,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
+Lex Omago,lex omago,Floribra,349,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Li Li Ka,li li ka,Floribra,484,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-04T16:56:42Z,,pending
 Liamsz,liamsz,Floribra,410,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-24T14:49:26Z,,pending
 Lijakkan Andor,lijakkan andor,Floribra,19,Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
@@ -670,9 +674,9 @@ Lonely Socador,lonely socador,Floribra,101,Elite Knight,,,,,,,,,,2026-12-19T22:5
 Lord Bielyx,lord bielyx,Floribra,34,Knight,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-17T23:29:35Z,,pending
 Lord Higao,lord higao,Floribra,16,Knight,,,,,,,,,,2026-12-20T21:30:44Z,2026-12-20T21:30:44Z,,pending
 Lord Shapiro,lord shapiro,Floribra,35,Elite Knight,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
-Lord Walfe,lord walfe,Floribra,38,Exalted Monk,,,,,,,,,,2026-12-19T18:22:10Z,2026-12-20T21:30:44Z,,pending
+Lord Walfe,lord walfe,Floribra,48,Exalted Monk,,,,,,,,,,2026-12-19T18:22:10Z,2026-12-22T17:31:52Z,,pending
 Lord Zenkur,lord zenkur,Floribra,325,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-11T01:30:35Z,,pending
-Lorde John,lorde john,Floribra,424,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-19T14:05:42Z,,pending
+Lorde John,lorde john,Floribra,429,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Lords on Floribra,lords on floribra,Floribra,8,Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Lowkey Lizard,lowkey lizard,Floribra,43,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-06T21:49:38Z,,pending
 Lox Sabat,lox sabat,Floribra,15,Monk,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
@@ -709,6 +713,7 @@ Mah Ma Luf,mah ma luf,Floribra,899,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,202
 Mahos Rogus,mahos rogus,Floribra,34,Elite Knight,,,,,,,,,,2026-12-07T03:25:09Z,2026-12-09T03:43:18Z,,pending
 Maifers,maifers,Floribra,294,Elder Druid,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-18T01:28:49Z,,pending
 Maindera Deon,maindera deon,Floribra,484,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-05T20:24:23Z,,pending
+Makitalols,makitalols,Floribra,21,Sorcerer,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Maliuz,maliuz,Floribra,157,Royal Paladin,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Mallinio Toldok,mallinio toldok,Floribra,50,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Maluko de arco,maluko de arco,Floribra,294,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-30T15:18:55Z,,pending
@@ -721,7 +726,7 @@ Maravilho,maravilho,Floribra,513,Exalted Monk,,,,,,,,,,2026-11-15T21:01:09Z,2026
 Marcos Royal Floribra,marcos royal floribra,Floribra,47,Royal Paladin,,,,,,,,,,2026-12-19T14:05:42Z,2026-12-20T17:16:26Z,,pending
 Marcos Sorcerer Floribra,marcos sorcerer floribra,Floribra,8,Sorcerer,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Marechal Jhon,marechal jhon,Floribra,349,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-19T14:05:42Z,,pending
-Marlino,marlino,Floribra,232,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-20T17:16:26Z,,pending
+Marlino,marlino,Floribra,235,Master Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-22T17:31:52Z,,pending
 Marlinrp,marlinrp,Floribra,501,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-19T14:05:42Z,,pending
 Marus Argerzer,marus argerzer,Floribra,45,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Masflam Tralalero Tralala,masflam tralalero tralala,Floribra,146,Master Sorcerer,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-26T13:51:10Z,,pending
@@ -750,8 +755,8 @@ Meraka,meraka,Floribra,9,Monk,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-17T21:59:48Z
 Merher Elve,merher elve,Floribra,31,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-18T07:20:56Z,,pending
 Mete Xan,mete xan,Floribra,124,Royal Paladin,,,,,,,,,,2026-11-19T10:15:49Z,2026-11-19T10:15:49Z,,pending
 Mia Toretto,mia toretto,Floribra,311,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-20T17:16:26Z,,pending
-Migon Ravia,migon ravia,Floribra,31,Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-19T18:22:10Z,,pending
-Miguel Old,miguel old,Floribra,350,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-11T18:04:39Z,,pending
+Migon Ravia,migon ravia,Floribra,36,Royal Paladin,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-22T17:31:52Z,,pending
+Miguel Old,miguel old,Floribra,354,Elite Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-22T17:31:52Z,,pending
 Miguelatcho Im,miguelatcho im,Floribra,13,Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-11T18:41:35Z,,pending
 Mihawk Floribra,mihawk floribra,Floribra,527,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
 Mimiiza,mimiiza,Floribra,505,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T17:16:26Z,,pending
@@ -760,7 +765,7 @@ Mineirinhuu,mineirinhuu,Floribra,262,Royal Paladin,,,,,,,,,,2026-11-25T11:13:45Z
 Mion Serga,mion serga,Floribra,47,Elite Knight,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Miss Prime,miss prime,Floribra,77,Royal Paladin,,,,,,,,,,2026-12-19T22:59:04Z,2026-12-19T22:59:04Z,,pending
 Mito Antigo,mito antigo,Floribra,16,Paladin,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
-Mito ek,mito ek,Floribra,19,Knight,,,,,,,,,,2026-12-20T17:16:26Z,2026-12-20T17:16:26Z,,pending
+Mito ek,mito ek,Floribra,28,Knight,,,,,,,,,,2026-12-20T17:16:26Z,2026-12-22T17:31:52Z,,pending
 Mixmbt,mixmbt,Floribra,213,Royal Paladin,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Miza Doll,miza doll,Floribra,469,Master Sorcerer,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-19T18:22:10Z,,pending
 Modafocka Toka,modafocka toka,Floribra,23,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
@@ -789,7 +794,7 @@ Naguinhaz,naguinhaz,Floribra,111,Elite Knight,,,,,,,,,,2026-12-11T18:04:39Z,2026
 Naksu Assassina,naksu assassina,Floribra,313,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T21:30:44Z,,pending
 Nala Hawk,nala hawk,Floribra,484,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-20T17:16:26Z,,pending
 Narutin do agreste,narutin do agreste,Floribra,12,Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-11-28T21:42:46Z,,pending
-Nathoriel,nathoriel,Floribra,569,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-20T17:16:26Z,,pending
+Nathoriel,nathoriel,Floribra,571,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-22T17:31:52Z,,pending
 Nattx Balla,nattx balla,Floribra,14,Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Natureza Pecaminosa,natureza pecaminosa,Floribra,543,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-26T22:57:57Z,,pending
 Naty Chaza,naty chaza,Floribra,112,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-24T14:49:26Z,,pending
@@ -810,15 +815,15 @@ Nighreaper,nighreaper,Floribra,199,Exalted Monk,,,,,,,,,,2026-11-11T18:41:35Z,20
 Night Lightiing,night lightiing,Floribra,8,Druid,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Night Swiish,night swiish,Floribra,450,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
 Niightfawk,niightfawk,Floribra,85,Master Sorcerer,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-22T21:45:01Z,,pending
-Niikklauss,niikklauss,Floribra,489,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
+Niikklauss,niikklauss,Floribra,490,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Nikisanti,nikisanti,Floribra,29,Sorcerer,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Nina de Ninar,nina de ninar,Floribra,173,Royal Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-12-04T16:56:42Z,,pending
-Nine Finger Downn,nine finger downn,Floribra,239,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-18T01:28:49Z,,pending
+Nine Finger Downn,nine finger downn,Floribra,255,Exalted Monk,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-22T17:31:52Z,,pending
 Ninjakiz,ninjakiz,Floribra,436,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-21T01:28:19Z,,pending
 Ninkansadah,ninkansadah,Floribra,463,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T01:30:35Z,,pending
 Ninoko Gol,ninoko gol,Floribra,57,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-20T01:45:50Z,,pending
 Niplo Paliteiro,niplo paliteiro,Floribra,35,Royal Paladin,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-17T21:59:48Z,,pending
-Nishiy Reborn,nishiy reborn,Floribra,697,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-20T21:30:44Z,,pending
+Nishiy Reborn,nishiy reborn,Floribra,701,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-22T17:31:52Z,,pending
 No toy medicaoo,no toy medicaoo,Floribra,396,Royal Paladin,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-19T22:59:04Z,,pending
 Noct Warrior,noct warrior,Floribra,203,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T14:05:42Z,,pending
 Nohieley,nohieley,Floribra,9,Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-25T00:39:13Z,,pending
@@ -834,6 +839,7 @@ Nyctimantis celoi,nyctimantis celoi,Floribra,185,Elite Knight,,,,,,,,,,2026-11-1
 Nyderna Leya,nyderna leya,Floribra,90,Elder Druid,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-19T14:05:42Z,,pending
 Nyvobra,nyvobra,Floribra,14,Monk,,,,,,,,,,2026-12-19T14:05:42Z,2026-12-19T14:05:42Z,,pending
 Nyx Erebus,nyx erebus,Floribra,8,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
+Obladi Oblada,obladi oblada,Floribra,21,Master Sorcerer,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Oblivia,oblivia,Floribra,91,Master Sorcerer,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-05T20:24:23Z,,pending
 Ocaso,ocaso,Floribra,98,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-05T20:24:23Z,,pending
 Odemyce,odemyce,Floribra,33,Knight,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-07T03:25:09Z,,pending
@@ -853,7 +859,7 @@ Orapontosteen,orapontosteen,Floribra,9,Paladin,,,,,,,,,,2026-11-17T23:29:35Z,202
 Ordia Niguneim,ordia niguneim,Floribra,8,Knight,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-30T15:18:55Z,,pending
 Orenset,orenset,Floribra,2,None,,,,,,,,,,2026-11-24T02:53:54Z,2026-11-24T02:53:54Z,,pending
 Orius Aston,orius aston,Floribra,8,Sorcerer,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
-Osburny Abravanel,osburny abravanel,Floribra,755,Master Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-19T14:05:42Z,,pending
+Osburny Abravanel,osburny abravanel,Floribra,759,Master Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-22T17:31:52Z,,pending
 Osburny Magoloco,osburny magoloco,Floribra,744,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-15T05:00:22Z,,pending
 Oswaldo Motoserra,oswaldo motoserra,Floribra,57,Elite Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-21T23:10:05Z,,pending
 Otragal,otragal,Floribra,127,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-25T00:39:13Z,,pending
@@ -863,8 +869,8 @@ Pacu Curador,pacu curador,Floribra,139,Elder Druid,,,,,,,,,,2026-12-17T17:53:56Z
 Pagaochar Nobazzar,pagaochar nobazzar,Floribra,24,Druid,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Pai do Bradonk,pai do bradonk,Floribra,294,Exalted Monk,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Paidawan,paidawan,Floribra,28,Knight,,,,,,,,,,2026-12-20T21:30:44Z,2026-12-20T21:30:44Z,,pending
-Pakyxz,pakyxz,Floribra,102,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-20T21:30:44Z,,pending
-Pala Ala Dino,pala ala dino,Floribra,280,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T01:28:49Z,,pending
+Pakyxz,pakyxz,Floribra,110,Elder Druid,,,,,,,,,,2026-11-20T18:35:38Z,2026-12-22T17:31:52Z,,pending
+Pala Ala Dino,pala ala dino,Floribra,283,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Pala Toin,pala toin,Floribra,180,Royal Paladin,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
 Paladin Floribrado,paladin floribrado,Floribra,217,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-17T23:29:35Z,,pending
 Paladino semrango,paladino semrango,Floribra,176,Royal Paladin,,,,,,,,,,2026-12-19T18:22:10Z,2026-12-19T18:22:10Z,,pending
@@ -872,7 +878,7 @@ Paludo Ek,paludo ek,Floribra,627,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026
 Pamonhao,pamonhao,Floribra,145,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-25T11:13:45Z,,pending
 Pandora Seed,pandora seed,Floribra,20,Druid,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
 Paqueta Na Copa,paqueta na copa,Floribra,94,Elite Knight,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
-Parangolado,parangolado,Floribra,216,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-18T01:28:49Z,,pending
+Parangolado,parangolado,Floribra,228,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-22T17:31:52Z,,pending
 Pasteludo,pasteludo,Floribra,134,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T11:13:45Z,,pending
 Patrin,patrin,Floribra,259,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Patu sem pata,patu sem pata,Floribra,696,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-17T21:59:48Z,,pending
@@ -887,6 +893,7 @@ Peregrino Nine,peregrino nine,Floribra,73,Elite Knight,,,,,,,,,,2026-11-16T01:59
 Pescador Floribrado,pescador floribrado,Floribra,15,Knight,,,,,,,,,,2026-12-15T05:00:22Z,2026-12-15T05:00:22Z,,pending
 Pescador Parrudo Ortiz,pescador parrudo ortiz,Floribra,8,Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-11-19T00:19:21Z,,pending
 Peso leve,peso leve,Floribra,167,Elite Knight,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-20T01:45:50Z,,pending
+Petter Zapz,petter zapz,Floribra,8,Paladin,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Phyninho Del Nanildo,phyninho del nanildo,Floribra,381,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-16T13:28:33Z,,pending
 Phytz Tres Digitos,phytz tres digitos,Floribra,105,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-23T14:32:01Z,,pending
 Piixilinga,piixilinga,Floribra,87,Elite Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
@@ -910,6 +917,7 @@ Prince Merida,prince merida,Floribra,35,Royal Paladin,,,,,,,,,,2026-11-12T18:21:
 Princess Nightshade,princess nightshade,Floribra,300,Exalted Monk,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-17T23:29:35Z,,pending
 Pris Day,pris day,Floribra,443,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-12-20T17:16:26Z,,pending
 Prof Rafa,prof rafa,Floribra,2,Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
+Professor Sozzo,professor sozzo,Floribra,122,Elite Knight,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Protein,protein,Floribra,236,Elite Knight,,,,,,,,,,2026-11-28T12:56:27Z,2026-11-28T12:56:27Z,,pending
 Pugnac Unstoppable,pugnac unstoppable,Floribra,259,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-18T14:59:01Z,,pending
 Pulguenta,pulguenta,Floribra,527,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-11T18:04:39Z,,pending
@@ -925,8 +933,8 @@ Rael Kina,rael kina,Floribra,33,Elite Knight,,,,,,,,,,2026-11-30T03:23:54Z,2026-
 Raelxz,raelxz,Floribra,5,Sorcerer,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Raelzs,raelzs,Floribra,105,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Rafa Legancy,rafa legancy,Floribra,550,Elder Druid,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-17T23:29:35Z,,pending
-Rafa No Prime,rafa no prime,Floribra,756,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-18T01:28:49Z,,pending
-Rafa Sate,rafa sate,Floribra,125,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-15T05:00:22Z,,pending
+Rafa No Prime,rafa no prime,Floribra,771,Elite Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-22T17:31:52Z,,pending
+Rafa Sate,rafa sate,Floribra,126,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-22T17:31:52Z,,pending
 Rafael Rachel,rafael rachel,Floribra,465,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-12T18:21:40Z,,pending
 Rafaela Ciganinha,rafaela ciganinha,Floribra,42,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-14T17:58:01Z,,pending
 Rafir Cara,rafir cara,Floribra,16,Sorcerer,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
@@ -943,7 +951,7 @@ Ratacegaa,ratacegaa,Floribra,402,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026
 Rath Varquas,rath varquas,Floribra,264,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-21T01:28:19Z,,pending
 Ratinha Sahfadinha,ratinha sahfadinha,Floribra,50,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-16T01:59:32Z,,pending
 Raull Ek,raull ek,Floribra,319,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-20T21:30:44Z,,pending
-Raull Elite,raull elite,Floribra,586,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T17:16:26Z,,pending
+Raull Elite,raull elite,Floribra,587,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Ravan Akro,ravan akro,Floribra,535,Exalted Monk,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-20T17:16:26Z,,pending
 Raven Snake Eye,raven snake eye,Floribra,21,Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-11-26T22:57:57Z,,pending
 Ravizin Carioca,ravizin carioca,Floribra,20,Paladin,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
@@ -952,7 +960,7 @@ Reaper Grim,reaper grim,Floribra,150,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,
 Reaper Lantz,reaper lantz,Floribra,12,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Red Eyes Dragovian,red eyes dragovian,Floribra,219,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T14:59:01Z,,pending
 Red Flower Sorcerer,red flower sorcerer,Floribra,322,Master Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-12-19T18:22:10Z,,pending
-Red Mountain,red mountain,Floribra,200,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-20T21:30:44Z,,pending
+Red Mountain,red mountain,Floribra,201,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-22T17:31:52Z,,pending
 Rei Das Ervas,rei das ervas,Floribra,56,Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-24T02:53:54Z,,pending
 Remys Costa,remys costa,Floribra,133,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T14:05:42Z,,pending
 Ren born,ren born,Floribra,543,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-06T13:23:28Z,,pending
@@ -964,7 +972,7 @@ Reverse Cycle,reverse cycle,Floribra,45,Elite Knight,,,,,,,,,,2026-12-16T13:28:3
 Rex Congelante,rex congelante,Floribra,155,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-20T09:58:14Z,,pending
 Rhaevon Veyr,rhaevon veyr,Floribra,49,Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-19T18:22:10Z,,pending
 Rhotina,rhotina,Floribra,114,Elder Druid,,,,,,,,,,2026-11-26T22:57:57Z,2026-12-19T22:59:04Z,,pending
-Rhymes Decay,rhymes decay,Floribra,744,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-20T17:16:26Z,,pending
+Rhymes Decay,rhymes decay,Floribra,750,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-22T17:31:52Z,,pending
 Rhymes Return,rhymes return,Floribra,430,Royal Paladin,,,,,,,,,,2026-11-30T03:23:54Z,2026-11-30T03:23:54Z,,pending
 Rickma,rickma,Floribra,54,Elite Knight,,,,,,,,,,2026-12-19T18:22:10Z,2026-12-20T21:30:44Z,,pending
 Rikardo Exaltado,rikardo exaltado,Floribra,315,Exalted Monk,,,,,,,,,,2026-11-24T02:53:54Z,2026-12-20T21:30:44Z,,pending
@@ -983,7 +991,7 @@ Rosa da Morte,rosa da morte,Floribra,16,Knight,,,,,,,,,,2026-11-20T01:45:50Z,202
 Roxezz,roxezz,Floribra,13,Paladin,,,,,,,,,,2026-12-09T03:43:18Z,2026-12-09T03:43:18Z,,pending
 Royal Goohan,royal goohan,Floribra,25,Royal Paladin,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-22T16:14:16Z,,pending
 Royal Nexkyo,royal nexkyo,Floribra,143,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-13T15:55:28Z,,pending
-Royal Osbourne,royal osbourne,Floribra,568,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-20T17:16:26Z,,pending
+Royal Osbourne,royal osbourne,Floribra,571,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-12-22T17:31:52Z,,pending
 Royal Vlirni,royal vlirni,Floribra,24,Paladin,,,,,,,,,,2026-11-17T23:29:35Z,2026-11-30T03:23:54Z,,pending
 Rubux Miti,rubux miti,Floribra,65,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-06T13:23:28Z,,pending
 Ruinweaver,ruinweaver,Floribra,20,Sorcerer,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-25T21:38:49Z,,pending
@@ -1006,7 +1014,7 @@ Sabor Uh,sabor uh,Floribra,1012,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,20
 Sabuhz,sabuhz,Floribra,419,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Saffer Everwind,saffer everwind,Floribra,344,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T18:22:10Z,,pending
 Sammer Bladeee,sammer bladeee,Floribra,35,Knight,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-15T21:01:09Z,,pending
-Sanctum Oath,sanctum oath,Floribra,407,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-20T21:30:44Z,,pending
+Sanctum Oath,sanctum oath,Floribra,408,Royal Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-22T17:31:52Z,,pending
 Sanctus Healix,sanctus healix,Floribra,397,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T14:05:42Z,,pending
 Sanduicho,sanduicho,Floribra,69,Master Sorcerer,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-20T21:30:44Z,,pending
 Santo Forte,santo forte,Floribra,564,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T17:16:26Z,,pending
@@ -1023,7 +1031,7 @@ Seikmower,seikmower,Floribra,24,Elite Knight,,,,,,,,,,2026-11-28T21:42:46Z,2026-
 Seiya sem Pegaso,seiya sem pegaso,Floribra,46,Royal Paladin,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Selene Ulfou,selene ulfou,Floribra,18,Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Selling mace fortygp,selling mace fortygp,Floribra,8,Knight,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
-Selofan,selofan,Floribra,515,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
+Selofan,selofan,Floribra,518,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Semeqi,semeqi,Floribra,43,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-25T00:39:13Z,,pending
 Senhor Cleber,senhor cleber,Floribra,8,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
 Senhor das Mortes,senhor das mortes,Floribra,511,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T21:30:44Z,,pending
@@ -1052,7 +1060,7 @@ Sioyr,sioyr,Floribra,491,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-2
 Sir Aliblum,sir aliblum,Floribra,47,Royal Paladin,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Sir Chatomano,sir chatomano,Floribra,116,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-06T21:49:38Z,,pending
 Sir Draknor,sir draknor,Floribra,8,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
-Sir Sopa,sir sopa,Floribra,31,Elite Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-19T18:22:10Z,,pending
+Sir Sopa,sir sopa,Floribra,42,Elite Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-22T17:31:52Z,,pending
 Sir Visso Militar,sir visso militar,Floribra,102,Elite Knight,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Sirathan Aserel,sirathan aserel,Floribra,35,Knight,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-08T18:12:42Z,,pending
 Siriu Forel,siriu forel,Floribra,162,Royal Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-05T10:38:21Z,,pending
@@ -1073,8 +1081,8 @@ Sorakyta,sorakyta,Floribra,165,Elder Druid,,,,,,,,,,2026-11-12T18:21:40Z,2026-12
 Sorcerer do Banza,sorcerer do banza,Floribra,38,Master Sorcerer,,,,,,,,,,2026-12-06T21:49:38Z,2026-12-07T03:25:09Z,,pending
 Sorcerer Firewalker,sorcerer firewalker,Floribra,452,Master Sorcerer,,,,,,,,,,2026-12-18T20:29:29Z,2026-12-18T20:29:29Z,,pending
 Sorcerer Florida,sorcerer florida,Floribra,526,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T21:30:44Z,,pending
-Soryuuuha,soryuuuha,Floribra,123,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-13T15:55:28Z,,pending
-Sou Salame,sou salame,Floribra,768,Royal Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-20T17:16:26Z,,pending
+Soryuuuha,soryuuuha,Floribra,138,Royal Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-22T17:31:52Z,,pending
+Sou Salame,sou salame,Floribra,772,Royal Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-22T17:31:52Z,,pending
 Soul Bubble,soul bubble,Floribra,300,Elder Druid,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-11T01:30:35Z,,pending
 Soul Malignus,soul malignus,Floribra,42,Sorcerer,,,,,,,,,,2026-11-14T17:58:01Z,2026-11-14T17:58:01Z,,pending
 Sovargo Monk,sovargo monk,Floribra,399,Exalted Monk,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
@@ -1097,8 +1105,8 @@ Super Ninja Saiyanin,super ninja saiyanin,Floribra,297,Exalted Monk,,,,,,,,,,202
 Super Saiyajin Nadotti,super saiyajin nadotti,Floribra,168,Royal Paladin,,,,,,,,,,2026-11-26T13:51:10Z,2026-12-18T20:29:29Z,,pending
 Supper Sniper,supper sniper,Floribra,17,Paladin,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
 Supreme Hawkeye,supreme hawkeye,Floribra,141,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-25T11:13:45Z,,pending
-Sustei,sustei,Floribra,99,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-18T14:59:01Z,,pending
-Sword Forjada,sword forjada,Floribra,86,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-18T01:28:49Z,,pending
+Sustei,sustei,Floribra,106,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-22T17:31:52Z,,pending
+Sword Forjada,sword forjada,Floribra,89,Elite Knight,,,,,,,,,,2026-11-19T00:19:21Z,2026-12-22T17:31:52Z,,pending
 Sylvaris Odyn,sylvaris odyn,Floribra,362,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-30T03:23:54Z,,pending
 Syr Floki,syr floki,Floribra,35,Knight,,,,,,,,,,2026-11-20T18:35:38Z,2026-11-22T16:14:16Z,,pending
 Syter Guilhy,syter guilhy,Floribra,12,Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
@@ -1111,7 +1119,7 @@ Taker carp,taker carp,Floribra,30,Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-
 Talkarane Mara,talkarane mara,Floribra,68,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-11T01:30:35Z,,pending
 Talke Zold,talke zold,Floribra,268,Master Sorcerer,,,,,,,,,,2026-11-26T13:51:10Z,2026-11-29T21:43:41Z,,pending
 Tamoio Antifa,tamoio antifa,Floribra,35,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-12T22:43:17Z,,pending
-Tamu Hard,tamu hard,Floribra,586,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-20T17:16:26Z,,pending
+Tamu Hard,tamu hard,Floribra,589,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-22T17:31:52Z,,pending
 Tanjiro Akamado,tanjiro akamado,Floribra,399,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-12-19T14:05:42Z,,pending
 Tank da Brisa,tank da brisa,Floribra,30,Elite Knight,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
 Taoistao,taoistao,Floribra,375,Elder Druid,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-19T00:19:21Z,,pending
@@ -1123,7 +1131,7 @@ Tempestade de Morte,tempestade de morte,Floribra,326,Master Sorcerer,,,,,,,,,,20
 Tengi,tengi,Floribra,108,Royal Paladin,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Terama Xy,terama xy,Floribra,43,Master Sorcerer,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-29T21:43:41Z,,pending
 Ternerus,ternerus,Floribra,9,Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
-Terror Oldguard,terror oldguard,Floribra,215,Elder Druid,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:13:45Z,,pending
+Terror Oldguard,terror oldguard,Floribra,216,Elder Druid,,,,,,,,,,2026-11-25T11:13:45Z,2026-12-22T17:31:52Z,,pending
 Texugo onareafree,texugo onareafree,Floribra,14,Knight,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
 Than Hallen,than hallen,Floribra,131,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-20T17:16:26Z,,pending
 Tharmc,tharmc,Floribra,95,Elite Knight,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-18T01:28:49Z,,pending
@@ -1141,7 +1149,7 @@ Thragg Ironside,thragg ironside,Floribra,50,Knight,,,,,,,,,,2026-12-20T17:16:26Z
 Thu Kingsize,thu kingsize,Floribra,598,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-06T21:49:38Z,,pending
 Thunder Elite,thunder elite,Floribra,31,Elite Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-23T02:43:04Z,,pending
 Thurus Kalphorno,thurus kalphorno,Floribra,101,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-07T03:25:09Z,,pending
-Thus Astran,thus astran,Floribra,37,Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-11T18:04:39Z,,pending
+Thus Astran,thus astran,Floribra,41,Paladin,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-22T17:31:52Z,,pending
 Thyliase,thyliase,Floribra,8,Knight,,,,,,,,,,2026-11-22T16:14:16Z,2026-11-22T16:14:16Z,,pending
 Tia Anastacia,tia anastacia,Floribra,44,Elder Druid,,,,,,,,,,2026-11-23T02:43:04Z,2026-11-28T21:42:46Z,,pending
 Tifu Demon,tifu demon,Floribra,112,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T23:10:05Z,,pending
@@ -1213,13 +1221,13 @@ Waldirgly Bezerra Lima,waldirgly bezerra lima,Floribra,11,Monk,,,,,,,,,,2026-11-
 Walfe,walfe,Floribra,203,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T14:59:01Z,,pending
 Walking Jhony,walking jhony,Floribra,20,Knight,,,,,,,,,,2026-12-18T01:28:49Z,2026-12-18T01:28:49Z,,pending
 Wandalo Ortiz,wandalo ortiz,Floribra,69,Royal Paladin,,,,,,,,,,2026-11-15T21:01:09Z,2026-11-16T01:59:32Z,,pending
-Warlord Fullboss,warlord fullboss,Floribra,272,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-06T03:13:04Z,,pending
+Warlord Fullboss,warlord fullboss,Floribra,282,Elite Knight,,,,,,,,,,2026-11-27T19:27:11Z,2026-12-22T17:31:52Z,,pending
 Warung Club,warung club,Floribra,298,Master Sorcerer,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
 Wash Ed,wash ed,Floribra,104,Elder Druid,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
-Weak Born,weak born,Floribra,523,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-18T20:29:29Z,,pending
+Weak Born,weak born,Floribra,530,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Wellmbs,wellmbs,Floribra,37,Knight,,,,,,,,,,2026-11-18T17:13:21Z,2026-12-18T14:59:01Z,,pending
 White Blossom Druid,white blossom druid,Floribra,54,Elder Druid,,,,,,,,,,2026-12-11T01:30:35Z,2026-12-11T01:30:35Z,,pending
-White Flower Paladin,white flower paladin,Floribra,655,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-19T14:05:42Z,,pending
+White Flower Paladin,white flower paladin,Floribra,671,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-22T17:31:52Z,,pending
 Wica Silet,wica silet,Floribra,16,Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-16T20:25:18Z,,pending
 Wico Jestel,wico jestel,Floribra,204,Master Sorcerer,,,,,,,,,,2026-11-23T02:43:04Z,2026-12-06T21:49:38Z,,pending
 Wil Kina,wil kina,Floribra,253,Elite Knight,,,,,,,,,,2026-11-25T00:39:13Z,2026-11-28T21:42:46Z,,pending
@@ -1232,7 +1240,7 @@ Worcrow,worcrow,Floribra,236,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-11
 Xagrilonso,xagrilonso,Floribra,104,Elite Knight,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-06T03:13:04Z,,pending
 Xarmozinho,xarmozinho,Floribra,170,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-04T16:56:42Z,,pending
 Xedal,xedal,Floribra,612,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-19T14:05:42Z,,pending
-Xedz Strikesback,xedz strikesback,Floribra,621,Master Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-20T21:30:44Z,,pending
+Xedz Strikesback,xedz strikesback,Floribra,627,Master Sorcerer,,,,,,,,,,2026-12-17T21:59:48Z,2026-12-22T17:31:52Z,,pending
 Xero Emiessi,xero emiessi,Floribra,28,Master Sorcerer,,,,,,,,,,2026-12-06T03:13:04Z,2026-12-06T03:13:04Z,,pending
 Xfloribra,xfloribra,Floribra,8,Knight,,,,,,,,,,2026-11-20T01:45:50Z,2026-11-20T01:45:50Z,,pending
 Xikosoul,xikosoul,Floribra,306,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
@@ -1259,8 +1267,8 @@ Za Zoom Prime,za zoom prime,Floribra,907,Royal Paladin,,,,,,,,,,2026-11-12T01:33
 Zacru Korwyn,zacru korwyn,Floribra,35,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-11-15T15:38:52Z,,pending
 Zalazar Oath,zalazar oath,Floribra,321,Master Sorcerer,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-17T23:29:35Z,,pending
 Zamador Trada,zamador trada,Floribra,22,Knight,,,,,,,,,,2026-12-19T14:05:42Z,2026-12-19T14:05:42Z,,pending
-Zanattera Cuiudo,zanattera cuiudo,Floribra,833,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T01:28:49Z,,pending
-Zaroneth Rodwen,zaroneth rodwen,Floribra,437,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-19T18:22:10Z,,pending
+Zanattera Cuiudo,zanattera cuiudo,Floribra,847,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
+Zaroneth Rodwen,zaroneth rodwen,Floribra,437,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Zarvoc,zarvoc,Floribra,92,Master Sorcerer,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-22T16:14:16Z,,pending
 Zatha Laneta,zatha laneta,Floribra,629,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T21:30:44Z,,pending
 Zaun Abravanel,zaun abravanel,Floribra,704,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-12-20T21:30:44Z,,pending
@@ -1278,7 +1286,7 @@ Zaun Tankanada,zaun tankanada,Floribra,12,Knight,,,,,,,,,,2026-11-21T01:28:19Z,2
 Zavizera,zavizera,Floribra,4,Knight,,,,,,,,,,2026-11-16T01:59:32Z,2026-11-16T01:59:32Z,,pending
 Ze Farminha,ze farminha,Floribra,74,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-20T17:16:26Z,,pending
 Zeeh Love,zeeh love,Floribra,291,Royal Paladin,,,,,,,,,,2026-11-21T17:27:32Z,2026-12-19T14:05:42Z,,pending
-Zephrago,zephrago,Floribra,436,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T21:30:44Z,,pending
+Zephrago,zephrago,Floribra,441,Master Sorcerer,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
 Zerum,zerum,Floribra,307,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-08T18:12:42Z,,pending
 Zhansaya,zhansaya,Floribra,87,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-29T13:17:49Z,,pending
 Zhu lii,zhu lii,Floribra,31,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
@@ -1295,5 +1303,5 @@ Zufneh,zufneh,Floribra,15,Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:0
 Zurpa on Floribra,zurpa on floribra,Floribra,8,Knight,,,,,,,,,,2026-11-21T17:27:32Z,2026-11-21T17:27:32Z,,pending
 Zutran Vania,zutran vania,Floribra,9,Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Zwan Halad,zwan halad,Floribra,36,Elder Druid,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
-Zxmy,zxmy,Floribra,533,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-18T14:59:01Z,,pending
+Zxmy,zxmy,Floribra,533,Elite Knight,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-22T17:31:52Z,,pending
 Zyronth Prime,zyronth prime,Floribra,402,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-11T01:30:35Z,,pending
