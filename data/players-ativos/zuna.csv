@@ -1,5 +1,5 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
-Aberdox,aberdox,Zuna,87,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-05T20:24:23Z,,pending
+Aberdox,aberdox,Zuna,104,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-25T00:10:40Z,,pending
 Achkor Wems,achkor wems,Zuna,8,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
 Admiiral Gwiezdnej Floty,admiiral gwiezdnej floty,Zuna,1265,Royal Paladin,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-23T05:54:08Z,,pending
 Aka Daipaz,aka daipaz,Zuna,1019,Royal Paladin,,,,,,,,,,2026-12-24T13:44:53Z,2026-12-24T13:44:53Z,,pending
@@ -11,7 +11,7 @@ Alfred Sirmes,alfred sirmes,Zuna,12,Druid,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-
 Aly Lion,aly lion,Zuna,63,Elite Knight,,,,,,,,,,2026-12-18T14:59:01Z,2026-12-18T14:59:01Z,,pending
 Amakir Kadis,amakir kadis,Zuna,101,Knight,,,,,,,,,,2026-11-17T15:55:55Z,2026-12-10T07:35:59Z,,pending
 Anabolic Peter,anabolic peter,Zuna,239,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-22T17:31:52Z,,pending
-Andre Rushback,andre rushback,Zuna,492,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-24T13:44:53Z,,pending
+Andre Rushback,andre rushback,Zuna,494,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-25T00:10:40Z,,pending
 Andreton,andreton,Zuna,742,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Anonex,anonex,Zuna,1277,Royal Paladin,,,,,,,,,,2026-12-05T10:38:21Z,2026-12-08T18:12:42Z,,pending
 Antonio ellocuas,antonio ellocuas,Zuna,13,Sorcerer,,,,,,,,,,2026-11-26T04:08:20Z,2026-11-30T03:23:54Z,,pending
@@ -32,7 +32,7 @@ Azrann,azrann,Zuna,269,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21
 Bagato,bagato,Zuna,7,Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Baloolicouss,baloolicouss,Zuna,8,Druid,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Betrayed Wraith,betrayed wraith,Zuna,8,Paladin,,,,,,,,,,2026-12-20T21:30:44Z,2026-12-20T21:30:44Z,,pending
-Beufry,beufry,Zuna,1404,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T21:30:44Z,,pending
+Beufry,beufry,Zuna,1407,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-25T00:10:40Z,,pending
 Bevesig,bevesig,Zuna,106,Royal Paladin,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
 Beyond Teardrop,beyond teardrop,Zuna,232,Elder Druid,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Black Agent,black agent,Zuna,107,Master Sorcerer,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
@@ -45,7 +45,7 @@ Buk Mewo,buk mewo,Zuna,89,Elder Druid,,,,,,,,,,2026-11-21T01:28:19Z,2026-12-24T0
 Caltara,caltara,Zuna,778,Elite Knight,,,,,,,,,,2026-11-21T01:28:19Z,2026-11-21T01:28:19Z,,pending
 Cexc,cexc,Zuna,351,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
 Chaosdoomer,chaosdoomer,Zuna,51,Knight,,,,,,,,,,2026-11-14T11:25:50Z,2026-11-14T11:25:50Z,,pending
-Chrostuss,chrostuss,Zuna,273,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-22T22:59:34Z,,pending
+Chrostuss,chrostuss,Zuna,279,Elite Knight,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-25T00:10:40Z,,pending
 Ciclonium,ciclonium,Zuna,45,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-12T18:21:40Z,,pending
 Civam,civam,Zuna,218,Elder Druid,,,,,,,,,,2026-11-30T15:18:55Z,2026-11-30T15:18:55Z,,pending
 Crigordiel,crigordiel,Zuna,178,Elite Knight,,,,,,,,,,2026-11-24T14:49:26Z,2026-11-24T14:49:26Z,,pending
@@ -116,8 +116,9 @@ Inferno Rookyat,inferno rookyat,Zuna,21,None,,,,,,,,,,2026-11-11T18:41:35Z,2026-
 Insane Albi,insane albi,Zuna,367,Master Sorcerer,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
 Inter Builder,inter builder,Zuna,26,Paladin,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-22T17:31:52Z,,pending
 Iwan Dagorgon,iwan dagorgon,Zuna,9,Druid,,,,,,,,,,2026-11-20T09:58:14Z,2026-11-20T09:58:14Z,,pending
+Jan San,jan san,Zuna,45,Elite Knight,,,,,,,,,,2026-12-25T00:10:40Z,2026-12-25T00:10:40Z,,pending
 Jandamir,jandamir,Zuna,44,Druid,,,,,,,,,,2026-12-04T16:56:42Z,2026-12-04T16:56:42Z,,pending
-Jmrolos Yt,jmrolos yt,Zuna,1005,Elite Knight,,,,,,,,,,2026-12-23T13:39:50Z,2026-12-24T13:44:53Z,,pending
+Jmrolos Yt,jmrolos yt,Zuna,1005,Elite Knight,,,,,,,,,,2026-12-23T13:39:50Z,2026-12-25T00:10:40Z,,pending
 July,july,Zuna,563,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-25T11:13:45Z,,pending
 Kada Asphyr,kada asphyr,Zuna,12,Sorcerer,,,,,,,,,,2026-12-24T13:44:53Z,2026-12-24T13:44:53Z,,pending
 Kalo Rhyrona,kalo rhyrona,Zuna,93,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-21T23:10:05Z,,pending
@@ -196,7 +197,7 @@ Saviane,saviane,Zuna,48,Royal Paladin,,,,,,,,,,2026-11-14T22:19:43Z,2026-12-18T0
 Seigfried,seigfried,Zuna,572,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Selene Etzel,selene etzel,Zuna,509,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T21:30:44Z,,pending
 Sergei Stroganof,sergei stroganof,Zuna,19,Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
-Sevok Aurora,sevok aurora,Zuna,988,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-23T19:55:51Z,,pending
+Sevok Aurora,sevok aurora,Zuna,991,Royal Paladin,,,,,,,,,,2026-11-14T02:24:18Z,2026-12-25T00:10:40Z,,pending
 Sevok Knight,sevok knight,Zuna,339,Elite Knight,,,,,,,,,,2026-11-15T15:38:52Z,2026-12-24T00:15:51Z,,pending
 Shakallaka Waka,shakallaka waka,Zuna,1138,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
 Shakan,shakan,Zuna,28,Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-11-12T22:43:17Z,,pending
@@ -209,7 +210,7 @@ Siliro Brat,siliro brat,Zuna,111,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-
 Silverik Bolt,silverik bolt,Zuna,207,Elder Druid,,,,,,,,,,2026-11-12T01:33:23Z,2026-12-13T15:55:28Z,,pending
 Sir Deathly,sir deathly,Zuna,30,Sorcerer,,,,,,,,,,2026-11-14T02:24:18Z,2026-11-14T02:24:18Z,,pending
 Sir Janda,sir janda,Zuna,44,Monk,,,,,,,,,,2026-11-18T17:13:21Z,2026-11-18T17:13:21Z,,pending
-Sir Mieczyk Slaf,sir mieczyk slaf,Zuna,988,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-24T00:15:51Z,,pending
+Sir Mieczyk Slaf,sir mieczyk slaf,Zuna,989,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-25T00:10:40Z,,pending
 Sorcerer Pimsky,sorcerer pimsky,Zuna,688,Master Sorcerer,,,,,,,,,,2026-12-24T19:57:22Z,2026-12-24T19:57:22Z,,pending
 Spesial Healing,spesial healing,Zuna,823,Elder Druid,,,,,,,,,,2026-11-29T21:43:41Z,2026-12-18T20:29:29Z,,pending
 Stapiensky,stapiensky,Zuna,874,Elite Knight,,,,,,,,,,2026-12-05T20:24:23Z,2026-12-06T21:49:38Z,,pending
@@ -241,7 +242,7 @@ Vetix Osw,vetix osw,Zuna,38,Elite Knight,,,,,,,,,,2026-11-16T20:25:18Z,2026-11-1
 Vettsumos Natan,vettsumos natan,Zuna,597,Elite Knight,,,,,,,,,,2026-11-13T16:16:56Z,2026-12-24T06:06:22Z,,pending
 Vicious Aurora,vicious aurora,Zuna,19,Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
 Vidini,vidini,Zuna,172,Elite Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-11-21T09:43:17Z,,pending
-Vinicious Rookguard,vinicious rookguard,Zuna,36,None,,,,,,,,,,2026-12-24T19:57:22Z,2026-12-24T19:57:22Z,,pending
+Vinicious Rookguard,vinicious rookguard,Zuna,37,None,,,,,,,,,,2026-12-24T19:57:22Z,2026-12-25T00:10:40Z,,pending
 Vollupia,vollupia,Zuna,283,Master Sorcerer,,,,,,,,,,2026-11-15T21:01:09Z,2026-12-20T17:16:26Z,,pending
 Vuise,vuise,Zuna,133,Elder Druid,,,,,,,,,,2026-12-08T18:12:42Z,2026-12-08T18:12:42Z,,pending
 Vye Agra,vye agra,Zuna,8,Druid,,,,,,,,,,2026-11-17T15:55:55Z,2026-11-17T15:55:55Z,,pending
@@ -261,5 +262,5 @@ Yavoxi,yavoxi,Zuna,56,Royal Paladin,,,,,,,,,,2026-11-25T11:13:45Z,2026-11-25T11:
 Zeld Avagarcan,zeld avagarcan,Zuna,16,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Zombifried,zombifried,Zuna,24,Monk,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-24T06:06:22Z,,pending
 Zuksh,zuksh,Zuna,101,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
-Zuuba,zuuba,Zuna,615,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-24T19:57:22Z,,pending
+Zuuba,zuuba,Zuna,617,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-25T00:10:40Z,,pending
 Zygzakowata Zmija Zabija,zygzakowata zmija zabija,Zuna,35,Sorcerer,,,,,,,,,,2026-12-19T14:05:42Z,2026-12-19T14:05:42Z,,pending
