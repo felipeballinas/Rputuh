@@ -1,7 +1,7 @@
 ﻿name,normalized_name,world,level,vocation,guild_name,guild_rank,residence,last_login,achievement_points,sex,account_status,house,married_to,first_seen_at,last_seen_at,profile_updated_at,profile_status
 Aberdox,aberdox,Zuna,104,Royal Paladin,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-25T00:10:40Z,,pending
 Achkor Wems,achkor wems,Zuna,8,Knight,,,,,,,,,,2026-12-16T13:28:33Z,2026-12-16T13:28:33Z,,pending
-Admiiral Gwiezdnej Floty,admiiral gwiezdnej floty,Zuna,1265,Royal Paladin,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-23T05:54:08Z,,pending
+Admiiral Gwiezdnej Floty,admiiral gwiezdnej floty,Zuna,1267,Royal Paladin,,,,,,,,,,2026-12-13T15:55:28Z,2026-12-26T23:38:27Z,,pending
 Aka Daipaz,aka daipaz,Zuna,1019,Royal Paladin,,,,,,,,,,2026-12-24T13:44:53Z,2026-12-26T18:49:38Z,,pending
 Aka Miikii,aka miikii,Zuna,606,Elite Knight,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Aka Pekez,aka pekez,Zuna,1139,Master Sorcerer,,,,,,,,,,2026-11-20T09:58:14Z,2026-12-13T15:55:28Z,,pending
@@ -33,7 +33,7 @@ Azrann,azrann,Zuna,269,Royal Paladin,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21
 Bagato,bagato,Zuna,7,Paladin,,,,,,,,,,2026-11-29T13:17:49Z,2026-11-29T13:17:49Z,,pending
 Baloolicouss,baloolicouss,Zuna,8,Druid,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-22T17:31:52Z,,pending
 Betrayed Wraith,betrayed wraith,Zuna,8,Paladin,,,,,,,,,,2026-12-20T21:30:44Z,2026-12-20T21:30:44Z,,pending
-Beufry,beufry,Zuna,1410,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-26T18:49:38Z,,pending
+Beufry,beufry,Zuna,1411,Elder Druid,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-26T18:49:38Z,,pending
 Bevesig,bevesig,Zuna,106,Royal Paladin,,,,,,,,,,2026-12-10T07:35:59Z,2026-12-10T07:35:59Z,,pending
 Beyond Teardrop,beyond teardrop,Zuna,232,Elder Druid,,,,,,,,,,2026-12-11T18:04:39Z,2026-12-11T18:04:39Z,,pending
 Black Agent,black agent,Zuna,107,Master Sorcerer,,,,,,,,,,2026-12-17T17:53:56Z,2026-12-17T17:53:56Z,,pending
@@ -69,7 +69,7 @@ Don Boris,don boris,Zuna,270,Knight,,,,,,,,,,2026-11-11T18:41:35Z,2026-12-20T17:
 Don Muzzelito,don muzzelito,Zuna,100,Royal Paladin,,,,,,,,,,2026-11-12T01:33:23Z,2026-11-12T01:33:23Z,,pending
 Draedii,draedii,Zuna,71,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-11-19T18:59:45Z,,pending
 Drewtar,drewtar,Zuna,36,Knight,,,,,,,,,,2026-12-23T05:54:08Z,2026-12-23T05:54:08Z,,pending
-Eciply,eciply,Zuna,59,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-11-19T10:15:49Z,,pending
+Eciply,eciply,Zuna,71,Royal Paladin,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-26T23:38:27Z,,pending
 Ecrio Lilion,ecrio lilion,Zuna,37,Elite Knight,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-13T21:59:42Z,,pending
 Edi Guma,edi guma,Zuna,86,None,,,,,,,,,,2026-12-23T19:55:51Z,2026-12-23T19:55:51Z,,pending
 Elin Stern,elin stern,Zuna,8,Druid,,,,,,,,,,2026-11-14T22:19:43Z,2026-11-14T22:19:43Z,,pending
@@ -94,7 +94,7 @@ Frank Bilders,frank bilders,Zuna,25,None,,,,,,,,,,2026-12-19T22:59:04Z,2026-12-1
 Fryta Pogromca Kopru,fryta pogromca kopru,Zuna,23,Paladin,,,,,,,,,,2026-11-21T09:43:17Z,2026-11-21T09:43:17Z,,pending
 Gago Rushback,gago rushback,Zuna,1292,Elder Druid,,,,,,,,,,2026-11-13T21:59:42Z,2026-11-30T15:18:55Z,,pending
 Gaisgeach,gaisgeach,Zuna,8,Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-06T13:23:28Z,,pending
-Gatee,gatee,Zuna,431,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-24T00:15:51Z,,pending
+Gatee,gatee,Zuna,431,Elite Knight,,,,,,,,,,2026-11-12T22:43:17Z,2026-12-26T23:38:27Z,,pending
 Genialny Michal,genialny michal,Zuna,310,Elite Knight,,,,,,,,,,2026-11-19T18:59:45Z,2026-12-22T22:59:34Z,,pending
 Gingstaz,gingstaz,Zuna,256,Royal Paladin,,,,,,,,,,2026-12-06T13:23:28Z,2026-12-24T19:57:22Z,,pending
 Gomizuko Immortal,gomizuko immortal,Zuna,141,Elder Druid,,,,,,,,,,2026-11-13T16:16:56Z,2026-11-13T16:16:56Z,,pending
@@ -270,5 +270,5 @@ Ylang Vibor,ylang vibor,Zuna,8,Sorcerer,,,,,,,,,,2026-12-25T19:47:39Z,2026-12-25
 Zeld Avagarcan,zeld avagarcan,Zuna,16,Knight,,,,,,,,,,2026-11-22T21:45:01Z,2026-11-22T21:45:01Z,,pending
 Zombifried,zombifried,Zuna,24,Monk,,,,,,,,,,2026-12-22T17:31:52Z,2026-12-24T06:06:22Z,,pending
 Zuksh,zuksh,Zuna,101,Elder Druid,,,,,,,,,,2026-11-21T23:10:05Z,2026-11-21T23:10:05Z,,pending
-Zuuba,zuuba,Zuna,617,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-25T00:10:40Z,,pending
+Zuuba,zuuba,Zuna,618,Master Sorcerer,,,,,,,,,,2026-11-12T18:21:40Z,2026-12-26T23:38:27Z,,pending
 Zygzakowata Zmija Zabija,zygzakowata zmija zabija,Zuna,35,Sorcerer,,,,,,,,,,2026-12-19T14:05:42Z,2026-12-19T14:05:42Z,,pending
